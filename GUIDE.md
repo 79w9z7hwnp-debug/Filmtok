@@ -41,6 +41,18 @@ How they are built:
 This format has priority. The first-person fall with a counter is the second choice.
 Do not copy their places, objects, scripts or topics one to one. Find our own events and places.
 
+### Topics in this format: what pulled and what flopped (likes, 2026-12-24)
+Pulled: a thing vanishes for a short time and COMES BACK (water gone 5 s: 111K, oceans gone 60 s: 89K); something huge arrives (sun, moon, black hole: 0.9 to 2.1M); you are lost at sea at night (48K); absurd but simple swaps (574K).
+Flopped: vague questions ("what could the ocean be hiding": 55), history retold (67), the same idea a second time.
+So: one event, one clear rule, a countdown until it ends or arrives.
+
+### Our own template: studio/002_gravity_off (start here, not at 001)
+three.js world with 270 people, cars, umbrellas, boats, water blobs, sky and sea shaders, warm fog, bloom and film grade in one file. About 2 s per frame, 40 s of video render in about 25 minutes with two processes. film.py still 1,5,9 a.png gives a contact sheet.
+Reuse the helpers (inst, prop, fly, person, fogPatch, tex, hud). Build a NEW place and a new time of day for each topic: never the same beach twice in a row.
+Voice from now on (owner's choice): Kokoro sid 14 "fenrir", pitch factor .86, speed about 1.1, calm. Not the old onyx voice.
+Type: Crimson Text (italic captions, regular numbers), Poppins small caps labels.
+Sound follows the physics (outside sounds die as the air thins). Silence just before the big hit.
+
 ## What the winners do (studied on TikTok, 2026-12-24, stills and captions, no sound)
 Use these as craft lessons. Never copy their characters, scripts, names or shots.
 | Video | Likes | What it does |
@@ -84,7 +96,7 @@ Setup in a fresh workspace:
   (sherpa-onnx 2.x does NOT work with this voice model)
   npm i three@0.170, then copy node_modules/three/build/three.module.js and three.core.js (if present) next to scene.js
   curl -sSL https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-multi-lang-v1_0.tar.bz2 | tar xj
-1. voice.py: script lines -> voice.wav and meta.json (word timings). Voice sid 17, pitch factor .93, speed 1.27.
+1. voice.py: script lines -> voice.wav and meta.json (word timings). Voice sid 14 (fenrir), pitch factor .86, speed about 1.1 (001 used sid 17).
 2. phys.py: only if the topic needs a simulation.
 3. scene.js: reuse jumper(), tunnel, noise, sky, ice, overlay and the bloom step; write new scenes, one per script block.
 4. python3 film.py still 1,3,5 out.png : look at frames from EVERY scene before a full render. Usual faults: overexposure, the character cut off or hidden, text under captions, camera upside down.

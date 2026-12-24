@@ -14,14 +14,43 @@ Rules until better numbers say otherwise:
 - Frame 1 is already the most extreme moment: the character in danger, close, moving, strong contrast. No slow establishing shot, no planet floating in space.
 - The whole hook is readable at once: 3 to 6 big words at the top of the screen for the first 2.5 s, on top of the word captions.
 - The voice starts within 0.1 s, with a hard sound hit on frame 1. First cut before 1.2 s, then a new picture every 1.5 to 2.5 s for the first 8 s.
-- Length 22 to 32 s, not 49. Cut every line that does not raise the danger.
+- Length 25 to 40 s, not 49. Cut every line that does not raise the danger.
 - Give a reason to stay early: tease the ending or show a countdown.
 - One moment people want to send to a friend, and an ending that makes them argue in the comments.
 - Test it: render the first 2 s as stills at phone size and ask whether a stranger would stop scrolling.
 Every run: before writing, read the numbers of the earlier videos (Windsor get_data, connector tiktok_organic: views, average time watched, full watched rate, shares), add them to LOG.md and adjust. Change one or two things at a time so the effect can be seen.
 
+## What the winners do (studied on TikTok, 2026-12-24, stills and captions, no sound)
+Use these as craft lessons. Never copy their characters, scripts, names or shots.
+| Video | Likes | What it does |
+|---|---|---|
+| "POV: You wake up as a pyramid builder" (@timeportals) | 2.5M, 201K shares | 14 s. First person, own feet and hands in every shot, hook text on frame 1, loops cleanly |
+| "POV: You wake up as Cleopatra on her last day" (@avbootcamp) | 1.1M | 28 s. First person, a new place about every 3 s, one short title line per shot |
+| "The Quiet Hour" (@the.rules.at.3am) | 52K (marked promotional) | 88 s. Clock and countdown on screen from frame 1, one simple rule, somebody breaks it at once |
+| "What if you fell through a hole in the EARTH?" (@almostreel.lab) | 32.6K | 44 s. SAME topic as our 001. First person, already falling at 0:01, phone call with a worried friend |
+| "World froze in 100 days" (@the.stick.animator) | 27.8K, 2.3K comments | Earth freezing at 0:01, viewer gets a budget and must decide, stops as Part 1 |
+| "Buried alive" (@worstcase.stories1) | 11.3K | Trapped at 0:01, oxygen meter that falls |
+Why 001 lost against the same topic: we watched a small figure from outside in front of a white planet. They put the viewer inside the fall within one second.
+Rules from this (they come before the Format section):
+1. FIRST PERSON is the default. The camera is the viewer's eyes, hands (and feet) visible in nearly every shot, always moving. Outside shots only as short inserts.
+2. Second 0: the bad thing is already happening. Hook text readable on frame 1.
+3. One big counter at the top from the first seconds to the end (depth, floor, oxygen, time left). It must always change, with one or two small values below it.
+4. A second voice. Somebody reacts, warns and jokes in short lines, captions in another colour. Invent our own (never a friend on a phone called Jess). Use a second Kokoro voice.
+5. Strong colour change per stage (grey, black, orange, white, blue), so every swipe-in second looks different.
+6. Start from something everybody knows (a bed, a lift, a phone), then make it impossible.
+7. A twist that corrects what people believe, then an ending in the last second that hurts or is funny, ideally looping to frame 1.
+8. Length 25 to 40 s is fine when the counter keeps running. Do not pad.
+9. Captions: 2 to 4 words at a time, key word yellow, at about 68% of the height.
+Warning: the same creator used the same recipe for a black hole one day later and got 86 likes. The recipe helps, the topic and luck decide too. Prefer everyday places over plain space.
+
+## Plan for 002 (2026-12-24): "What if your elevator never stopped going UP?"
+First person in a lift. Frame 1: hand hits the button, the panel sparks, the floor number is already racing. Counter: FLOOR, below it height and outside temperature. Second voice: the polite lift announcer, who stays calm while everything goes wrong.
+Glass lift so the stages show: city, clouds, higher than Everest, passenger jet passing, black sky, stars, curved Earth. One floor = 3 m; check every number before use (Everest, cruising height, about 19 km where water boils at body temperature, 100 km edge of space, space station height).
+Twist: at the height of the space station you do NOT float, gravity there is still almost 90%. Stations float because they fall around Earth. Then the doors open. Loop: announcer says "Going down" and it cuts to frame 1.
+Change it only if a better idea comes up. Build it to look much better than 001: detailed lift interior, reflections, real light, good hands. Check the hands closely in stills, bad hands ruin it.
+
 ## Format
-- 1080x1920, 30 fps, 22 to 32 s, real 3D (three.js), deep movie-trailer voice, hard beat plus sound design.
+- 1080x1920, 30 fps, 25 to 40 s, real 3D (three.js), deep movie-trailer voice, hard beat plus sound design.
 - One insane "what if" sentence in second person as the hook, danger within 3 s, then steady escalation.
 - A new picture every 2 to 4 s, a running HUD with real numbers (time, speed, distance), one funny detail, a moment of near silence, an ending that loops into the first line.
 - One big caption word at a time (Poppins 900, white, key words yellow), at y about 1400. Keep the lowest 400 px and the right 120 px free of anything important.

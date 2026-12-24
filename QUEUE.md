@@ -4,7 +4,7 @@
 | 2026-12-24 12:00 | 002 | Gravity switches off for 30 seconds | POSTED on TikTok 2026-12-24 12:00, do not post again | videos/002_gravity_off.mp4 |
 | 2026-12-24 17:00 | 003 | Santa's sleigh in first person, it will not slow down | POSTED on TikTok and YouTube 2026-12-24 17:00, do not post again | videos/003_santa_sleigh.mp4 |
 | 2026-12-24 20:00 | 004 | Revolving door that does not let you out and speeds up | POSTED on TikTok 2026-12-24 20:00, do not post again | videos/004_revolving_door.mp4 |
-| 2026-12-25 12:00 | 005 | You shrink by half every 3 seconds, and the cat noticed (Christmas tree, first person) | IN WORK since 2026-12-24 evening, TikTok only | videos/005_shrinking_cat.mp4 |
+| 2026-12-25 12:00 | 005 | You shrink by half every 3 seconds, and the cat noticed (Christmas tree, first person) | FINISHED and checked, only needs posting at 12:00 on TikTok ONLY, not on YouTube | videos/005_shrinking_cat.mp4 |
 
 ## Texts for 002
 TikTok caption: You have 30 seconds without gravity 🌍 Your coffee leaves first. Then you, the cars and the whole pool. And then gravity comes back 😳 What are you grabbing first? 👇 (AI voice) #whatif #pov #gravity #simulation #3danimation #space #science #fyp
@@ -21,3 +21,8 @@ Facts behind it: 30 mph doubled every 3 s gives 727 mph (Mach 1) at 13.8 s and a
 ## Texts for 004
 TikTok caption: You step into a revolving door. It doesn't let you out 🚪 Every lap is a little faster. First the coffee goes, then the hat, then the whole hotel. At how many G would you let go? 👇 (AI voice) #whatif #pov #physics #3danimation #funny #hotel #fyp
 Facts behind it: sideways force = (rpm x 2 pi / 60)^2 x 1.5 m / 9.81. 1 g at 24.4 rpm, 4 g at 49, 9 g at 73.
+
+## Texts for 005
+TikTok caption: You shrink by half every 3 seconds. And the cat just noticed 🐈 First you run from the paw. Then from a toy train. And then you meet what lives in your rug 😳 What would get you first? 👇 (AI voice) #cat #christmas #whatif #pov #3danimation #tiny #fyp
+Facts behind it: 30 cm halved every 3 s gives 7.5 cm at 6 s, 2 cm at 11.7 s (a person in 1:87 model train scale), 2.95 mm at 20 s (the drop shown is about 4 mm wide), 0.29 mm at 30 s. House dust mites are about 0.2 to 0.3 mm long, have eight legs and no eyes. Whether you would survive being that small is ignored on purpose.
+Topic check: web search only. Several "you shrink 1 cm every second" clips exist, none found with a cat, a Christmas tree and first person.

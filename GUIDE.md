@@ -46,6 +46,13 @@ Learned from the top train video on TikTok (24.6K likes, stills): one simple gro
 - Comedy arc: he thinks it is funny, loses one thing after another (coffee, hat, papers, floor), sudden silence, dry last line that pays off something visible (the pharmacy sign).
 - Captions on the lower body (y 1425), never on white cloth.
 
+## Third new template: studio/005_shrinking_cat (one shrinking viewer, four worlds, real fur)
+- Four stages, each its own scene in its own unit (100, 10, 1, 0.1 mm), so precision is never a problem. Hard cuts hide the change.
+- fur(): 24 shells over any mesh, with a colour and length function. Made the cat, paw and white cuffs. Knitted mittens solve the bad hands problem.
+- Depth blur at half size plus bloom and film grade in one file. ap is the blur strength: .010 to .013 is right, .030 only for a face in front of a room.
+- Render about 2.5 to 10 s per frame, 55 minutes in total with two processes (film.py r 0 252 s0.mp4, 252 459 s1.mp4, 459 813 s2.mp4, 813 1020 s3.mp4), then film_ov.py for the text layer.
+- The cat is grey on purpose, an orange one with big eyes looks like a known film cat.
+
 ## Topic check results for the next days (YouTube Shorts, 2026-12-24)
 Hot right now and still few good ones: swing that keeps speeding up (43K views in 2 days), playground merry-go-round (41K in 1 day). Both are fresh, so do not copy them, but toys and small machines clearly work. Full: elevator, snow, friction, lights out, clouds, gravity, frozen or transparent ocean, snow globe, bath drain. Not checked: airport walkway, car wash, office chair, treadmill, washing machine, cable car, escalator, shopping trolley, lawn mower.
 Prefer ONE runaway machine per day at most. Mix with other formats, so that the channel does not repeat itself.

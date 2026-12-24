@@ -7,6 +7,47 @@ Everything on screen and spoken is in ENGLISH. Talk to the owner in German, plai
 Video 001 "Hole Through The Earth" is the quality bar ("very good"). Same standard, new topic each day.
 He rejected: flat 2D cartoons, the popcorn mascot (it is only the profile picture), a tame voice, the voices onyx and fenrir.
 
+## READ THIS FIRST: topic check and what breaks out (studied on YouTube, 2026-12-24 about 04:00; titles, thumbnails and view counts only, the videos do not play in the cloud browser)
+**The market is full of clones.** Searched on YouTube Shorts: elevator that never stops going up (15+ copies, best one 421K, the others 4 to 1.4K), it never stops snowing (12+), friction gone for 10 s (15+), all lights out (15+), clouds fall (15+), gravity off for 30 s (10+), transparent or frozen ocean (15+), snow globe (20+), Ferris wheel speeding up (3K and 11K). Nearly all copies stop at about 1,000 to 1,400 views, which looks like a first test audience that did not stay.
+**TOPIC CHECK, required before building:** open youtube.com/results?search_query=<topic>+shorts in the cloud browser. More than about 5 clips with the same question in the last two months: drop the topic, or change place, viewpoint and rule so much that the title is different too. Never use a title that already exists word for word.
+
+**The channel that breaks out:** @butwhatwouldhappen, only 9 videos, 12.7K subscribers, about 11M views, every video above 80K. Low poly 3D, serif type, counters at the left. So plain graphics are no obstacle, and 9 good videos beat 90 fast ones.
+| Its topic | Views |
+|---|---|
+| train never stops accelerating | 6.1M |
+| air turns into water for 10 s | 1.6M |
+| elevator falls from the top floor | 1.5M |
+| plane window breaks | 958K |
+| elevator never stops going up | 421K |
+| car never stops accelerating | 347K |
+| Earth turns into glass, giant pop star, flying fish | 81K to 104K |
+What we take from it (the principle, never the topics, shots or lines):
+1. An everyday machine or vehicle that everybody has sat in, and exactly ONE number that runs away. That beats surreal nature events by 4 to 60 times.
+2. Tight space with other passengers close to the camera who react. Fear comes from them, not from the landscape.
+3. Two counters: the runaway number and a second one that shows how little time or room is left.
+4. The danger is one everyone has already imagined once.
+This is a small sample from one channel. Treat it as the best current guess and compare it with our own numbers.
+
+**Risk on YouTube:** the "inauthentic content" rules are aimed at mass-produced, repetitive uploads and are judged for the whole channel. So every video needs a new place, a new camera idea and its own script. Never the same scene with other words. A skipped slot is better than a filler.
+**Hook:** the swipe decision falls in the first 1 to 2 seconds. Something must visibly move or go wrong before 1.0 s, not at 1.9 s as in 002.
+
+## Plan for 003 (2026-12-24 17:00, replaces the elevator): you are in Santa's sleigh and it will not slow down
+Only today makes sense for this. The search shows about ten clips on the physics of the sleigh, all cartoon explainers seen from outside, most around 1,000 views. We do FIRST PERSON, real 3D, night.
+Title idea: "Santa's Sleigh Won't Slow Down. You're In It." (check it again before use)
+Picture: sitting in the sleigh, gloves on the front rail, reins, eight generic reindeer ahead, sack of presents beside us, an original elf next to us who reacts. Snowy village with lit windows and smoke close below, later city lights, clouds, aurora, dawn line. Frame 1: already diving off a roof.
+Counters: SPEED (runs away) and OUTSIDE HEAT AT THE FRONT. Third line: what it has just overtaken.
+Calculated steps (air at -10 C, stagnation temperature T = T0 (1 + 0.2 M^2), valid as a rough estimate to about Mach 5):
+- Mach 1, 727 mph: 42 C / 108 F, the bells go silent behind you, windows shake after you have passed.
+- Mach 2, 1,454 mph: about 200 C / 392 F, sweets in the sack melt.
+- Mach 3, 2,181 mph: about 463 C / 866 F, wrapping paper burns.
+- Mach 5, 3,635 mph: about 1,305 C / 2,381 F, the runners glow orange to yellow.
+- Twist at 17,700 mph (7.9 km/s, orbital speed at ground level): you no longer come down. The ground curves away as fast as you fall. To stay near the roofs the reindeer have to pull DOWN.
+- 0 to 7.9 km/s in 28 s means about 29 g on average. Say that it is a cartoon assumption that you survive.
+Ending: loops into frame 1, or a question people can argue about. No burning animals or people, no gore: heat shows on runners, paper and air glow, the reindeer stay fine and slightly bored. That is the joke. No red-nosed reindeer and no reindeer names.
+
+## Idea for 004 (20:00), only after the topic check
+Everyday machine + one runaway number, other place, no Christmas again: airport moving walkway, playground roundabout, car wash, revolving door, office chair, hotel treadmill. None of these has been checked yet.
+
 ## Lessons from real numbers (these override the Format section)
 Video 001 after 7 hours: 123 views, 96.6% For You, average watch time 11.0 s of 49 s, 15% watched to the end, 9 likes, 1 comment, 0 shares, 0 followers.
 TikTok Studio: most viewers left at 0:01. Small sample, but the opening is the clear weak point. It was a slow, mostly white planet with a single small word.
@@ -78,10 +119,10 @@ Rules from this (they come before the Format section):
 6. Start from something everybody knows (a bed, a lift, a phone), then make it impossible.
 7. A twist that corrects what people believe, then an ending in the last second that hurts or is funny, ideally looping to frame 1.
 8. Length 25 to 40 s is fine when the counter keeps running. Do not pad.
-9. Captions: 2 to 4 words at a time, key word yellow, at about 68% of the height.
+9. Captions: see LOOK FOR ALL VIDEOS.
 Warning: the same creator used the same recipe for a black hole one day later and got 86 likes. The recipe helps, the topic and luck decide too. Prefer everyday places over plain space.
 
-## Plan for 002 (2026-12-24): "What if your elevator never stopped going UP?"
+## DROPPED, topic is full of copies: "What if your elevator never stopped going UP?" (keep only the physics notes)
 First person in a lift. Frame 1: hand hits the button, the panel sparks, the floor number is already racing. Counter: FLOOR, below it height and outside temperature. Second voice: the polite lift announcer, who stays calm while everything goes wrong.
 Glass lift so the stages show: city, clouds, higher than Everest, passenger jet passing, black sky, stars, curved Earth. One floor = 3 m; check every number before use (Everest, cruising height, about 19 km where water boils at body temperature, 100 km edge of space, space station height).
 Twist: at the height of the space station you do NOT float, gravity there is still almost 90%. Stations float because they fall around Earth. Then the doors open. Loop: announcer says "Going down" and it cuts to frame 1.
@@ -91,7 +132,7 @@ Change it only if a better idea comes up. Build it to look much better than 001:
 - 1080x1920, 30 fps, 25 to 40 s, real 3D (three.js), the voice named above, music plus sound design.
 - One insane "what if" sentence in second person as the hook, danger within 3 s, then steady escalation.
 - A new picture every 2 to 4 s, a running HUD with real numbers (time, speed, distance), one funny detail, a moment of near silence, an ending that loops into the first line.
-- Captions in our own look at y about 1235. Keep the lowest 400 px and the right 120 px free of anything important.
+- Captions as in LOOK FOR ALL VIDEOS. Keep the lowest 400 px and the right 120 px free of anything important.
 - Original characters and designs only: no film clips, brands, known characters or real people. No gore, no real disasters or current tragedies, no politics.
 - Check every fact and number: calculate it or look it up. Say what is assumed (e.g. no air resistance).
 
@@ -124,7 +165,7 @@ Setup in a fresh workspace:
 - Each slot has its own run. Write the slot into every LOG.md line (for example "2026-12-24 17:00").
 - QUEUE.md lists finished videos that wait for a slot. If a video waits for your slot, check it and post it instead of building a new one, then mark it as posted. With time left, use it to build ahead for the next empty slot.
 - Runs can overlap. Always git pull --rebase before committing, and take a topic by writing it into QUEUE.md as "in work" and pushing BEFORE building.
-- Keep each video file under 25 MB, the repo grows by three files a day.
+- Keep each video file under 40 MB, the repo grows by three files a day.
 - A missed slot is better than a bad video.
 
 ## Topic ideas (take the next unused one, or a better one)

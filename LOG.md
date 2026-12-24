@@ -3,10 +3,12 @@
 |---|---|---|---|---|
 | 2026-12-23 | 001 | Hole Through The Earth | videos/001_hole_through_earth.mp4 | Would you jump? 38 minutes to the other side. |
 | 2026-12-24 12:00 | 002 | Gravity off for 30 seconds | videos/002_gravity_off.mp4 | You have 30 seconds without gravity. What are you grabbing first? (TikTok only) |
+| 2026-12-24 17:00 | 003 | Santa's sleigh won't slow down | videos/003_santa_sleigh.mp4 | You're in Santa's sleigh. And it won't slow down. Would you jump off or stay on? |
 
 Platforms:
 - 001: TikTok 2026-12-23, YouTube 2026-12-24 at about 02:00 (https://www.youtube.com/watch?v=jeReN47xjLU). This was a late extra upload of YESTERDAY's video, asked for by the channel owner. It is NOT the video of 2026-12-24: video 002 goes out on 2026-12-24 at 12:00 on TikTok only. On YouTube the 17:00 video (003) is the one for 2026-12-24.
 - 002: TikTok 2026-12-24 12:00 (https://www.tiktok.com/@filmtok19/video/7722823699035933973). Not on YouTube.
+- 003: TikTok 2026-12-24 17:00 (Windsor reported success, link not known yet), YouTube 2026-12-24 17:00 (https://www.youtube.com/watch?v=RUpt_zqwEgw).
 
 # Numbers
 | Checked | No. | Views | Avg watch | Full watch | Likes | Shares | Note |

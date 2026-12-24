@@ -2,7 +2,7 @@
 | Slot | No. | Topic | State | File |
 |---|---|---|---|---|
 | 2026-12-24 12:00 | 002 | Gravity switches off for 30 seconds | POSTED on TikTok 2026-12-24 12:00, do not post again | videos/002_gravity_off.mp4 |
-| 2026-12-24 17:00 | 003 | Santa's sleigh in first person, it will not slow down | FINISHED and checked, only needs posting at 17:00 on TikTok AND YouTube | videos/003_santa_sleigh.mp4 |
+| 2026-12-24 17:00 | 003 | Santa's sleigh in first person, it will not slow down | POSTED on TikTok and YouTube 2026-12-24 17:00, do not post again | videos/003_santa_sleigh.mp4 |
 | 2026-12-24 20:00 | 004 | Revolving door that does not let you out and speeds up | FINISHED and checked, only needs posting at 20:00 on TikTok ONLY, not on YouTube | videos/004_revolving_door.mp4 |
 
 ## Texts for 002

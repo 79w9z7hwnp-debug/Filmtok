@@ -3,6 +3,16 @@
 TikTok account: FilmTok (@filmtok19). THREE new videos a day (owner's decision, 2026-12-24), online on TikTok at 12:00, 17:00 and 20:00 Europe/Berlin. YOUTUBE: only ONE a day for now, the 17:00 video (owner's decision, 2026-12-24 04:02, trial phase). The 12:00 and 20:00 videos do not go on YouTube.
 Everything on screen and spoken is in ENGLISH. Talk to the owner in German, plainly, no dashes used as punctuation.
 
+## TWO TIKTOK CHANNELS (owner's decision, 2026-12-24 evening)
+- FilmTok (@filmtok19): English. Waswenn.0202: GERMAN. Every slot (12:00, 17:00, 20:00) posts the SAME video on both, at the same time, each in its own language. Never the English file on the German channel or the other way round. YouTube stays English and only at 17:00. Starts with 005, videos 001 to 004 are not posted again in German.
+- Render the picture once WITHOUT text (film.py), then make two text layers, two voices and two mixes. The German version costs about 10 minutes extra. Example: studio/005_shrinking_cat (voice_de.py, overlay_de.js, ov_de.html, OV=ov_de python3 film_ov.py r 0 N ov_de.mov, python3 snd.py voice_de.wav mix_de.wav).
+- Anything written inside the 3D scene (signs) should work in both languages or be left out.
+- German voice: Supertonic 3, sid 3 (female, MIT licence), speed 1.10 to 1.24, setup in the head of voice_de.py. It needs a newer sherpa-onnx in its own folder, Kokoro keeps the old one. Do not use the piper voices dii and miro, they forbid commercial use.
+- Write German like people talk, short, du form, not translated word for word. Decimal comma, German units and labels, ß and umlauts. Spoken German is longer than English: check that each line ends before the next one starts.
+- check_speech.py lets a speech recogniser listen to the finished files. Unclear words get another wording.
+- German caption: one hook, a question at the end, "(KI-Stimme)", 5 to 7 German hashtags.
+- File names: videos/NNN_topic.mp4 and videos/NNN_topic_de.mp4. Keep numbers of both channels apart in LOG.md.
+
 ## What the owner approved
 Video 001 "Hole Through The Earth" is the quality bar ("very good"). Same standard, new topic each day.
 He rejected: flat 2D cartoons, the popcorn mascot (it is only the profile picture), a tame voice, the voices onyx and fenrir.

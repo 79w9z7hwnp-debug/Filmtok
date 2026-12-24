@@ -1,7 +1,7 @@
-import numpy as np,soundfile as sf
+import sys,numpy as np,soundfile as sf
 from scipy.signal import butter,sosfilt,resample_poly,fftconvolve
 sr=48000;D=34.;n=int(D*sr);t=np.arange(n)/sr;rng=np.random.default_rng(8)
-v,vs=sf.read('voice.wav');v=resample_poly(v,2,1)[:n];v=np.pad(v,(0,n-len(v)))
+v,vs=sf.read(sys.argv[1] if len(sys.argv)>1 else 'voice.wav');v=resample_poly(v,2,1)[:n];v=np.pad(v,(0,n-len(v)))
 def f(x,lo=None,hi=None,o=2): return sosfilt(butter(o,[lo,hi],'band',fs=sr,output='sos') if lo and hi else butter(o,lo or hi,'high' if lo else 'low',fs=sr,output='sos'),x)
 S=lambda a,b,x=t:(lambda u:u*u*(3-2*u))(np.clip((x-a)/(b-a),0,1))
 FX=np.zeros((n,2));MU=np.zeros((n,2));X=lambda d:np.arange(int(d*sr))/sr;W=lambda x:rng.standard_normal(len(x))
@@ -89,6 +89,6 @@ ev=np.sqrt(np.convolve(v*v,np.ones(4800)/4800,'same'));dk=1-.55*np.clip(ev/.06,0
 rv=np.sqrt((v[np.abs(v)>.02]**2).mean());seg=M[int(1*sr):int(22*sr)];M*=(rv/10**(9/20))/np.sqrt((seg**2).mean());M*=(1+.7*S(27.2,28))[:,None]
 e=np.sqrt(np.convolve((M**2).mean(1),np.ones(int(.35*sr))/int(.35*sr),'same'))+1e-5;ref=rv*10**(-9/20);M*=(np.clip((ref/e)**.55,.85,3.2)*(1-.75*S(32.0,32.1)*(1-S(33.2,33.35))))[:,None]
 m=M+v[:,None];m=np.tanh(m*1.05/max(.6,np.percentile(np.abs(m),99.95)));k=int(.03*sr);m[-k:]*=np.linspace(1,0,k)[:,None]
-sf.write('mix.wav',m*.95,sr)
+sf.write(sys.argv[2] if len(sys.argv)>2 else 'mix.wav',m*.95,sr)
 for a,b in((0,2),(2,5),(5,7),(7,8.4),(8.4,11),(11,15.3),(15.3,19),(19.8,22),(22.5,27),(27.2,30),(30,32),(32,33.3),(33.3,34)):
     q=m[int(a*sr):int(b*sr)];vv=v[int(a*sr):int(b*sr)];print(a,b,'mix',round(20*np.log10(np.sqrt((q**2).mean())),1),'bed',round(20*np.log10(np.sqrt((M[int(a*sr):int(b*sr)]**2).mean())),1),'voice',round(20*np.log10(np.sqrt((vv**2).mean())+1e-9),1))

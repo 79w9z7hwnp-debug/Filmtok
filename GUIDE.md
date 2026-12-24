@@ -1,6 +1,6 @@
 # Filmtok daily video: production guide
 
-TikTok account: FilmTok (@filmtok19). One new video a day, online at 12:00 Europe/Berlin.
+TikTok account: FilmTok (@filmtok19). One new video a day, online at 12:00 Europe/Berlin, also as a YouTube Short.
 Everything on screen and spoken is in ENGLISH. Talk to the owner in German, plainly, no dashes used as punctuation.
 
 ## What the owner approved
@@ -48,6 +48,8 @@ Setup in a fresh workspace:
   https://raw.githubusercontent.com/79w9z7hwnp-debug/Filmtok/<commit sha>/videos/NNN_topic.mp4
 - Windsor.ai for Social Media, connector tiktok_organic, action create_video_post, account FilmTok.
 - Caption: one short hook question, "(AI voice)", about 5 hashtags. English.
+- YouTube Shorts: the same file, same day, connector youtube, action upload_video, public, made_for_kids false. Title is the hook, under 70 characters. Description short, with "AI voice, animated" and 3 hashtags including #shorts.
+- The repo is public: no email addresses, account ids or other private data in it.
 - Before posting: read LOG.md and Windsor's action history. Never post twice on one day and never repeat a post whose result is unclear.
 - After posting: add a line to LOG.md and push.
 

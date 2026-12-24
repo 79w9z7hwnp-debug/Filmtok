@@ -7,8 +7,21 @@ Everything on screen and spoken is in ENGLISH. Talk to the owner in German, plai
 Video 001 "Hole Through The Earth" is the quality bar ("very good"). Same standard, new topic each day.
 He rejected: flat 2D cartoons, the popcorn mascot (it is only the profile picture), a tame voice.
 
+## Lessons from real numbers (these override the Format section)
+Video 001 after 7 hours: 123 views, 96.6% For You, average watch time 11.0 s of 49 s, 15% watched to the end, 9 likes, 1 comment, 0 shares, 0 followers.
+TikTok Studio: most viewers left at 0:01. Small sample, but the opening is the clear weak point. It was a slow, mostly white planet with a single small word.
+Rules until better numbers say otherwise:
+- Frame 1 is already the most extreme moment: the character in danger, close, moving, strong contrast. No slow establishing shot, no planet floating in space.
+- The whole hook is readable at once: 3 to 6 big words at the top of the screen for the first 2.5 s, on top of the word captions.
+- The voice starts within 0.1 s, with a hard sound hit on frame 1. First cut before 1.2 s, then a new picture every 1.5 to 2.5 s for the first 8 s.
+- Length 22 to 32 s, not 49. Cut every line that does not raise the danger.
+- Give a reason to stay early: tease the ending or show a countdown.
+- One moment people want to send to a friend, and an ending that makes them argue in the comments.
+- Test it: render the first 2 s as stills at phone size and ask whether a stranger would stop scrolling.
+Every run: before writing, read the numbers of the earlier videos (Windsor get_data, connector tiktok_organic: views, average time watched, full watched rate, shares), add them to LOG.md and adjust. Change one or two things at a time so the effect can be seen.
+
 ## Format
-- 1080x1920, 30 fps, 40 to 55 s, real 3D (three.js), deep movie-trailer voice, hard beat plus sound design.
+- 1080x1920, 30 fps, 22 to 32 s, real 3D (three.js), deep movie-trailer voice, hard beat plus sound design.
 - One insane "what if" sentence in second person as the hook, danger within 3 s, then steady escalation.
 - A new picture every 2 to 4 s, a running HUD with real numbers (time, speed, distance), one funny detail, a moment of near silence, an ending that loops into the first line.
 - One big caption word at a time (Poppins 900, white, key words yellow), at y about 1400. Keep the lowest 400 px and the right 120 px free of anything important.

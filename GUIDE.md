@@ -5,7 +5,7 @@ Everything on screen and spoken is in ENGLISH. Talk to the owner in German, plai
 
 ## What the owner approved
 Video 001 "Hole Through The Earth" is the quality bar ("very good"). Same standard, new topic each day.
-He rejected: flat 2D cartoons, the popcorn mascot (it is only the profile picture), a tame voice.
+He rejected: flat 2D cartoons, the popcorn mascot (it is only the profile picture), a tame voice, the voices onyx and fenrir.
 
 ## Lessons from real numbers (these override the Format section)
 Video 001 after 7 hours: 123 views, 96.6% For You, average watch time 11.0 s of 49 s, 15% watched to the end, 9 likes, 1 comment, 0 shares, 0 followers.
@@ -49,7 +49,7 @@ So: one event, one clear rule, a countdown until it ends or arrives.
 ### Our own template: studio/002_gravity_off (start here, not at 001)
 three.js world with 270 people, cars, umbrellas, boats, water blobs, sky and sea shaders, warm fog, bloom and film grade in one file. About 2 s per frame, 40 s of video render in about 25 minutes with two processes. film.py still 1,5,9 a.png gives a contact sheet.
 Reuse the helpers (inst, prop, fly, person, fogPatch, tex, hud). Build a NEW place and a new time of day for each topic: never the same beach twice in a row.
-Voice from now on (owner's choice): Kokoro sid 14 "fenrir", pitch factor .86, speed about 1.1, calm. Not the old onyx voice.
+VOICE FOR ALL VIDEOS (owner's decision, 2026-12-24 03:28): Kokoro sid 2 "bella", energetic woman, pitch factor 1.0, speed 1.13 to 1.27, chain as in studio/002_gravity_off/voice.py. Do not use onyx (001) or fenrir any more.
 Type: Crimson Text (italic captions, regular numbers), Poppins small caps labels.
 Sound follows the physics (outside sounds die as the air thins). Silence just before the big hit.
 
@@ -83,7 +83,7 @@ Twist: at the height of the space station you do NOT float, gravity there is sti
 Change it only if a better idea comes up. Build it to look much better than 001: detailed lift interior, reflections, real light, good hands. Check the hands closely in stills, bad hands ruin it.
 
 ## Format
-- 1080x1920, 30 fps, 25 to 40 s, real 3D (three.js), deep movie-trailer voice, hard beat plus sound design.
+- 1080x1920, 30 fps, 25 to 40 s, real 3D (three.js), the voice named above, music plus sound design.
 - One insane "what if" sentence in second person as the hook, danger within 3 s, then steady escalation.
 - A new picture every 2 to 4 s, a running HUD with real numbers (time, speed, distance), one funny detail, a moment of near silence, an ending that loops into the first line.
 - One big caption word at a time (Poppins 900, white, key words yellow), at y about 1400. Keep the lowest 400 px and the right 120 px free of anything important.
@@ -96,7 +96,7 @@ Setup in a fresh workspace:
   (sherpa-onnx 2.x does NOT work with this voice model)
   npm i three@0.170, then copy node_modules/three/build/three.module.js and three.core.js (if present) next to scene.js
   curl -sSL https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-multi-lang-v1_0.tar.bz2 | tar xj
-1. voice.py: script lines -> voice.wav and meta.json (word timings). Voice sid 14 (fenrir), pitch factor .86, speed about 1.1 (001 used sid 17).
+1. voice.py: script lines -> voice.wav and meta.json (word timings). Voice sid 2 (bella), pitch factor 1.0, speed 1.13 to 1.27.
 2. phys.py: only if the topic needs a simulation.
 3. scene.js: reuse jumper(), tunnel, noise, sky, ice, overlay and the bloom step; write new scenes, one per script block.
 4. python3 film.py still 1,3,5 out.png : look at frames from EVERY scene before a full render. Usual faults: overexposure, the character cut off or hidden, text under captions, camera upside down.

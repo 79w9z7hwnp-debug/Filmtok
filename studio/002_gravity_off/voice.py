@@ -2,18 +2,18 @@ import sherpa_onnx,numpy as np,soundfile as sf,json,re,sys
 from scipy.signal import resample_poly,butter,sosfilt,fftconvolve
 d='kokoro-multi-lang-v1_0/'
 t=sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(kokoro=sherpa_onnx.OfflineTtsKokoroModelConfig(model=d+'model.onnx',voices=d+'voices.bin',tokens=d+'tokens.txt',data_dir=d+'espeak-ng-data',dict_dir=d+'dict',lexicon=d+'lexicon-us-en.txt'),num_threads=2)))
-sr=24000; sid=int(sys.argv[1]) if len(sys.argv)>1 else 14; P=float(sys.argv[2]) if len(sys.argv)>2 else .86; o=sys.argv[3] if len(sys.argv)>3 else 'voice.wav'
+sr=24000; sid=int(sys.argv[1]) if len(sys.argv)>1 else 2; P=float(sys.argv[2]) if len(sys.argv)>2 else 1.0; o=sys.argv[3] if len(sys.argv)>3 else 'voice.wav'
 # start time in the video, text, speed
-S=[(.08,"What if gravity switched off, for thirty seconds?",1.22),
-(2.90,"Nothing falls anymore.",1.1),
-(5.30,"One step, and you don't come back down.",1.14),
-(9.60,"Then the water lets go.",1.08),
-(13.30,"The Earth keeps spinning. So it throws you off.",1.16),
-(18.30,"Even the air is leaving.",1.08),
-(21.70,"And as it thins, it freezes.",1.08),
-(25.70,"There's less of it now, than on top of Everest.",1.16),
-(29.90,"And then, it comes back.",1.06),
-(34.15,"What would you have held on to?",1.08)]
+S=[(.08,"What if gravity switched off, for thirty seconds?",1.27),
+(2.90,"Nothing falls anymore.",1.15),
+(5.30,"One step, and you don't come back down.",1.19),
+(9.60,"Then the water lets go.",1.13),
+(13.30,"The Earth keeps spinning. So it throws you off.",1.21),
+(18.30,"Even the air is leaving.",1.13),
+(21.70,"And as it thins, it freezes.",1.13),
+(25.70,"There's less of it now, than on top of Everest.",1.21),
+(29.90,"And then, it comes back.",1.11),
+(34.15,"What would you have held on to?",1.13)]
 D=37.1; y=np.zeros(int(D*sr),np.float32); meta=[]
 for a,x,sp in S:
     q=np.array(t.generate(x,sid=sid,speed=sp).samples,np.float32); q=resample_poly(q,100,int(100*P)).astype(np.float32)

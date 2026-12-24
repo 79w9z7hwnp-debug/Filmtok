@@ -40,8 +40,15 @@ Learned from the top train video on TikTok (24.6K likes, stills): one simple gro
 - Passenger with big eyes, brows and mouth driven by one "fear" value. Reuse the idea with a new character, not the elf.
 - To change a few seconds, render only those frames and splice them in the compose step.
 
-## Idea for 004 (20:00), only after the topic check
-Everyday machine + one runaway number, other place, no Christmas again: airport moving walkway, playground roundabout, car wash, revolving door, office chair, hotel treadmill. None of these has been checked yet.
+## Second new template: studio/004_revolving_door (spinning machine, one room, one passenger)
+- The place is rendered once as two 7680 px panoramas (calm, storm) and then only sampled in a shader, with 30 samples across the real turn per frame. That gives true motion blur and room for lots of detail. The machine and the passenger are a sharp layer in front.
+- Limit: no parallax, so use it only when the camera turns on the spot.
+- Comedy arc: he thinks it is funny, loses one thing after another (coffee, hat, papers, floor), sudden silence, dry last line that pays off something visible (the pharmacy sign).
+- Captions on the lower body (y 1425), never on white cloth.
+
+## Topic check results for the next days (YouTube Shorts, 2026-12-24)
+Hot right now and still few good ones: swing that keeps speeding up (43K views in 2 days), playground merry-go-round (41K in 1 day). Both are fresh, so do not copy them, but toys and small machines clearly work. Full: elevator, snow, friction, lights out, clouds, gravity, frozen or transparent ocean, snow globe, bath drain. Not checked: airport walkway, car wash, office chair, treadmill, washing machine, cable car, escalator, shopping trolley, lawn mower.
+Prefer ONE runaway machine per day at most. Mix with other formats, so that the channel does not repeat itself.
 
 ## Lessons from real numbers (these override the Format section)
 Video 001 after 7 hours: 123 views, 96.6% For You, average watch time 11.0 s of 49 s, 15% watched to the end, 9 likes, 1 comment, 0 shares, 0 followers.

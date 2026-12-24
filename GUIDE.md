@@ -20,6 +20,27 @@ Rules until better numbers say otherwise:
 - Test it: render the first 2 s as stills at phone size and ask whether a stranger would stop scrolling.
 Every run: before writing, read the numbers of the earlier videos (Windsor get_data, connector tiktok_organic: views, average time watched, full watched rate, shares), add them to LOG.md and adjust. Change one or two things at a time so the effect can be seen.
 
+## THE FORMAT THAT WINS RIGHT NOW: "locked window on a dying world" (studied 2026-12-24, second round)
+Strongest what-if 3D videos found. All of them look like real time 3D, so our pipeline can do this level.
+| Video | Likes | Shares |
+|---|---|---|
+| Sun explodes, seen from a beach balcony (@lunarcheeseee, 80 s) | 2.1M, 22.5K comments | 135K |
+| Moon crashes, seen over roofs and a bay (@lunarcheeseee, 80 s) | 1M | 56K |
+| Black hole comes, seen from a beach at night (@moon2animation, 80 s) | 869K | 51K |
+| You double in size every 2 s (@ifinity3d, 60 s) | 174K | 6K |
+How they are built:
+- ONE place, ONE camera for the whole video: the viewer's own eyes on a balcony or roof, with a rail at the bottom of the frame as an anchor. Tiny hand-held sway, slow tilt, no cuts.
+- A huge deep scene full of small living things: 100+ people, umbrellas, boats, birds, lit windows. The eye always finds something new.
+- Horizon at about 40 to 45% of the height, big sky on top, because the threat comes from the sky or the sea.
+- Frame 1 is calm and beautiful with the question in the middle, but the counter already runs fast.
+- One counter on the left, in small caps plus a big number plus a tiny third line. It changes its meaning per stage (time, then brightness, then temperature).
+- Elegant thin serif type, not thick meme captions. Short quiet sentences in italic, one at a time, 4 to 7 words: "Its light is still on the way."
+- The change is continuous and physical: light, shadows, water level, people start to run, things catch wind. Something gets worse every 3 to 5 s.
+- The dread comes from knowing before the people in the scene do.
+- Caption of the post tells the whole story in 3 sentences and ends with a question.
+This format has priority. The first-person fall with a counter is the second choice.
+Do not copy their places, objects, scripts or topics one to one. Find our own events and places.
+
 ## What the winners do (studied on TikTok, 2026-12-24, stills and captions, no sound)
 Use these as craft lessons. Never copy their characters, scripts, names or shots.
 | Video | Likes | What it does |

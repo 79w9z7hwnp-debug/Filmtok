@@ -33,8 +33,8 @@ How they are built:
 - A huge deep scene full of small living things: 100+ people, umbrellas, boats, birds, lit windows. The eye always finds something new.
 - Horizon at about 40 to 45% of the height, big sky on top, because the threat comes from the sky or the sea.
 - Frame 1 is calm and beautiful with the question in the middle, but the counter already runs fast.
-- One counter on the left, in small caps plus a big number plus a tiny third line. It changes its meaning per stage (time, then brightness, then temperature).
-- Elegant thin serif type, not thick meme captions. Short quiet sentences in italic, one at a time, 4 to 7 words: "Its light is still on the way."
+- One counter that runs through the whole video. We do it with our switch, number and ticks.
+- (Their type and tone are THEIR signature. We do not copy them, see OUR OWN LOOK.)
 - The change is continuous and physical: light, shadows, water level, people start to run, things catch wind. Something gets worse every 3 to 5 s.
 - The dread comes from knowing before the people in the scene do.
 - Caption of the post tells the whole story in 3 sentences and ends with a question.
@@ -50,7 +50,12 @@ So: one event, one clear rule, a countdown until it ends or arrives.
 three.js world with 270 people, cars, umbrellas, boats, water blobs, sky and sea shaders, warm fog, bloom and film grade in one file. About 2 s per frame, 40 s of video render in about 25 minutes with two processes. film.py still 1,5,9 a.png gives a contact sheet.
 Reuse the helpers (inst, prop, fly, person, fogPatch, tex, hud). Build a NEW place and a new time of day for each topic: never the same beach twice in a row.
 VOICE FOR ALL VIDEOS (owner's decision, 2026-12-24 03:28): Kokoro sid 2 "bella", energetic woman, pitch factor 1.0, speed 1.13 to 1.27, chain as in studio/002_gravity_off/voice.py. Do not use onyx (001) or fenrir any more.
-Type: Crimson Text (italic captions, regular numbers), Poppins small caps labels.
+OUR OWN LOOK (owner's demand, 2026-12-24: "it looks too much like @lunarcheeseee, the texts must not be stolen"). Never use thin serif type, small caps labels, a counter at the left edge or quiet poetic italic sentences: that is their signature.
+- Drawn as a separate transparent layer (overlay.js, film_ov.py), so texts can be changed without rendering the 3D again. Render the 3D clean first (window.NOHUD).
+- Type: Lilita One, white with thick dark blue outline (#10162e), key words yellow #ffd43b, ice blue #8ff0ff in cold scenes. Rubik bold only on the small stickers.
+- Top centre: a dark pill with a real SWITCH for the thing of the day (GRAVITY on/off, OCEAN, SUN, ELEVATOR ...) plus a big number, below it 30 ticks that disappear one by one, facts as tilted stickers.
+- Words pop in when they are spoken and then behave like the topic: here they lose gravity and float off. Freeze them, melt them, blow them away in other topics.
+- Tone: cheeky, direct, second person, short. "Your coffee leaves first." "Congrats! You can fly." Always write new sentences, never translate or rephrase other people's lines.
 Sound follows the physics (outside sounds die as the air thins). Silence just before the big hit.
 
 ## What the winners do (studied on TikTok, 2026-12-24, stills and captions, no sound)
@@ -86,7 +91,7 @@ Change it only if a better idea comes up. Build it to look much better than 001:
 - 1080x1920, 30 fps, 25 to 40 s, real 3D (three.js), the voice named above, music plus sound design.
 - One insane "what if" sentence in second person as the hook, danger within 3 s, then steady escalation.
 - A new picture every 2 to 4 s, a running HUD with real numbers (time, speed, distance), one funny detail, a moment of near silence, an ending that loops into the first line.
-- One big caption word at a time (Poppins 900, white, key words yellow), at y about 1400. Keep the lowest 400 px and the right 120 px free of anything important.
+- Captions in our own look at y about 1235. Keep the lowest 400 px and the right 120 px free of anything important.
 - Original characters and designs only: no film clips, brands, known characters or real people. No gore, no real disasters or current tragedies, no politics.
 - Check every fact and number: calculate it or look it up. Say what is assumed (e.g. no air resistance).
 

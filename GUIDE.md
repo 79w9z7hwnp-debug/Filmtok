@@ -33,8 +33,8 @@ How they are built:
 - A huge deep scene full of small living things: 100+ people, umbrellas, boats, birds, lit windows. The eye always finds something new.
 - Horizon at about 40 to 45% of the height, big sky on top, because the threat comes from the sky or the sea.
 - Frame 1 is calm and beautiful with the question in the middle, but the counter already runs fast.
-- One counter that runs through the whole video. We do it with our switch, number and ticks.
-- (Their type and tone are THEIR signature. We do not copy them, see OUR OWN LOOK.)
+- One counter that runs through the whole video. 
+- Quiet serif type and one short sentence at a time.
 - The change is continuous and physical: light, shadows, water level, people start to run, things catch wind. Something gets worse every 3 to 5 s.
 - The dread comes from knowing before the people in the scene do.
 - Caption of the post tells the whole story in 3 sentences and ends with a question.
@@ -50,12 +50,12 @@ So: one event, one clear rule, a countdown until it ends or arrives.
 three.js world with 270 people, cars, umbrellas, boats, water blobs, sky and sea shaders, warm fog, bloom and film grade in one file. About 2 s per frame, 40 s of video render in about 25 minutes with two processes. film.py still 1,5,9 a.png gives a contact sheet.
 Reuse the helpers (inst, prop, fly, person, fogPatch, tex, hud). Build a NEW place and a new time of day for each topic: never the same beach twice in a row.
 VOICE FOR ALL VIDEOS (owner's decision, 2026-12-24 03:28): Kokoro sid 2 "bella", energetic woman, pitch factor 1.0, speed 1.13 to 1.27, chain as in studio/002_gravity_off/voice.py. Do not use onyx (001) or fenrir any more.
-OUR OWN LOOK (owner's demand, 2026-12-24: "it looks too much like @lunarcheeseee, the texts must not be stolen"). Never use their sentences, their counter at the left edge or their quiet poetic tone.
-- Drawn as a separate transparent layer (overlay.js, film_ov.py), so texts can be changed without rendering the 3D again. Render the 3D clean first (window.NOHUD).
-- Type (owner's decision, 2026-12-24 03:48): the serif is back. Crimson Text, italic for spoken lines (96 px), regular for the opening question, numbers and end card. White with soft dark shadow, key words yellow #ffd43b, ice blue #8ff0ff in cold scenes. Poppins Medium for the switch label and stickers. Not Lilita One, no thick outlines.
-- Top centre: a dark pill with a real SWITCH for the thing of the day (GRAVITY on/off, OCEAN, SUN, ELEVATOR ...) plus a big number, below it 30 ticks that disappear one by one, facts as tilted stickers.
-- Words pop in when they are spoken and then behave like the topic: here they lose gravity and float off. Freeze them, melt them, blow them away in other topics.
-- Tone: cheeky, direct, second person, short. "Your coffee leaves first." "Congrats! You can fly." Always write new sentences, never translate or rephrase other people's lines.
+LOOK FOR ALL VIDEOS (owner's final decision, 2026-12-24 03:51: exactly like the first version of 002):
+- Type as in studio/002_gravity_off/scene.js, functions txt and hud: Crimson Text regular for the opening question (centre, 78 px) and the big counter (108 px), Crimson Text italic for the spoken lines (65 px, y 1262), Poppins Medium small caps for the two small counter lines. White, soft dark shadow, no outlines, no yellow words.
+- Counter at the upper left: label, big number, third line with a changing fact.
+- No switch, no pill, no ticks, no flying words (he tried that version and turned it down).
+- The sentences must be our own. He insisted that no text is stolen: never take over or rephrase lines, titles or counter labels from other creators.
+- Render tip: draw the 3D clean and put the text on a separate transparent layer (example in unused_switch_look/film_ov.py), then text changes take 4 minutes and not 15.
 Sound follows the physics (outside sounds die as the air thins). Silence just before the big hit.
 
 ## What the winners do (studied on TikTok, 2026-12-24, stills and captions, no sound)

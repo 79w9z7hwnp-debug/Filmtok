@@ -50,12 +50,12 @@ So: one event, one clear rule, a countdown until it ends or arrives.
 three.js world with 270 people, cars, umbrellas, boats, water blobs, sky and sea shaders, warm fog, bloom and film grade in one file. About 2 s per frame, 40 s of video render in about 25 minutes with two processes. film.py still 1,5,9 a.png gives a contact sheet.
 Reuse the helpers (inst, prop, fly, person, fogPatch, tex, hud). Build a NEW place and a new time of day for each topic: never the same beach twice in a row.
 VOICE FOR ALL VIDEOS (owner's decision, 2026-12-24 03:28): Kokoro sid 2 "bella", energetic woman, pitch factor 1.0, speed 1.13 to 1.27, chain as in studio/002_gravity_off/voice.py. Do not use onyx (001) or fenrir any more.
-LOOK FOR ALL VIDEOS (owner's final decision, 2026-12-24 03:51: exactly like the first version of 002):
-- Type as in studio/002_gravity_off/scene.js, functions txt and hud: Crimson Text regular for the opening question (centre, 78 px) and the big counter (108 px), Crimson Text italic for the spoken lines (65 px, y 1262), Poppins Medium small caps for the two small counter lines. White, soft dark shadow, no outlines, no yellow words.
+LOOK FOR ALL VIDEOS (owner's final decision, 2026-12-24 03:51: the look of the first version of 002, with our own new sentences):
+- Type as in studio/002_gravity_off/overlay.js, functions txt and hud: Crimson Text regular for the opening question (centre, 78 px) and the big counter (108 px), Crimson Text italic for the spoken lines (65 px, y 1262), Poppins Medium small caps for the two small counter lines. White, soft dark shadow, no outlines, no yellow words.
 - Counter at the upper left: label, big number, third line with a changing fact.
 - No switch, no pill, no ticks, no flying words (he tried that version and turned it down).
 - The sentences must be our own. He insisted that no text is stolen: never take over or rephrase lines, titles or counter labels from other creators.
-- Render tip: draw the 3D clean and put the text on a separate transparent layer (example in unused_switch_look/film_ov.py), then text changes take 4 minutes and not 15.
+- Render tip: draw the 3D clean and put the text on a separate transparent layer (example in studio/002_gravity_off/film_ov.py), then text changes take 4 minutes and not 15.
 Sound follows the physics (outside sounds die as the air thins). Silence just before the big hit.
 
 ## What the winners do (studied on TikTok, 2026-12-24, stills and captions, no sound)

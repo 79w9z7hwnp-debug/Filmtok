@@ -10,3 +10,4 @@ Platforms:
 | Checked | No. | Views | Avg watch | Full watch | Likes | Shares | Note |
 |---|---|---|---|---|---|---|---|
 | 2026-12-24 01:31 | 001 | 123 | 11.0 s of 49 s | 15% | 9 | 0 | Most left at 0:01 |
+| 2026-12-24 10:13 | 001 | 174 | 12.4 s of 49 s | 17% | 10 | 0 | 1 new follower. Still watching: 76% at 1 s, 49% at 3 s, 37% at 5 s, 26% at 10 s, then almost flat to 12% at the end. So the first 5 s decide everything |

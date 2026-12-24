@@ -50,9 +50,9 @@ So: one event, one clear rule, a countdown until it ends or arrives.
 three.js world with 270 people, cars, umbrellas, boats, water blobs, sky and sea shaders, warm fog, bloom and film grade in one file. About 2 s per frame, 40 s of video render in about 25 minutes with two processes. film.py still 1,5,9 a.png gives a contact sheet.
 Reuse the helpers (inst, prop, fly, person, fogPatch, tex, hud). Build a NEW place and a new time of day for each topic: never the same beach twice in a row.
 VOICE FOR ALL VIDEOS (owner's decision, 2026-12-24 03:28): Kokoro sid 2 "bella", energetic woman, pitch factor 1.0, speed 1.13 to 1.27, chain as in studio/002_gravity_off/voice.py. Do not use onyx (001) or fenrir any more.
-OUR OWN LOOK (owner's demand, 2026-12-24: "it looks too much like @lunarcheeseee, the texts must not be stolen"). Never use thin serif type, small caps labels, a counter at the left edge or quiet poetic italic sentences: that is their signature.
+OUR OWN LOOK (owner's demand, 2026-12-24: "it looks too much like @lunarcheeseee, the texts must not be stolen"). Never use their sentences, their counter at the left edge or their quiet poetic tone.
 - Drawn as a separate transparent layer (overlay.js, film_ov.py), so texts can be changed without rendering the 3D again. Render the 3D clean first (window.NOHUD).
-- Type: Lilita One, white with thick dark blue outline (#10162e), key words yellow #ffd43b, ice blue #8ff0ff in cold scenes. Rubik bold only on the small stickers.
+- Type (owner's decision, 2026-12-24 03:48): the serif is back. Crimson Text, italic for spoken lines (96 px), regular for the opening question, numbers and end card. White with soft dark shadow, key words yellow #ffd43b, ice blue #8ff0ff in cold scenes. Poppins Medium for the switch label and stickers. Not Lilita One, no thick outlines.
 - Top centre: a dark pill with a real SWITCH for the thing of the day (GRAVITY on/off, OCEAN, SUN, ELEVATOR ...) plus a big number, below it 30 ticks that disappear one by one, facts as tilted stickers.
 - Words pop in when they are spoken and then behave like the topic: here they lose gravity and float off. Freeze them, melt them, blow them away in other topics.
 - Tone: cheeky, direct, second person, short. "Your coffee leaves first." "Congrats! You can fly." Always write new sentences, never translate or rephrase other people's lines.

@@ -11,7 +11,7 @@ with sync_playwright() as p:
     if sys.argv[1]=='still':
         import cv2,numpy as np
         def comp(b,t):
-            i=cv2.imdecode(np.frombuffer(b,np.uint8),-1).astype(np.float32);c=cv2.VideoCapture('002_gravity_off.mp4');c.set(0,t*1000);bg=c.read()[1].astype(np.float32);a=i[...,3:]/255;return (bg*(1-a)+i[...,:3]*a).astype(np.uint8)
+            i=cv2.imdecode(np.frombuffer(b,np.uint8),-1).astype(np.float32);c=cv2.VideoCapture('b1.mp4' if t<18.6 else 'b2.mp4');c.set(0,(t if t<18.6 else t-560/30)*1000);bg=c.read()[1].astype(np.float32);a=i[...,3:]/255;return (bg*(1-a)+i[...,:3]*a).astype(np.uint8)
         ims=[];t0=time.time()
         for q in sys.argv[2].split(','): ims.append(cv2.resize(comp(J(float(q)),float(q)),(432,768),interpolation=cv2.INTER_AREA))
         print('s/frame',(time.time()-t0)/len(ims)); rows=[np.hstack(ims[i:i+5]) for i in range(0,len(ims),5)]; rows=[np.pad(r,((0,0),(0,2160-r.shape[1]),(0,0))) for r in rows]; cv2.imwrite(sys.argv[3],np.vstack(rows))

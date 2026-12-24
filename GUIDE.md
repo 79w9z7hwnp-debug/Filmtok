@@ -31,19 +31,14 @@ This is a small sample from one channel. Treat it as the best current guess and 
 **Risk on YouTube:** the "inauthentic content" rules are aimed at mass-produced, repetitive uploads and are judged for the whole channel. So every video needs a new place, a new camera idea and its own script. Never the same scene with other words. A skipped slot is better than a filler.
 **Hook:** the swipe decision falls in the first 1 to 2 seconds. Something must visibly move or go wrong before 1.0 s, not at 1.9 s as in 002.
 
-## Plan for 003 (2026-12-24 17:00, replaces the elevator): you are in Santa's sleigh and it will not slow down
-Only today makes sense for this. The search shows about ten clips on the physics of the sleigh, all cartoon explainers seen from outside, most around 1,000 views. We do FIRST PERSON, real 3D, night.
-Title idea: "Santa's Sleigh Won't Slow Down. You're In It." (check it again before use)
-Picture: sitting in the sleigh, gloves on the front rail, reins, eight generic reindeer ahead, sack of presents beside us, an original elf next to us who reacts. Snowy village with lit windows and smoke close below, later city lights, clouds, aurora, dawn line. Frame 1: already diving off a roof.
-Counters: SPEED (runs away) and OUTSIDE HEAT AT THE FRONT. Third line: what it has just overtaken.
-Calculated steps (air at -10 C, stagnation temperature T = T0 (1 + 0.2 M^2), valid as a rough estimate to about Mach 5):
-- Mach 1, 727 mph: 42 C / 108 F, the bells go silent behind you, windows shake after you have passed.
-- Mach 2, 1,454 mph: about 200 C / 392 F, sweets in the sack melt.
-- Mach 3, 2,181 mph: about 463 C / 866 F, wrapping paper burns.
-- Mach 5, 3,635 mph: about 1,305 C / 2,381 F, the runners glow orange to yellow.
-- Twist at 17,700 mph (7.9 km/s, orbital speed at ground level): you no longer come down. The ground curves away as fast as you fall. To stay near the roofs the reindeer have to pull DOWN.
-- 0 to 7.9 km/s in 28 s means about 29 g on average. Say that it is a cartoon assumption that you survive.
-Ending: loops into frame 1, or a question people can argue about. No burning animals or people, no gore: heat shows on runners, paper and air glow, the reindeer stay fine and slightly bored. That is the joke. No red-nosed reindeer and no reindeer names.
+## Best template now: studio/003_santa_sleigh (vehicle, first person, one runaway number)
+Learned from the top train video on TikTok (24.6K likes, stills): one simple growth rule said early ("doubles every ..."), one passenger whose face shows the danger, a joke object that suffers, strong motion blur, a new look every 3 to 5 s. Built that way:
+- Two layers per frame: world (canvas zoom blur towards the vanishing point) and vehicle in front of it, sharp. That is what makes it look fast. About 0.9 s per frame, the 36 s video renders in 8 minutes with two processes.
+- The backdrop is a ray traced planet in one shader: from street level to orbit without a cut (height in km is one number), with clouds, town lights, aurora, moon, stars.
+- Transparent additive meshes in the vehicle layer must write a sensible alpha, otherwise the sky behind them turns black.
+- Text sits in the sky at y 660 (nothing important there), below the counter; when a face fills the sky, move it to y 1410.
+- Passenger with big eyes, brows and mouth driven by one "fear" value. Reuse the idea with a new character, not the elf.
+- To change a few seconds, render only those frames and splice them in the compose step.
 
 ## Idea for 004 (20:00), only after the topic check
 Everyday machine + one runaway number, other place, no Christmas again: airport moving walkway, playground roundabout, car wash, revolving door, office chair, hotel treadmill. None of these has been checked yet.

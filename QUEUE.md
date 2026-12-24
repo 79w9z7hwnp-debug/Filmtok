@@ -2,7 +2,7 @@
 | Slot | No. | Topic | State | File |
 |---|---|---|---|---|
 | 2026-12-24 12:00 | 002 | Gravity switches off for 30 seconds | FINISHED and checked, only needs posting at 12:00 on TikTok ONLY, not on YouTube | videos/002_gravity_off.mp4 |
-| 2026-12-24 17:00 | 003 | Santa's sleigh in first person, it will not slow down (plan in GUIDE.md, section Plan for 003), TikTok AND YouTube | open | |
+| 2026-12-24 17:00 | 003 | Santa's sleigh in first person, it will not slow down | FINISHED and checked, only needs posting at 17:00 on TikTok AND YouTube | videos/003_santa_sleigh.mp4 |
 | 2026-12-24 20:00 | 004 | everyday machine with one runaway number (GUIDE.md, Idea for 004), topic check first, TikTok ONLY | open | |
 
 ## Texts for 002
@@ -10,3 +10,9 @@ TikTok caption: You have 30 seconds without gravity 🌍 Your coffee leaves firs
 (not used, 002 does not go on YouTube) YouTube title: 30 Seconds Without Gravity. What Do You Grab First? 🌍
 YouTube description: Your coffee leaves first. Then you, the cars and the whole pool. What are you grabbing first? AI voice, animated. #shorts #whatif #gravity
 Facts behind it: air pressure at the ground falls to about 34% after 25 s (Everest summit about 33%), about -98 F after 30 s, lift from Earth's spin about 0.028 m/s2 at 25 degrees latitude. Simplified model, estimates.
+
+## Texts for 003
+TikTok caption: You're in Santa's sleigh. And it won't slow down 🎅 Every 3 seconds the speed doubles. The elf panics, the presents burn, the reindeer do not care. Would you jump off or stay on? 👇 (AI voice) #christmas #santa #whatif #pov #3danimation #physics #fyp
+YouTube title: Santa's Sleigh Won't Slow Down. You're In It. 🎅
+YouTube description: Every 3 seconds the speed doubles. The elf panics, the presents burn, the reindeer do not care. AI voice, animated. #shorts #christmas #whatif
+Facts behind it: 30 mph doubled every 3 s gives 727 mph (Mach 1) at 13.8 s and about 17,500 mph after 27.6 s, roughly the speed of the space station, one lap about 90 minutes. Heat up front from T = T0 (1 + 0.2 M^2), rough estimate. Lava is about 1,200 C.

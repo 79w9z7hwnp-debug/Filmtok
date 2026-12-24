@@ -13,3 +13,5 @@ Platforms:
 |---|---|---|---|---|---|---|---|
 | 2026-12-24 01:31 | 001 | 123 | 11.0 s of 49 s | 15% | 9 | 0 | Most left at 0:01 |
 | 2026-12-24 10:13 | 001 | 174 | 12.4 s of 49 s | 17% | 10 | 0 | 1 new follower. Still watching: 76% at 1 s, 49% at 3 s, 37% at 5 s, 26% at 10 s, then almost flat to 12% at the end. So the first 5 s decide everything |
+| 2026-12-24 15:15 | 001 | 177 (TikTok) | 12.3 s of 49 s | 17% | 11 | 0 | YouTube: 1,336 views, 11 likes, 1 comment after 13 hours. The same video did about 7 times better on YouTube than on TikTok |
+| 2026-12-24 15:15 | 002 | 114 (TikTok) | 8.3 s of about 38 s | 9% | 5 | 0 | 3 hours online. Still watching: 66% at 1 s, 44% at 2 s, 36% at 3 s, 28% at 5 s, 22% at 10 s, 5% at the end. Start is weaker than 001, the calm opening costs viewers |

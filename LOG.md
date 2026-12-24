@@ -4,7 +4,7 @@
 | 2026-12-23 | 001 | Hole Through The Earth | videos/001_hole_through_earth.mp4 | Would you jump? 38 minutes to the other side. |
 
 Platforms:
-- 001: TikTok 2026-12-23, YouTube 2026-12-24 at about 02:00 (https://www.youtube.com/watch?v=jeReN47xjLU). This was a late extra upload of YESTERDAY's video, asked for by the channel owner. It is NOT the video of 2026-12-24: a new video 002 on another topic still has to go out on 2026-12-24 at 12:00 on BOTH TikTok and YouTube.
+- 001: TikTok 2026-12-23, YouTube 2026-12-24 at about 02:00 (https://www.youtube.com/watch?v=jeReN47xjLU). This was a late extra upload of YESTERDAY's video, asked for by the channel owner. It is NOT the video of 2026-12-24: video 002 goes out on 2026-12-24 at 12:00 on TikTok only. On YouTube the 17:00 video (003) is the one for 2026-12-24.
 
 # Numbers
 | Checked | No. | Views | Avg watch | Full watch | Likes | Shares | Note |

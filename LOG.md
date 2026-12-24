@@ -2,6 +2,7 @@
 | Date | No. | Title | File | Caption |
 |---|---|---|---|---|
 | 2026-12-23 | 001 | Hole Through The Earth | videos/001_hole_through_earth.mp4 | Would you jump? 38 minutes to the other side. |
+| 2026-12-24 12:00 | 002 | Gravity off for 30 seconds | videos/002_gravity_off.mp4 | You have 30 seconds without gravity. What are you grabbing first? (TikTok only) |
 
 Platforms:
 - 001: TikTok 2026-12-23, YouTube 2026-12-24 at about 02:00 (https://www.youtube.com/watch?v=jeReN47xjLU). This was a late extra upload of YESTERDAY's video, asked for by the channel owner. It is NOT the video of 2026-12-24: video 002 goes out on 2026-12-24 at 12:00 on TikTok only. On YouTube the 17:00 video (003) is the one for 2026-12-24.

@@ -1,6 +1,6 @@
 # Filmtok daily video: production guide
 
-TikTok account: FilmTok (@filmtok19). One new video a day, online at 12:00 Europe/Berlin, also as a YouTube Short.
+TikTok account: FilmTok (@filmtok19). THREE new videos a day (owner's decision, 2026-12-24), online at 12:00, 17:00 and 20:00 Europe/Berlin, each also as a YouTube Short.
 Everything on screen and spoken is in ENGLISH. Talk to the owner in German, plainly, no dashes used as punctuation.
 
 ## What the owner approved
@@ -79,8 +79,15 @@ Setup in a fresh workspace:
 - Caption: one short hook question, "(AI voice)", about 5 hashtags. English.
 - YouTube Shorts: the same file, same day, connector youtube, action upload_video, public, made_for_kids false. Title is the hook, under 70 characters. Description short, with "AI voice, animated" and 3 hashtags including #shorts.
 - The repo is public: no email addresses, account ids or other private data in it.
-- Before posting: read LOG.md and Windsor's action history. Never post twice on one day and never repeat a post whose result is unclear.
+- Before posting: read LOG.md and Windsor's action history. One video per slot (12:00, 17:00, 20:00), never the same video twice, and never repeat a post whose result is unclear.
 - After posting: add a line to LOG.md and push.
+
+## Slots and the queue
+- Each slot has its own run. Write the slot into every LOG.md line (for example "2026-12-24 17:00").
+- QUEUE.md lists finished videos that wait for a slot. If a video waits for your slot, check it and post it instead of building a new one, then mark it as posted. With time left, use it to build ahead for the next empty slot.
+- Runs can overlap. Always git pull --rebase before committing, and take a topic by writing it into QUEUE.md as "in work" and pushing BEFORE building.
+- Keep each video file under 25 MB, the repo grows by three files a day.
+- A missed slot is better than a bad video.
 
 ## Topic ideas (take the next unused one, or a better one)
 1. The Moon is getting closer every single day (tides, then it fills the sky, Roche limit)

@@ -10,7 +10,7 @@ Everything on screen and spoken is in ENGLISH. Talk to the owner in German, plai
 - German voice: Supertonic 3, sid 3 (female, MIT licence), speed 1.10 to 1.24, setup in the head of voice_de.py. It needs a newer sherpa-onnx in its own folder, Kokoro keeps the old one. Do not use the piper voices dii and miro, they forbid commercial use.
 - Write German like people talk, short, du form, not translated word for word. Decimal comma, German units and labels, ß and umlauts. Spoken German is longer than English: check that each line ends before the next one starts.
 - check_speech.py lets a speech recogniser listen to the finished files. Unclear words get another wording.
-- German caption: one hook, a question at the end, "(KI-Stimme)", 5 to 7 German hashtags.
+- German caption: one hook, a question at the end, "(KI-Stimme)", exactly 5 German hashtags.
 - File names: videos/NNN_topic.mp4 and videos/NNN_topic_de.mp4. Keep numbers of both channels apart in LOG.md.
 
 ## NEWEST FINDINGS (2026-12-25 23:00, read before choosing a topic)
@@ -70,6 +70,11 @@ What we take (principle only, never their topics, titles, shots or lines):
 3. The animal does the action in every shot. That also fixes our "star gone too long" problem.
 4. A small channel can do this: neither has 20K subscribers.
 CONSEQUENCE: "dog brings back something bigger" is too close to their dog fetching video (893K). Dropped. The tail wagging idea stays number 1, run the topic check again before building.
+
+**Caption, length and number of posts (studies read 23:40, all show links, not proof):**
+- HASHTAGS: TikTok takes at most 5 per post since 2025, further ones are only plain text. Our captions had 7 to 8. From now on EXACTLY 5, no more. Buffer (9.5M posts): 5 hashtags about 18% more reach than none, 3 about 11%. One of them #fyp, the others about the content. This replaces "5 to 7" in older text.
+- LENGTH: studies disagree. Virlo (70,787 videos, Oct to Nov 2026): under 15 s 1.40 times the views of similar videos, 15 to 30 s 1.03, 30 to 60 s 0.82. Buffer and Socialinsider: 1 to 3 minutes get the most views. Ours are 34 to 39 s, the weak range in Virlo's numbers. So the 20 to 25 s test makes sense, a 12 to 15 s one with a loop is worth a try after it.
+- HOW MANY PER DAY: Buffer (11.4M posts): 11 or more posts a week go with up to 34% more views per post than one a week, the normal post stays near 500 views, but the best tenth reaches about 10,000 instead of 3,700. So three a day is no mistake on TikTok as long as quality holds. A smaller analysis sees weaker engagement from three a day. A bad filler video still is not worth it.
 
 ## What the owner approved
 Video 001 "Hole Through The Earth" is the quality bar ("very good"). Same standard, new topic each day.
@@ -251,7 +256,7 @@ Setup in a fresh workspace:
 - Commit the video to videos/NNN_topic.mp4 on main, push, and use
   https://raw.githubusercontent.com/79w9z7hwnp-debug/Filmtok/<commit sha>/videos/NNN_topic.mp4
 - Windsor.ai for Social Media, connector tiktok_organic, action create_video_post, account FilmTok.
-- Caption: one short hook question, "(AI voice)", about 5 hashtags. English.
+- Caption: one short hook question, "(AI voice)", exactly 5 hashtags (TikTok limit). English.
 - The posting action has a switch is_ai_generated (TikTok's label for AI made content). Its description says to set it when AI made the video or its sound. Used since 007.
 - YouTube Shorts: ONLY the 17:00 video, the same file, connector youtube, action upload_video, public, made_for_kids false. Title is the hook, under 70 characters. Description short, with "AI voice, animated" and 3 hashtags including #shorts.
 - The repo is public: no email addresses, account ids or other private data in it.

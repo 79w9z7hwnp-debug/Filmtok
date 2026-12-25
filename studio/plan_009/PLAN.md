@@ -19,3 +19,5 @@ Loop: the wobble at the end leads into "Don't look down!".
 Moment to send to a friend: the friend who should hold the chair and is on the phone.
 Facts: 100 km is the common border of space (Karman line, a convention). Planes cruise at about 10 to 12 km. No air, cold and so on is ignored on purpose.
 Look: warm lamp light in the hands, cold wide world below, strong depth. Hands with work gloves (easier to build). Own 3D layer for hands, chair and socks, like in 006.
+
+Check 26 Dec: "changing a light bulb" alone is weak (almost all 1K to 2K views) and has many copies. The rule with looking down was not found. So the first picture must be the HEIGHT, not the bulb: open with the fast look down and the floor falling away in the first second. Title idea: "Every time you look down, you're 10 times higher" / "Jedes Mal, wenn du runterguckst, bist du zehnmal höher". Test this plan after 008, not before.

@@ -53,5 +53,8 @@ Platforms:
 | 2026-12-25 23:00 | 005 DE, 006 DE | 0 and 0 (Waswenn.0202) | none | none | 0 | 0 | Still 0 views |
 | 2026-12-25 23:35 | 007 | 329 (TikTok, English) | 12.8 s of 39 s | 11% | 6 | 0 | Still slowly growing |
 | 2026-12-25 23:35 | 007 DE | 1,007 (Waswenn.0202) | 14.6 s of 39 s | 16% | 36 | 0 | Only 3 more views in 35 minutes, the first push seems to be over. Comment: "hab nur zum Schluss geblinzelt" (viewers play along) |
+| 2026-12-25 23:50 | 005, 006, 007 | 422, 368, 333 (TikTok, English) | 9.2 s, 10.7 s, 12.6 s | 19%, 17%, 11% | 10, 9, 6 | 0 | Almost no growth any more, 98 to 99% from For You |
+| 2026-12-25 23:50 | 007 DE | 1,007 (Waswenn.0202) | 14.6 s of 39 s | 16% | 36 | 0 | Stopped, 99.5% from For You |
+| 2026-12-25 23:50 | 005 DE, 006 DE | 0 and 0 (Waswenn.0202) | none | none | 0 | 0 | 0% from For You, 100% own profile: never distributed |
 
 Waswenn.0202 (German) had no videos before 005.

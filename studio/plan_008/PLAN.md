@@ -50,3 +50,15 @@ Extra fact that fits our puppy: the dog in the grave was only about 7 months old
 Copy check again 26 Dec: dogs that rewind 10 seconds or 8 years exist (1.1K to 1.2K views), no sniffing one found.
 
 Test for comments (26 Dec): last text on the picture for 1.2 s and in the caption: "A: weiter schnüffeln / B: nach Hause?" (English "A: let him sniff / B: go home?"). The loop stays. The next dog video must begin with the answer that won. Reason in GUIDE.md, "THE VIEWER DECIDES".
+
+## Faster opening (26 Dec, about 01:10, replaces the first three rows of the table in both versions, voice times stay)
+| Time | Shot |
+|---|---|
+| 0.0 | face huge, looks at you |
+| 0.6 | very close: the nose dives down and touches the post, leash tight in your hand |
+| 1.3 | JUMP 1,000: wide, whole street is medieval, he is small in it, still sniffing |
+| 2.4 | low, from the ground: chickens or a pig run past his ears, he looks after them |
+| 3.6 | JUMP 2,000: the Roman boots right in front of his nose |
+| 4.7 | camera up along the soldier: he stares at the leash, then at you |
+| 5.9 | JUMP 5,000: standing stones, he lifts his leg |
+Counter jumps together with the picture. No fade, hard cuts.

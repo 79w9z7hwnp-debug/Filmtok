@@ -56,5 +56,6 @@ Platforms:
 | 2026-12-25 23:50 | 005, 006, 007 | 422, 368, 333 (TikTok, English) | 9.2 s, 10.7 s, 12.6 s | 19%, 17%, 11% | 10, 9, 6 | 0 | Almost no growth any more, 98 to 99% from For You |
 | 2026-12-25 23:50 | 007 DE | 1,007 (Waswenn.0202) | 14.6 s of 39 s | 16% | 36 | 0 | Stopped, 99.5% from For You |
 | 2026-12-25 23:50 | 005 DE, 006 DE | 0 and 0 (Waswenn.0202) | none | none | 0 | 0 | 0% from For You, 100% own profile: never distributed |
+| 2026-12-26 00:05 | 005, 006, 007 / 007 DE | 423, 369, 336 / 1,007 | 9.2 s, 10.7 s, 12.7 s / 14.6 s | 19%, 17%, 11% / 16% (from 23:50) | 10, 9, 7 / 36 | 0 (from 23:50) | Pushes are over. 005 DE and 006 DE still 0. No country data yet |
 
 Waswenn.0202 (German) had no videos before 005.

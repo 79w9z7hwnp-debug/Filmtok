@@ -42,6 +42,13 @@ OUR OWN LANE is what worked in 007 and what they do not have: an order to the VI
 Loops: replays can add watch time, but CapCut notes that no platform has confirmed a bonus for the loop itself. Do it when it fits the story, not as a trick.
 Voice: a TechSmith test (768 people, teaching videos) found that good voice quality counts more than AI or human. A UBC study of TikTok found less engagement with AI voices. So: clean sound, real pauses, lively pitch, no flat reading.
 
+## BIG FINDING 2026-12-25 23:40: WHO ACTUALLY SEES THE ENGLISH VIDEOS
+- TikTok, FilmTok, video 001 (the only one with country data so far): 84% of viewers in TURKEY, 9% in Germany, under 1% in the USA. So an English video ran in front of people who mostly do not have English as their language. That can explain much of the weak watch time. Check the other videos as soon as TikTok delivers their countries (field video_audience_countries_country).
+- FilmTok's 259 followers come from the old film clips and are spread over the world (Indonesia, Philippines, France, Mexico and so on, Germany 2%).
+- YouTube, same video 001: USA 454 of the 1,031 views in the ten listed countries, then India and Philippines 165 each. There the English version reaches English speakers.
+- TikTok says it uses, among other things, region, the language setting of the author, device language and above all behaviour. Tools that post through the official interface use the country the ACCOUNT is registered in, not the place of posting (Metricool about its own posting, ours works in a similar way, not verified).
+What follows: judge the English TikTok numbers with care. English belongs on YouTube first. On TikTok the German channel is the better bet as long as its viewers are in Germany: check that too.
+
 ## NEWEST FINDINGS (2026-12-25 23:00, read before choosing a topic)
 **Numbers after 3 hours for 007 (dog, every blink):** German 1,004 views, 36 likes, 3 new followers, 14.7 s average watch. English 255 views, 13.5 s. Still watching at 5 s: 51% German, 42% English. Compare English 005 (cat) 35% and 006 (snowball) 34%. English 007 held people longer at 5 s but only 11% watched to the end (005: 19%, 006: 17%). One video is no proof, treat it as the best current guess.
 What to try next: an animal with a face close to the camera from frame 1, one simple rule, a clear emotional arc. Tighten the second half.

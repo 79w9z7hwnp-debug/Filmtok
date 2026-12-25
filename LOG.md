@@ -51,5 +51,7 @@ Platforms:
 | 2026-12-25 23:00 | 007 | 255 (TikTok, English) | 13.5 s of 39 s | 11% | 5 | 0 | 3 hours online. Still watching: 81% at 1 s, 53% at 3 s, 42% at 5 s, 28% at 10 s, 9% at the end |
 | 2026-12-25 23:00 | 007 DE | 1,004 (Waswenn.0202) | 14.7 s of 39 s | 16% | 36 | 0 | 3 hours online, 3 new followers, best TikTok video so far. Still watching: 80% at 1 s, 60% at 3 s, 51% at 5 s, 37% at 10 s, 15% at the end |
 | 2026-12-25 23:00 | 005 DE, 006 DE | 0 and 0 (Waswenn.0202) | none | none | 0 | 0 | Still 0 views |
+| 2026-12-25 23:35 | 007 | 329 (TikTok, English) | 12.8 s of 39 s | 11% | 6 | 0 | Still slowly growing |
+| 2026-12-25 23:35 | 007 DE | 1,007 (Waswenn.0202) | 14.6 s of 39 s | 16% | 36 | 0 | Only 3 more views in 35 minutes, the first push seems to be over. Comment: "hab nur zum Schluss geblinzelt" (viewers play along) |
 
 Waswenn.0202 (German) had no videos before 005.

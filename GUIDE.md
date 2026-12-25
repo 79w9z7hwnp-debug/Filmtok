@@ -194,6 +194,7 @@ Setup in a fresh workspace:
   https://raw.githubusercontent.com/79w9z7hwnp-debug/Filmtok/<commit sha>/videos/NNN_topic.mp4
 - Windsor.ai for Social Media, connector tiktok_organic, action create_video_post, account FilmTok.
 - Caption: one short hook question, "(AI voice)", about 5 hashtags. English.
+- The posting action has a switch is_ai_generated (TikTok's label for AI made content). Its description says to set it when AI made the video or its sound. Used since 007.
 - YouTube Shorts: ONLY the 17:00 video, the same file, connector youtube, action upload_video, public, made_for_kids false. Title is the hook, under 70 characters. Description short, with "AI voice, animated" and 3 hashtags including #shorts.
 - The repo is public: no email addresses, account ids or other private data in it.
 - Before posting: read LOG.md and Windsor's action history. One video per slot (12:00, 17:00, 20:00), never the same video twice, and never repeat a post whose result is unclear.

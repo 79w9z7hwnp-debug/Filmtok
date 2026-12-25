@@ -49,6 +49,12 @@ Different topics and languages, so this is a guess, not proof. Test it in the ne
 
 **@butwhatwouldhappen checked again, about 43 hours after the first look:** still only 9 videos, subscribers 12.7K to 13.3K. Old videos keep growing without any new upload: air turns into water 1.6M to 2M, train 6.1M to 6.4M, elevator falls 1.5M to 1.6M, plane window 958K to 1M. The weak ones (fish, glass, pop star) hardly moved. So on YouTube a strong video keeps earning, more uploads are not what carries this channel. Their winners all put the viewer in a danger people know (elevator, train, plane, no air).
 
+**Craft check of our own files (23:25):**
+- STAR GONE TOO LONG: in 007 the dog is out of the picture from about 16 s to 36 s, half of the video. In that time the English audience falls from 22% to 11%. Rule for the next one: the star is in every scene, also when he is changed, tiny or only his tail shows. No stretch over 3 s without him.
+- TOO LONG: only about one in ten viewers sees the end at 34 to 39 s. Test the next video at 20 to 25 s, same number of ideas, no filler shots.
+- TEXT TOO SMALL: label lines above and below the counter are 24 and 27 px. Common advice for 1080x1920 is at least 48 px. Make them 48 px or drop one. Spoken lines (70 px) and the number (108 px) are fine.
+- SOUND LEVEL IS FINE: all videos at about -14 LUFS and loud from the first half second. But loudness hardly changes (range about 2 to 5 LU), so big moments do not hit. Put 0.3 to 0.5 s of near silence before the biggest moment.
+
 ## What the owner approved
 Video 001 "Hole Through The Earth" is the quality bar ("very good"). Same standard, new topic each day.
 He rejected: flat 2D cartoons, the popcorn mascot (it is only the profile picture), a tame voice, the voices onyx and fenrir.

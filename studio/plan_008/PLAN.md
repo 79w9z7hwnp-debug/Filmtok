@@ -63,7 +63,11 @@ Test for comments (26 Dec): last text on the picture for 1.2 s and in the captio
 | 5.9 | JUMP 5,000: standing stones, he lifts his leg |
 Counter jumps together with the picture. No fade, hard cuts.
 
-## Opening is built as a test (26 Dec, 00:25): studio/plan_008/opening
+## Opening is built as a test (26 Dec, 00:25): studio/plan_008/build
 First 6.8 s, seven shots, German test text. scene.js is the one of 007 with new sets (town, village with chickens, Roman soldier, standing stones), the leash and shoot(). Needs three@0.170 and the three fonts from studio/007_every_blink next to it. Set W and H back to 1080 and 1920 for the real film (about 6 s per frame, half size about 2 s).
 Checked with 2 pictures per second: never more than 3 neighbours alike, in 007 it was up to 5.
 Still to improve: village has sand and water (use grass and a path), houses in the first shot are bare boxes, soldier needs a mouth and feet that touch the ground, the chickens should have wings, text of the counter partly covers the dog's eye at 3.6 s (move it up).
+
+## Whole film is built as a draft (26 Dec, about 00:50): studio/plan_008/build
+14 shots, 20.6 s, German text and voice, sound and own music (snd8.py), text layer (t2.py, draft with drawtext). Village, houses, soldier, chickens and glove from the list above are fixed. The Stone Age dog has no collar. The owner has the draft (half resolution), nothing is posted. If he said something about it, that comes first.
+Missing for the real film: 1080x1920, English text and voice, own cover, the German opening of its own (table "Real own German version"), text layer in the style of 007, check the faces of the people in full size, 12.0 to 13.6 s is a quiet stretch (let the people turn their heads to the dog).

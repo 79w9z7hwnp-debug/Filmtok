@@ -5,7 +5,7 @@
 | 2026-12-24 17:00 | 003 | Santa's sleigh in first person, it will not slow down | POSTED on TikTok and YouTube 2026-12-24 17:00, do not post again | videos/003_santa_sleigh.mp4 |
 | 2026-12-24 20:00 | 004 | Revolving door that does not let you out and speeds up | POSTED on TikTok 2026-12-24 20:00, do not post again | videos/004_revolving_door.mp4 |
 | 2026-12-25 12:00 | 005 | You shrink by half every 3 seconds, and the cat noticed (Christmas tree, first person) | POSTED 2026-12-25 12:00 on FilmTok (English) and Waswenn.0202 (German), do not post again. Not on YouTube | videos/005_shrinking_cat.mp4 and videos/005_shrinking_cat_de.mp4 |
-| 2026-12-25 17:00 | 006 | A snowball that doubles every 3 seconds rolls at your chalet, and you threw it (alpine village, first person) | IN WORK (17:00 run, started 12:20) | videos/006_snowball.mp4 and videos/006_snowball_de.mp4 |
+| 2026-12-25 17:00 | 006 | You throw a snowball off a mountain and it doubles every 2 seconds (alpine village, snowman as passenger) | IN WORK, rendering | videos/006_snowball.mp4 and videos/006_snowball_de.mp4 |
 
 ## Texts for 002
 TikTok caption: You have 30 seconds without gravity 🌍 Your coffee leaves first. Then you, the cars and the whole pool. And then gravity comes back 😳 What are you grabbing first? 👇 (AI voice) #whatif #pov #gravity #simulation #3danimation #space #science #fyp
@@ -28,3 +28,11 @@ TikTok caption: You shrink by half every 3 seconds. And the cat just noticed �
 Facts behind it: 30 cm halved every 3 s gives 7.5 cm at 6 s, 2 cm at 11.7 s (a person in 1:87 model train scale), 2.95 mm at 20 s (the drop shown is about 4 mm wide), 0.29 mm at 30 s. House dust mites are about 0.2 to 0.3 mm long, have eight legs and no eyes. Whether you would survive being that small is ignored on purpose.
 Topic check: web search only. Several "you shrink 1 cm every second" clips exist, none found with a cat, a Christmas tree and first person.
 German TikTok caption (Waswenn.0202): Alle 3 Sekunden bist du nur noch halb so groß. Und die Katze hat es gemerkt 🐈 Erst rennst du vor der Pfote weg. Dann vor einer Spielzeugeisenbahn. Und dann triffst du, was in deinem Teppich wohnt 😳 Was hätte dich zuerst erwischt? 👇 (KI-Stimme) #katze #weihnachten #waswärewenn #pov #3danimation #wissen #fürdich
+
+## Texts for 006
+TikTok caption: You threw one snowball off a mountain. It doubles every 2 seconds ❄️ First it gets a snowman. Then the ski lift. 54 seconds later it's bigger than Earth 😳 At what second would you start running? 👇 (AI voice) #whatif #snowball #winter #pov #3danimation #physics #fyp
+German TikTok caption (Waswenn.0202): Du wirfst einen Schneeball vom Berg. Und alle 2 Sekunden wird er doppelt so groß ❄️ Erst holt er sich einen Schneemann. Dann den Skilift. Nach 54 Sekunden ist er größer als die Erde 😳 Ab welcher Sekunde wärst du gerannt? 👇 (KI-Stimme) #waswärewenn #schneeball #winter #pov #3danimation #wissen #fürdich
+YouTube title: Your Snowball Doubles Every 2 Seconds. Good Luck. ❄️
+YouTube description: First it gets a snowman. Then the ski lift. 54 seconds later it's bigger than Earth. AI voice, animated. #shorts #whatif #snowball
+Facts behind it: size = 10 cm x 2^(t/2). 1.8 m after 8.3 s, 93 m (Statue of Liberty with base, NPS) after 19.7 s, 330 m (Eiffel Tower) after 23.4 s, bigger than the Moon (3,475 km) after 50.1 s, bigger than Earth (12,742 km) after 53.8 s. Where the snow comes from and what gravity would do to it is ignored on purpose. The first shot runs slowed down, the counter shows the true size and age.
+Topic check: web search only, one clip with a snowball that doubles every second (Sisyphus) found, none with a mountain, village and first person.

@@ -24,7 +24,23 @@ Research on sharing: a 2026 University of Chicago thesis (5,645 TikToks) links s
 - **NEXT TOPIC: your dog brings back something bigger after every throw** (stick, tree, street sign, Moon). One search, no clip with this exact rule. Nearby clips: "throws twice as far every time" (1K), "dog gets bigger every fetch" (1.2K). Title and rule must be clearly different from those.
 - **SECOND, only with a new angle: the dog walk that goes 1,000 years back with every step.** Corrected 23:10: "how wolves became dogs" is crowded (one hit with 20.8M views, about ten recent copies, mostly under 2.1K). So never title it wolf becomes dog. The hook is the walk, the leash in your hand and the changing world, the wolf is the surprise at the end.
   Facts: oldest dogs proven by DNA about 15,800 (Turkey) and 14,200 years (Switzerland), studies of March 2026. Estimates for the split from wolves differ a lot, one 2015 study says 27,000 to 40,000 years. So at 1,000 years a step he is still a dog after 14 steps, and the wolf comes roughly between step 27 and 40. Say "about".
+- FULL too (checked 23:10): New Year countdown that does not stop at zero (a dozen clips within days), bed that sinks or will not let you go.
 - Do not post both dog ideas on the same day, and leave another kind of video between them.
+
+**First 12 seconds compared, one still per second (005 EN, 006 EN, 007 DE):**
+| | 007 dog | 005 cat | 006 snowball |
+|---|---|---|---|
+| Hook on screen | 2 words | 12 words | 3 words, then 8 more |
+| First new picture | at about 1 s | at about 8 s, same shot until then | at about 3 s |
+| Rule is said | about 3 s | 0 s | about 7 s |
+| Face | big, all the time | big for 8 s, then gone | gone after about 5 s |
+| Still watching at 5 s | 51% (EN 42%) | 35% | 34% |
+Different topics and languages, so this is a guess, not proof. Test it in the next video:
+1. Hook of 2 to 4 words, an order or a warning works ("Don't blink").
+2. First clear change by 1 s, rule spoken by 3 s, then a new picture about every 2 s.
+3. The face stays in the picture or comes back at least every 3 s.
+4. The small counter lines are hard to read at phone size: make them clearly bigger or drop them.
+**YouTube 23:10:** 001 1,407 views (68.6% average watched), 003 739, 006 only 3 after 6 hours. Check 006 again in the next run before drawing conclusions.
 
 ## What the owner approved
 Video 001 "Hole Through The Earth" is the quality bar ("very good"). Same standard, new topic each day.

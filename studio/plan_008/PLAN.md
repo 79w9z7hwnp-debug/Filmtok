@@ -62,3 +62,8 @@ Test for comments (26 Dec): last text on the picture for 1.2 s and in the captio
 | 4.7 | camera up along the soldier: he stares at the leash, then at you |
 | 5.9 | JUMP 5,000: standing stones, he lifts his leg |
 Counter jumps together with the picture. No fade, hard cuts.
+
+## Opening is built as a test (26 Dec, 00:25): studio/plan_008/opening
+First 6.8 s, seven shots, German test text. scene.js is the one of 007 with new sets (town, village with chickens, Roman soldier, standing stones), the leash and shoot(). Needs three@0.170 and the three fonts from studio/007_every_blink next to it. Set W and H back to 1080 and 1920 for the real film (about 6 s per frame, half size about 2 s).
+Checked with 2 pictures per second: never more than 3 neighbours alike, in 007 it was up to 5.
+Still to improve: village has sand and water (use grass and a path), houses in the first shot are bare boxes, soldier needs a mouth and feet that touch the ground, the chickens should have wings, text of the counter partly covers the dog's eye at 3.6 s (move it up).

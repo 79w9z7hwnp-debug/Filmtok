@@ -5,7 +5,7 @@
 | 2026-12-24 17:00 | 003 | Santa's sleigh in first person, it will not slow down | POSTED on TikTok and YouTube 2026-12-24 17:00, do not post again | videos/003_santa_sleigh.mp4 |
 | 2026-12-24 20:00 | 004 | Revolving door that does not let you out and speeds up | POSTED on TikTok 2026-12-24 20:00, do not post again | videos/004_revolving_door.mp4 |
 | 2026-12-25 12:00 | 005 | You shrink by half every 3 seconds, and the cat noticed (Christmas tree, first person) | POSTED 2026-12-25 12:00 on FilmTok (English) and Waswenn.0202 (German), do not post again. Not on YouTube | videos/005_shrinking_cat.mp4 and videos/005_shrinking_cat_de.mp4 |
-| 2026-12-25 17:00 | 006 | You throw a snowball off a mountain and it doubles every 2 seconds (alpine village, snowman as passenger) | FINISHED, waits for 17:00 (EN on FilmTok and YouTube, DE on Waswenn.0202) | videos/006_snowball.mp4 and videos/006_snowball_de.mp4 |
+| 2026-12-25 17:00 | 006 | You throw a snowball off a mountain and it doubles every 2 seconds (alpine village, snowman as passenger) | POSTED 2026-12-25 17:00 on FilmTok and YouTube (English) and Waswenn.0202 (German), do not post again | videos/006_snowball.mp4 and videos/006_snowball_de.mp4 |
 
 ## Texts for 002
 TikTok caption: You have 30 seconds without gravity 🌍 Your coffee leaves first. Then you, the cars and the whole pool. And then gravity comes back 😳 What are you grabbing first? 👇 (AI voice) #whatif #pov #gravity #simulation #3danimation #space #science #fyp

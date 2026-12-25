@@ -6,6 +6,7 @@
 | 2026-12-24 17:00 | 003 | Santa's sleigh won't slow down | videos/003_santa_sleigh.mp4 | You're in Santa's sleigh. And it won't slow down. Would you jump off or stay on? |
 | 2026-12-24 20:00 | 004 | Revolving door that doesn't let you out | videos/004_revolving_door.mp4 | You step into a revolving door. It doesn't let you out. At how many G would you let go? (TikTok only) |
 | 2026-12-25 12:00 | 005 | You shrink by half every 3 seconds, and the cat noticed | videos/005_shrinking_cat.mp4 and videos/005_shrinking_cat_de.mp4 | EN on FilmTok: You shrink by half every 3 seconds. And the cat just noticed. DE on Waswenn.0202: Alle 3 Sekunden bist du nur noch halb so groß. Und die Katze hat es gemerkt. (TikTok only) |
+| 2026-12-25 17:00 | 006 | A snowball that doubles every 2 seconds, and you threw it | videos/006_snowball.mp4 and videos/006_snowball_de.mp4 | EN on FilmTok and YouTube: You threw one snowball off a mountain. It doubles every 2 seconds. DE on Waswenn.0202: Du wirfst einen Schneeball vom Berg. Und alle 2 Sekunden wird er doppelt so groß. |
 
 Platforms:
 - 001: TikTok 2026-12-23, YouTube 2026-12-24 at about 02:00 (https://www.youtube.com/watch?v=jeReN47xjLU). This was a late extra upload of YESTERDAY's video, asked for by the channel owner. It is NOT the video of 2026-12-24: video 002 goes out on 2026-12-24 at 12:00 on TikTok only. On YouTube the 17:00 video (003) is the one for 2026-12-24.
@@ -13,6 +14,7 @@ Platforms:
 - 003: TikTok 2026-12-24 17:00 (https://www.tiktok.com/@filmtok19/video/7722901038004505876), YouTube 2026-12-24 17:00 (https://www.youtube.com/watch?v=RUpt_zqwEgw).
 - 004: TikTok 2026-12-24 20:00 (https://www.tiktok.com/@filmtok19/video/7722947371323116820). Not on YouTube.
 - 005: TikTok 2026-12-25 12:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7723194810659622145), German on Waswenn.0202 (https://www.tiktok.com/@waswenn.0202/video/7723194937767955745). Not on YouTube.
+- 006: 2026-12-25 17:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7723272124231617813), German on Waswenn.0202 (https://www.tiktok.com/@waswenn.0202/video/7723272244557843751), YouTube (https://www.youtube.com/watch?v=79I39iz9NQM).
 
 # Numbers
 | Checked | No. | Views | Avg watch | Full watch | Likes | Shares | Note |

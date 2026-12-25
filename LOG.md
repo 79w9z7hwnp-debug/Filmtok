@@ -36,5 +36,9 @@ Platforms:
 | 2026-12-25 16:41 | 004 | 96 (TikTok) | 7.2 s of 34 s | 10% | 5 | 0 | Stopped |
 | 2026-12-25 16:41 | 005 | 376 (TikTok, English) | 9.1 s of 34 s | 19% | 10 | 0 | Under 6 hours online and already the best TikTok video so far. Still watching: 76% at 1 s, 53% at 2 s, 43% at 3 s, 34% at 5 s, 23% at 10 s, 13% at the end. A close face, danger at once, one clear rule |
 | 2026-12-25 16:41 | 005 DE | 0 (Waswenn.0202) | none | 0% | 0 | 0 | First video of that channel, still 0 views after almost 6 hours. Check again, maybe the account is set to private or TikTok holds the video back |
+| 2026-12-25 17:15 | 001 to 004 | 181, 128, 42, 101 (TikTok) | 12.4, 7.3, 4.3, 7.1 s | 17, 8, 2, 10% | 11, 5, 0, 5 | 0 | All stopped |
+| 2026-12-25 17:15 | 005 | 395 (TikTok, English) | 9.0 s of 34 s | 19% | 10 | 0 | Still the best one |
+| 2026-12-25 17:15 | 006 | 9 (TikTok, English) | none yet | none | 1 | 0 | 1 comment, only minutes online |
+| 2026-12-25 17:15 | 005 DE, 006 DE | 0 and 0 (Waswenn.0202) | none | none | 0 | 0 | 005 DE has 0 views after 6 hours, the owner should check in the app if the account or the video is private |
 
 Waswenn.0202 (German) had no videos before 005.

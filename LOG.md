@@ -22,3 +22,9 @@ Platforms:
 | 2026-12-24 18:12 | 001 | 178 (TikTok) | 12.4 s of 49 s | 18% | 11 | 0 | Basically stopped |
 | 2026-12-24 18:12 | 002 | 119 (TikTok) | 7.7 s of 37 s | 9% | 5 | 0 | 7 hours online, basically stopped |
 | 2026-12-24 18:12 | 003 | 27 (TikTok) | 5.5 s of 36 s | 3% | 0 | 0 | Only 2 hours online, far too early to judge. No retention curve yet |
+| 2026-12-25 10:13 | 001 | 179 (TikTok) | 12.4 s of 49 s | 17% | 11 | 0 | Stopped |
+| 2026-12-25 10:13 | 002 | 122 (TikTok) | 7.6 s of 37 s | 9% | 5 | 0 | Stopped |
+| 2026-12-25 10:13 | 003 | 37 (TikTok) | 4.7 s of 36 s | 2% | 0 | 0 | 17 hours online, weakest so far. Still watching: 75% at 1 s, 44% at 2 s, 33% at 3 s, 22% at 5 s, 13% at 10 s, 0% at the end |
+| 2026-12-25 10:13 | 004 | 94 (TikTok) | 7.4 s of 34 s | 11% | 5 | 0 | 14 hours online, 1 new follower. Still watching: 78% at 1 s, 53% at 2 s, 42% at 3 s, 33% at 5 s, 18% at 10 s, 9% at the end. Better start than 002 and 003 |
+
+Waswenn.0202 (German) had no videos before 005.

@@ -25,6 +25,9 @@ Research on sharing: a 2026 University of Chicago thesis (5,645 TikToks) links s
 - **SECOND, only with a new angle: the dog walk that goes 1,000 years back with every step.** Corrected 23:10: "how wolves became dogs" is crowded (one hit with 20.8M views, about ten recent copies, mostly under 2.1K). So never title it wolf becomes dog. The hook is the walk, the leash in your hand and the changing world, the wolf is the surprise at the end.
   Facts: oldest dogs proven by DNA about 15,800 (Turkey) and 14,200 years (Switzerland), studies of March 2026. Estimates for the split from wolves differ a lot, one 2015 study says 27,000 to 40,000 years. So at 1,000 years a step he is still a dog after 14 steps, and the wolf comes roughly between step 27 and 40. Say "about".
 - FULL too (checked 23:10): New Year countdown that does not stop at zero (a dozen clips within days), bed that sinks or will not let you go.
+- Checked 23:15. FULL: water slide that never ends (a dozen, best 29K, most 1K to 6K), cable car or elevator cable that snaps (a dozen, best 3.1K), "do not wake the dog" (several, all around 1.3K), dog that drives a car (several, around 1K).
+- HOT but taken: "What If Your Cat Kept Knocking EVERYTHING Over?" 328K views in 3 days, while other cat and table clips from the same days mostly stay under 5K. Do not copy it. What it suggests: a pet doing its typical annoying habit, only without limit. That is also the "exactly my cat" moment that people send around. The dog that brings back bigger things fits this pattern.
+- More habits to check for copies before building: cat sits on whatever you need, dog digs a hole and does not stop, cat wants out, in, out through the door, dog barks at the doorbell.
 - Do not post both dog ideas on the same day, and leave another kind of video between them.
 
 **First 12 seconds compared, one still per second (005 EN, 006 EN, 007 DE):**

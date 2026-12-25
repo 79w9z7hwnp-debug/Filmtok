@@ -5,7 +5,7 @@ Checked for copies twice on YouTube (25 Dec 2026, about 23:35): none found with 
 Order to the viewer, first person, leash in the hand, dog in every shot, a number that jumps, a moment every owner knows, and a true ending with feeling. The last line turns the hook around.
 Suggestion: use the puppy with the red collar from 007 again, he did best. A character who returns gives people a reason to follow (see "Muss ja." below). New places, so it does not look like 007.
 
-## Script (about 20 to 24 s, estimate, measure with the real voice)
+## Script (pictures; exact times in st.json)
 | Time | Picture | English | German |
 |---|---|---|---|
 | 0.0 | His face huge, nose goes down to a lamp post, your hand pulls the leash | Don't let him sniff. | Lass ihn nicht schnüffeln. |
@@ -27,3 +27,6 @@ Caption question: How long does yours sniff at one lamp post? / Wie lange schnü
 - 14,000 years ago is the late Ice Age, already in a warmer phase in the Rhineland. No glacier in the picture there.
 - "Dogs smell time" is an idea of the researcher Alexandra Horowitz and has not been tested scientifically (NPR). Do not state it as a fact.
 - Places are not one spot: village, Romans, standing stones and Rhineland are freely combined. Soldiers' reaction is invented.
+
+## Measured with the real voices (25 Dec, 23:50)
+voice.py and voice_de.py in this folder speak the final lines, start times for both languages are in st.json. Spoken part ends at 19.9 s (English) and 20.1 s (German). So the film can be about 20.5 s long with the loop, half of 007. All lines fit into the same cuts in both languages. Small wording changes against the table above, the scripts are the newer version. Run with the older sherpa-onnx (<1.13) for English and the 2.x one for German, as in 007.

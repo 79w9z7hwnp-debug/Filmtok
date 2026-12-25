@@ -13,6 +13,17 @@ Everything on screen and spoken is in ENGLISH. Talk to the owner in German, plai
 - German caption: one hook, a question at the end, "(KI-Stimme)", exactly 5 German hashtags.
 - File names: videos/NNN_topic.mp4 and videos/NNN_topic_de.mp4. Keep numbers of both channels apart in LOG.md.
 
+## CHECKLIST FOR THE NEXT VIDEO (short version of everything learned on 2026-12-25; where older text below says something else, this wins. Owner's decisions always stay)
+1. TOPIC: one animal, one habit everybody knows, no limit, one number that grows. Take the next one from the order in NEWEST FINDINGS and search for copies again first.
+2. FIRST SECOND: the animal's face big in the picture, 2 to 4 words of hook, voice from 0.1 s, first change at 1 s. Rule spoken by 3 s.
+3. MIDDLE: new picture about every 2 s. The animal is in every scene. Before second 15 a moment that makes people think of their own pet.
+4. BIG MOMENT: 0.3 to 0.5 s of near silence before it.
+5. LENGTH: 20 to 25 s as a test. The end leads back into the first line.
+6. TEXT: nothing under 48 px. Look stays as the owner approved it.
+7. CAPTION: hook, one question, "(AI voice)" or "(KI-Stimme)", exactly 5 hashtags. AI label on.
+8. AFTERWARDS: compare with 007: still watching at 5 s (EN 42%, DE 51%), watched to the end (EN 11%, DE 16%), shares (0).
+Not more than one runaway machine or one dog per day. Never copy topics, titles, shots or lines of other channels.
+
 ## NEWEST FINDINGS (2026-12-25 23:00, read before choosing a topic)
 **Numbers after 3 hours for 007 (dog, every blink):** German 1,004 views, 36 likes, 3 new followers, 14.7 s average watch. English 255 views, 13.5 s. Still watching at 5 s: 51% German, 42% English. Compare English 005 (cat) 35% and 006 (snowball) 34%. English 007 held people longer at 5 s but only 11% watched to the end (005: 19%, 006: 17%). One video is no proof, treat it as the best current guess.
 What to try next: an animal with a face close to the camera from frame 1, one simple rule, a clear emotional arc. Tighten the second half.

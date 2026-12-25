@@ -73,6 +73,15 @@ Learned from the top train video on TikTok (24.6K likes, stills): one simple gro
 - Pitfalls: a moving object may not pass through the camera (check single frames around every hit), InstancedMesh with the same geometry must clone it, and after an action the camera has to follow the object, not stare at the rail.
 - Render: about 60 minutes for 35 s with two processes. To repair a part, render only those frames and splice them.
 
+## Fifth new template: studio/007_every_blink (one locked view, 16 looks, eyelid blink as the cut)
+- One camera, one spot, and every blink is a hard cut to a new time. The eyelids are drawn in the last pass (uniform ld), text stays on top. A new colour world every 1 to 3 s without any camera trick.
+- dog(k, old): own furry dog in three ages (puppy, grown, grey), pose() moves head, ears, lids, tongue, tail. Reuse the technique, not the dog in every video.
+- LK is one line per look: sky, sun, key light, fog, clouds, stars. mk holds one small landscape per look, built only when needed.
+- Emotional arc: cute, funny, sad, empty (nobody speaks at blink 7), huge, back to the puppy. The red collar connects all scenes.
+- No fast flashing back through the scenes: rapid bright and dark changes can be dangerous for some viewers.
+- Render about 4 s per frame, 49 minutes for 39 s with two processes. Start compose.sh with setsid, otherwise a tool timeout kills it.
+- Plane geometry turned into terrain needs the right winding, otherwise the ground is black.
+
 ## Topic check results for the next days (YouTube Shorts, 2026-12-24)
 Hot right now and still few good ones: swing that keeps speeding up (43K views in 2 days), playground merry-go-round (41K in 1 day). Both are fresh, so do not copy them, but toys and small machines clearly work. Full: elevator, snow, friction, lights out, clouds, gravity, frozen or transparent ocean, snow globe, bath drain. Not checked: airport walkway, car wash, office chair, treadmill, washing machine, cable car, escalator, shopping trolley, lawn mower.
 Prefer ONE runaway machine per day at most. Mix with other formats, so that the channel does not repeat itself.

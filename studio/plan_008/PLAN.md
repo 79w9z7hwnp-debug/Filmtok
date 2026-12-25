@@ -31,3 +31,20 @@ Caption question: How long does yours sniff at one lamp post? / Wie lange schnü
 ## Measured with the real voices (25 Dec, 23:50)
 voice.py and voice_de.py in this folder speak the final lines, start times for both languages are in st.json. Spoken part ends at 19.9 s (English) and 20.1 s (German). So the film can be about 20.5 s long with the loop, half of 007. All lines fit into the same cuts in both languages. Small wording changes against the table above, the scripts are the newer version. Run with the older sherpa-onnx (<1.13) for English and the 2.x one for German, as in 007.
 Speech recogniser heard every line correctly in both languages. "Das Grab" at the start of a sentence sounded like "das gab", so it now says "Dieses Grab".
+
+## Real own German version (26 Dec, about 00:05)
+Same rule, same length, same start times, but its own film, not the English picture with other text.
+| Time | English film | German film |
+|---|---|---|
+| 0.0 | his face huge at a lamp post, city, day | seen down the leash: your hand with a glove, he drags you through a snowy half-timbered street at dusk, his face turns to the camera at 0.6 s |
+| 1.3 | medieval village | medieval market, chickens run away |
+| 3.6 | Roman road, soldiers | Roman border tower in a German forest, one guard on top |
+| 5.9 | standing stones from the side | same stones, camera low between his legs, he aims at you by mistake |
+| 9.2 | fast: forest, cold land | fast: the river without a city, then snow wind |
+| 11.3 to 18 | fire, two people, their dog | same moment (it is the heart of the film), but seen from behind the other dog, moonlight instead of fire light at first |
+| 15.9 | "That grave is real." Text: Bonn-Oberkassel, Germany | "In Bonn. Das ist echt." Text: Bonn-Oberkassel, 1914 gefunden |
+| 19.0 | back at the lamp post | back in the snowy street |
+Own cover too. Post it at another time than the English one if the owner agrees.
+voice_de.py now says "In Bonn. Das ist echt.", the speech recogniser heard it correctly.
+Extra fact that fits our puppy: the dog in the grave was only about 7 months old (Wikipedia, Bonn-Oberkassel dog). Good for the caption or a pinned comment: "Der Hund im Grab war erst etwa 7 Monate alt."
+Copy check again 26 Dec: dogs that rewind 10 seconds or 8 years exist (1.1K to 1.2K views), no sniffing one found.

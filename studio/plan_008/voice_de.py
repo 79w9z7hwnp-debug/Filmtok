@@ -8,7 +8,7 @@ t=sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineT
 sr=24000;o='voice_de.wav'
 # start time in the video, text, speed
 import os
-L=[('Lass ihn nicht schnüffeln!', 1.12), ('Zu spät. Tausend Jahre zurück.', 1.2), ('Jedes Schnüffeln nochmal tausend.', 1.22), ('Fünftausend. Bitte nicht an den Stein!', 1.2), ('Er hört nicht auf.', 1.16), ('Vierzehntausend Jahre.', 1.1), ('Und die haben auch schon einen.', 1.14), ('Man hat sie zusammen begraben. Dieses Grab ist echt.', 1.18), ('Also lass ihn schnüffeln.', 1.06)]
+L=[('Lass ihn nicht schnüffeln!', 1.12), ('Zu spät. Tausend Jahre zurück.', 1.2), ('Jedes Schnüffeln nochmal tausend.', 1.22), ('Fünftausend. Bitte nicht an den Stein!', 1.2), ('Er hört nicht auf.', 1.16), ('Vierzehntausend Jahre.', 1.1), ('Und die haben auch schon einen.', 1.14), ('Man hat sie zusammen begraben. In Bonn. Das ist echt.', 1.18), ('Also lass ihn schnüffeln.', 1.06)]
 ST=json.load(open("st.json")) if os.path.exists("st.json") else [i*4.0 for i in range(9)]
 S=[(a,x,p) for a,(x,p) in zip(ST,L)]
 D=max(ST)+6; y=np.zeros(int(D*sr),np.float32); meta=[]

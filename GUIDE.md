@@ -49,6 +49,13 @@ Voice: a TechSmith test (768 people, teaching videos) found that good voice qual
 - TikTok says it uses, among other things, region, the language setting of the author, device language and above all behaviour. Tools that post through the official interface use the country the ACCOUNT is registered in, not the place of posting (Metricool about its own posting, ours works in a similar way, not verified).
 What follows: judge the English TikTok numbers with care. English belongs on YouTube first. On TikTok the German channel is the better bet as long as its viewers are in Germany: check that too.
 
+## PROOF THAT IT WORKS IN GERMAN (26 Dec, about 00:00)
+@Dash.animations1 on YouTube: 355 subscribers, 6 videos, German, plain low poly 3D. Views: diving board throws you higher every jump 443K, e-bike that does not slow down 164K, swimming pool that gets deeper 122K after 8 hours, drop tower 25K, suspension bridge 14K, swing 6.6K. Title always "Was, wenn ...", on the picture a small line for the place and two or three big words ("Immer höher?", one word in red).
+What we take as principle: German everyday places (Freibad, village, mountains), third person view with a small funny figure works too, very short picture text. We do not use their topics (board, e-bike, pool, tower, bridge, swing are taken).
+BIG CHANCE: we have no German YouTube channel. Three German films are finished (005, 006, 007) and only sit on TikTok, two of them with 0 views. The owner would have to create the channel and connect it. Until then nothing is posted there.
+Second ready plan, without an animal: studio/plan_009/PLAN.md ("Don't look down").
+NEVER build breath holding challenges: too close to the deadly blackout challenge.
+
 ## NEWEST FINDINGS (2026-12-25 23:00, read before choosing a topic)
 **Numbers after 3 hours for 007 (dog, every blink):** German 1,004 views, 36 likes, 3 new followers, 14.7 s average watch. English 255 views, 13.5 s. Still watching at 5 s: 51% German, 42% English. Compare English 005 (cat) 35% and 006 (snowball) 34%. English 007 held people longer at 5 s but only 11% watched to the end (005: 19%, 006: 17%). One video is no proof, treat it as the best current guess.
 What to try next: an animal with a face close to the camera from frame 1, one simple rule, a clear emotional arc. Tighten the second half.

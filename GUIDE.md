@@ -42,6 +42,8 @@ Different topics and languages, so this is a guess, not proof. Test it in the ne
 4. The small counter lines are hard to read at phone size: make them clearly bigger or drop them.
 **YouTube 23:10:** 001 1,407 views (68.6% average watched), 003 739, 006 only 3 after 6 hours. Check 006 again in the next run before drawing conclusions.
 
+**@butwhatwouldhappen checked again, about 43 hours after the first look:** still only 9 videos, subscribers 12.7K to 13.3K. Old videos keep growing without any new upload: air turns into water 1.6M to 2M, train 6.1M to 6.4M, elevator falls 1.5M to 1.6M, plane window 958K to 1M. The weak ones (fish, glass, pop star) hardly moved. So on YouTube a strong video keeps earning, more uploads are not what carries this channel. Their winners all put the viewer in a danger people know (elevator, train, plane, no air).
+
 ## What the owner approved
 Video 001 "Hole Through The Earth" is the quality bar ("very good"). Same standard, new topic each day.
 He rejected: flat 2D cartoons, the popcorn mascot (it is only the profile picture), a tame voice, the voices onyx and fenrir.

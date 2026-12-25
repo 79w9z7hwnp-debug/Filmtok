@@ -1,0 +1,29 @@
+# Plan for the next dog video: "Don't let him sniff" (not built yet, free to take)
+Checked for copies twice on YouTube (25 Dec 2026, about 23:35): none found with a dog whose sniffing jumps back in time. "Every step goes back" exists, so never use "every step" in the title. Search once more before building.
+
+## Why this one
+Order to the viewer, first person, leash in the hand, dog in every shot, a number that jumps, a moment every owner knows, and a true ending with feeling. The last line turns the hook around.
+Suggestion: use the puppy with the red collar from 007 again, he did best. A character who returns gives people a reason to follow (see "Muss ja." below). New places, so it does not look like 007.
+
+## Script (about 20 to 24 s, estimate, measure with the real voice)
+| Time | Picture | English | German |
+|---|---|---|---|
+| 0.0 | His face huge, nose goes down to a lamp post, your hand pulls the leash | Don't let him sniff. | Lass ihn nicht schnüffeln. |
+| 1.2 | Jump: the lamp post is a wooden fence, medieval village. Counter 1,000 | Too late. A thousand years back. | Zu spät. Tausend Jahre zurück. |
+| 3.5 | He looks at you, tail wags, sniffs again. 2,000. Roman road, soldiers stare at the leash | Every sniff, another thousand. | Jedes Schnüffeln: nochmal tausend. |
+| 6.0 | 5,000. Big standing stones. He lifts his leg at one (cut away in time) | Five thousand. Please, not that stone. | Fünftausend. Bitte nicht an den Stein. |
+| 9.0 | Fast: 8,000, 11,000, forest, open cold land, wind | He won't stop. | Er hört nicht auf. |
+| 11.5 | 14,000. Night, near silence for 0.4 s, a fire, a man and a woman. He pulls to them | Fourteen thousand. | Vierzehntausend. |
+| 13.5 | Next to them sits another dog. The two dogs sniff each other | And they already have one. | Und die haben auch schon einen. |
+| 16.0 | The fire, all of them together, text small: "Bonn-Oberkassel, Germany" | They were buried together. That grave is real. | Sie wurden zusammen begraben. Das Grab gibt es wirklich. |
+| 20.0 | Back at the lamp post. He looks up at you | So let him sniff. | Also lass ihn schnüffeln. |
+
+Loop: the last picture is the first one.
+Caption question: How long does yours sniff at one lamp post? / Wie lange schnüffelt deiner an einer Laterne?
+
+## Facts
+- Grave of Bonn-Oberkassel, found 1914: a man, a woman and a dog, about 14,000 years old. A study of 2018 (Janssens and others, Journal of Archaeological Science) reports teeth of a second dog. The young dog was very ill as a puppy and probably only lived on because people cared for him. Say "probably" if this is used. National Geographic, Leiden University, UCL.
+- Older proof of dogs exists (about 15,800 years, Turkey), so never say "the first dog".
+- 14,000 years ago is the late Ice Age, already in a warmer phase in the Rhineland. No glacier in the picture there.
+- "Dogs smell time" is an idea of the researcher Alexandra Horowitz and has not been tested scientifically (NPR). Do not state it as a fact.
+- Places are not one spot: village, Romans, standing stones and Rhineland are freely combined. Soldiers' reaction is invented.

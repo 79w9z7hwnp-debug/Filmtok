@@ -58,6 +58,13 @@ BIG CHANCE: we have no German YouTube channel. Three German films are finished (
 Second ready plan, without an animal: studio/plan_009/PLAN.md ("Don't look down").
 NEVER build breath holding challenges: too close to the deadly blackout challenge.
 
+## SECOND WAY THAT WORKS IN GERMAN: THE VIEWER DECIDES (26 Dec, about 01:00)
+@deinewahlpov (YouTube, 6.29K subscribers, 38 videos): simple 2D figures, you are the main character "Leon", every story has 3 or 4 parts and the comments choose A or B. 33 of 38 videos have 10K views or more, the middle value is 35K, the best 520K. Middle value by part: part 1 60K, part 2 28K, part 3 20K, part 4 36K. So part 1 brings new people, later parts lose about half and still do well.
+Title formula: everyday moment + "aber" + something impossible ("Dein Lehrer klopft an die Tür... aber er steht schon vor dir"). The 520K one has 239 comments. That is what we lack: we have 0 or 1.
+@kaya_storys (164 subscribers) changed from fact videos (1.4K to 6K) to such stories: 16K, 23K, 12K, then 4.6K, 1.3K and 4.5K. Helps, but wears off when a story gets long. First copies of the format are already around, some with only about 1K.
+FOR US, cheap test without changing our style: a real choice at the end, spoken and as text, and the next dog video starts with what won. 008: "A: weiter schnüffeln lassen. B: nach Hause." / "A: let him sniff. B: go home." Only ask when we really do it. No zombie or school stories, no copy of the A/B phone.
+Idea "your dog barks at the door but he lies next to you" is already taken (1.1K, similar one 5.6K).
+
 ## NEWEST FINDINGS (2026-12-25 23:00, read before choosing a topic)
 **Numbers after 3 hours for 007 (dog, every blink):** German 1,004 views, 36 likes, 3 new followers, 14.7 s average watch. English 255 views, 13.5 s. Still watching at 5 s: 51% German, 42% English. Compare English 005 (cat) 35% and 006 (snowball) 34%. English 007 held people longer at 5 s but only 11% watched to the end (005: 19%, 006: 17%). One video is no proof, treat it as the best current guess.
 What to try next: an animal with a face close to the camera from frame 1, one simple rule, a clear emotional arc. Tighten the second half.

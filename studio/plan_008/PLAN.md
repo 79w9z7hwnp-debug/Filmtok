@@ -48,3 +48,5 @@ Own cover too. Post it at another time than the English one if the owner agrees.
 voice_de.py now says "In Bonn. Das ist echt.", the speech recogniser heard it correctly.
 Extra fact that fits our puppy: the dog in the grave was only about 7 months old (Wikipedia, Bonn-Oberkassel dog). Good for the caption or a pinned comment: "Der Hund im Grab war erst etwa 7 Monate alt."
 Copy check again 26 Dec: dogs that rewind 10 seconds or 8 years exist (1.1K to 1.2K views), no sniffing one found.
+
+Test for comments (26 Dec): last text on the picture for 1.2 s and in the caption: "A: weiter schnüffeln / B: nach Hause?" (English "A: let him sniff / B: go home?"). The loop stays. The next dog video must begin with the answer that won. Reason in GUIDE.md, "THE VIEWER DECIDES".

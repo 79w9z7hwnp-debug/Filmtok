@@ -12,6 +12,7 @@ Platforms:
 - 002: TikTok 2026-12-24 12:00 (https://www.tiktok.com/@filmtok19/video/7722823699035933973). Not on YouTube.
 - 003: TikTok 2026-12-24 17:00 (https://www.tiktok.com/@filmtok19/video/7722901038004505876), YouTube 2026-12-24 17:00 (https://www.youtube.com/watch?v=RUpt_zqwEgw).
 - 004: TikTok 2026-12-24 20:00 (https://www.tiktok.com/@filmtok19/video/7722947371323116820). Not on YouTube.
+- 005: TikTok 2026-12-25 12:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7723194810659622145), German on Waswenn.0202 (https://www.tiktok.com/@waswenn.0202/video/7723194937767955745). Not on YouTube.
 
 # Numbers
 | Checked | No. | Views | Avg watch | Full watch | Likes | Shares | Note |

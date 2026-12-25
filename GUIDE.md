@@ -21,15 +21,15 @@ Research on sharing: a 2026 University of Chicago thesis (5,645 TikToks) links s
 **German 005 and 006 still have 0 views.** Reason unknown. The owner checked: both are normally online. Do not delete or repost before 72 hours are over (2026-12-28), blogs warn that reposting the same file can count as a duplicate. 007 was the first one with the AI label. Keep using the label.
 **Topic check (YouTube Shorts search, 2026-12-25):**
 - FULL, do not build: washing machine, hamster or pet that keeps growing (one hit with 487K, a dozen copies mostly around 1K), shadow that is late or early, every door is another year or place, car wash that never ends.
-- **Your dog brings back something bigger after every throw** (stick, tree, street sign, Moon). One search, no clip with this exact rule. Nearby clips: "throws twice as far every time" (1K), "dog gets bigger every fetch" (1.2K). Title and rule must be clearly different from those.
+- DROPPED: dog brings back something bigger after every throw (too close to a video with 893K views on another channel).
 - **SECOND, only with a new angle: the dog walk that goes 1,000 years back with every step.** Corrected 23:10: "how wolves became dogs" is crowded (one hit with 20.8M views, about ten recent copies, mostly under 2.1K). So never title it wolf becomes dog. The hook is the walk, the leash in your hand and the changing world, the wolf is the surprise at the end.
   Facts: oldest dogs proven by DNA about 15,800 (Turkey) and 14,200 years (Switzerland), studies of March 2026. Estimates for the split from wolves differ a lot, one 2015 study says 27,000 to 40,000 years. So at 1,000 years a step he is still a dog after 14 steps, and the wolf comes roughly between step 27 and 40. Say "about".
 - FULL too (checked 23:10): New Year countdown that does not stop at zero (a dozen clips within days), bed that sinks or will not let you go.
 - Checked 23:15. FULL: water slide that never ends (a dozen, best 29K, most 1K to 6K), cable car or elevator cable that snaps (a dozen, best 3.1K), "do not wake the dog" (several, all around 1.3K), dog that drives a car (several, around 1K).
-- HOT but taken: "What If Your Cat Kept Knocking EVERYTHING Over?" 328K views in 3 days, while other cat and table clips from the same days mostly stay under 5K. Do not copy it. What it suggests: a pet doing its typical annoying habit, only without limit. That is also the "exactly my cat" moment that people send around. The dog that brings back bigger things fits this pattern.
+- HOT but taken: "What If Your Cat Kept Knocking EVERYTHING Over?" 328K views in 3 days, while other cat and table clips from the same days mostly stay under 5K. Do not copy it. What it suggests: a pet doing its typical annoying habit, only without limit. That is also the "exactly my cat" moment that people send around. 
 - More habits to check for copies before building: cat sits on whatever you need, dog digs a hole and does not stop, cat wants out, in, out through the door, dog barks at the doorbell.
 - Checked 23:20, the pattern "pet habit without a limit" shows up again: "What If A Dog NEVER Stopped Digging?" 493K in 5 days, an older one 51K, another 13K (other copies 7 to 816). Together with the cat (328K) that is two fresh hits. Digging itself is taken. Purring louder: taken by a few, best 1.2K.
-- **NEW FAVOURITE, no copy found in one search: your dog's tail wags twice as fast every time you say "good boy".** Hook: "Don't say good boy." / German: "Sag nicht: Feiner Hund." One runaway number (wags per second), face always in the picture, every owner says these words. Escalation idea: cups fly, wind in the room, he lifts off like a helicopter, roof gone. End idea: silence, he looks at you, and you say it again (loops to the start). Order now: 1 tail, 2 bigger things after every throw, 3 dog walk back in time.
+- **NEW FAVOURITE, no copy found in one search: your dog's tail wags twice as fast every time you say "good boy".** Hook: "Don't say good boy." / German: "Sag nicht: Feiner Hund." One runaway number (wags per second), face always in the picture, every owner says these words. Escalation idea: cups fly, wind in the room, he lifts off like a helicopter, roof gone. End idea: silence, he looks at you, and you say it again (loops to the start). Order now: 1 tail, 2 dog walk back in time.
 - Do not post two dog ideas on the same day, and leave another kind of video between them.
 
 **First 12 seconds compared, one still per second (005 EN, 006 EN, 007 DE):**
@@ -54,6 +54,16 @@ Different topics and languages, so this is a guess, not proof. Test it in the ne
 - TOO LONG: only about one in ten viewers sees the end at 34 to 39 s. Test the next video at 20 to 25 s, same number of ideas, no filler shots.
 - TEXT TOO SMALL: label lines above and below the counter are 24 and 27 px. Common advice for 1080x1920 is at least 48 px. Make them 48 px or drop one. Spoken lines (70 px) and the number (108 px) are fine.
 - SOUND LEVEL IS FINE: all videos at about -14 LUFS and loud from the first half second. But loudness hardly changes (range about 2 to 5 LU), so big moments do not hit. Put 0.3 to 0.5 s of near silence before the biggest moment.
+
+**TWO CHANNELS THAT PROVE THE PATTERN (YouTube, 23:20, titles, stills and views only):**
+- @MezloxAnimates: 19.1K subscribers, only 61 videos, 3D like ours, one big counter at the top, short white lines. Formula: one ANIMAL, its typical habit, and it never stops. Worm keeps growing 3.5M, squirrel stuffs its cheeks 2.7M, dog never lets go 2M, anthill 1.9M, dog fetching 893K, beaver dam 717K, seal balances everything 604K, dog digging 493K. Of the 17 newest whose titles were read, 15 are above 300K, the two newest 88K and 8K.
+- @Infinite_Curiosityyyy: 5.84K subscribers, 96 videos. True stories: the ones listed got 2K to 30K. Then it switched to small daily annoyances without a limit: phone keeps dropping 1.9M, forgot where you parked 1.1M, cat knocks everything over 328K, scrolling on the toilet 304K. Others of that kind stay at 4K to 65K, so it is no guarantee.
+What we take (principle only, never their topics, titles, shots or lines):
+1. Everybody knows it from daily life in one second. No explanation needed.
+2. One action, no limit, one number that grows. End far beyond reason.
+3. The animal does the action in every shot. That also fixes our "star gone too long" problem.
+4. A small channel can do this: neither has 20K subscribers.
+CONSEQUENCE: "dog brings back something bigger" is too close to their dog fetching video (893K). Dropped. The tail wagging idea stays number 1, run the topic check again before building.
 
 ## What the owner approved
 Video 001 "Hole Through The Earth" is the quality bar ("very good"). Same standard, new topic each day.

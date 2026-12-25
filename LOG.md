@@ -28,5 +28,11 @@ Platforms:
 | 2026-12-25 10:13 | 002 | 122 (TikTok) | 7.6 s of 37 s | 9% | 5 | 0 | Stopped |
 | 2026-12-25 10:13 | 003 | 37 (TikTok) | 4.7 s of 36 s | 2% | 0 | 0 | 17 hours online, weakest so far. Still watching: 75% at 1 s, 44% at 2 s, 33% at 3 s, 22% at 5 s, 13% at 10 s, 0% at the end |
 | 2026-12-25 10:13 | 004 | 94 (TikTok) | 7.4 s of 34 s | 11% | 5 | 0 | 14 hours online, 1 new follower. Still watching: 78% at 1 s, 53% at 2 s, 42% at 3 s, 33% at 5 s, 18% at 10 s, 9% at the end. Better start than 002 and 003 |
+| 2026-12-25 16:41 | 001 | 179 (TikTok), 1,400 (YouTube) | 12.4 s of 49 s | 17% | 11 TikTok, 11 YouTube | 0 | Stopped on both |
+| 2026-12-25 16:41 | 002 | 126 (TikTok) | 7.3 s of 37 s | 8% | 5 | 0 | Stopped |
+| 2026-12-25 16:41 | 003 | 40 (TikTok), 722 (YouTube) | 4.3 s of 36 s | 2% | 0 TikTok, 4 YouTube | 0 | Weak on TikTok, 18 times more views on YouTube |
+| 2026-12-25 16:41 | 004 | 96 (TikTok) | 7.2 s of 34 s | 10% | 5 | 0 | Stopped |
+| 2026-12-25 16:41 | 005 | 376 (TikTok, English) | 9.1 s of 34 s | 19% | 10 | 0 | Under 6 hours online and already the best TikTok video so far. Still watching: 76% at 1 s, 53% at 2 s, 43% at 3 s, 34% at 5 s, 23% at 10 s, 13% at the end. A close face, danger at once, one clear rule |
+| 2026-12-25 16:41 | 005 DE | 0 (Waswenn.0202) | none | 0% | 0 | 0 | First video of that channel, still 0 views after almost 6 hours. Check again, maybe the account is set to private or TikTok holds the video back |
 
 Waswenn.0202 (German) had no videos before 005.

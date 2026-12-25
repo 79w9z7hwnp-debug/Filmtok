@@ -14,7 +14,7 @@ Everything on screen and spoken is in ENGLISH. Talk to the owner in German, plai
 - File names: videos/NNN_topic.mp4 and videos/NNN_topic_de.mp4. Keep numbers of both channels apart in LOG.md.
 
 ## CHECKLIST FOR THE NEXT VIDEO (short version of everything learned on 2026-12-25; where older text below says something else, this wins. Owner's decisions always stay)
-1. TOPIC: one animal, one habit everybody knows, no limit, one number that grows. Take the next one from the order in NEWEST FINDINGS and search for copies again first.
+1. TOPIC: follow the CORRECTION section right below. An order to the viewer, first person, a feeling, one big number. Search for copies again first, also with other words.
 2. FIRST SECOND: the animal's face big in the picture, 2 to 4 words of hook, voice from 0.1 s, first change at 1 s. Rule spoken by 3 s.
 3. MIDDLE: new picture about every 2 s. The animal is in every scene. Before second 15 a moment that makes people think of their own pet.
 4. BIG MOMENT: 0.3 to 0.5 s of near silence before it.
@@ -23,6 +23,21 @@ Everything on screen and spoken is in ENGLISH. Talk to the owner in German, plai
 7. CAPTION: hook, one question, "(AI voice)" or "(KI-Stimme)", exactly 5 hashtags. AI label on.
 8. AFTERWARDS: compare with 007: still watching at 5 s (EN 42%, DE 51%), watched to the end (EN 11%, DE 16%), shares (0).
 Not more than one runaway machine or one dog per day. Never copy topics, titles, shots or lines of other channels.
+
+## CORRECTION 2026-12-25 23:35: TOPIC ORDER (wins over every other order in this file)
+I went through ALL 48 listed videos of @MezloxAnimates and a second cat channel. Our two favourites are TAKEN:
+- Tail wagging: "What If A Dogs Tail Wiggled Faster Every Second?" 662K. DROPPED.
+- Cat fur that fills the flat and bursts out of the windows: "What If Your Cat Got 2x Fluffier Every Second?" 16K, the still shows exactly that picture. Plus husky fur 951K, sheep wool 3.7M. DROPPED.
+- "Do not say walk": ten or more clips, mostly 1K to 7K. DROPPED.
+- Cat longer (102K), cat zoomies faster (64K), cat in smaller boxes, cat bigger: all taken.
+RULE: "animal X does Y twice as much every second" is a full market. One strong channel owns it, copies mostly end around 1K. We learn its craft, we do not enter its topics.
+Craft worth knowing: 46 of its 48 listed videos have more than 250K. The biggest ones show the BODY doing something absurd: pufferfish 4.1M, wool 3.7M, worm 3.5M, pigeon poop 3.1M, cheeks 2.7M, dog holds on 2M, owl head 1.8M.
+OUR OWN LANE is what worked in 007 and what they do not have: an order to the VIEWER ("Don't blink"), first person, a real feeling, time as the big number.
+1. NEXT: the dog walk. Every step goes 1,000 years back, the leash is in your hand. Order as hook: "Don't take another step." No direct copy found in two searches. New dog, new places, must not look like 007.
+2. Look for more orders to the viewer with an animal ("Don't look away", "Don't let go"), check for copies first. Things that come closer when you blink or look away already exist.
+3. Between dog videos: one non-animal video.
+Loops: replays can add watch time, but CapCut notes that no platform has confirmed a bonus for the loop itself. Do it when it fits the story, not as a trick.
+Voice: a TechSmith test (768 people, teaching videos) found that good voice quality counts more than AI or human. A UBC study of TikTok found less engagement with AI voices. So: clean sound, real pauses, lively pitch, no flat reading.
 
 ## NEWEST FINDINGS (2026-12-25 23:00, read before choosing a topic)
 **Numbers after 3 hours for 007 (dog, every blink):** German 1,004 views, 36 likes, 3 new followers, 14.7 s average watch. English 255 views, 13.5 s. Still watching at 5 s: 51% German, 42% English. Compare English 005 (cat) 35% and 006 (snowball) 34%. English 007 held people longer at 5 s but only 11% watched to the end (005: 19%, 006: 17%). One video is no proof, treat it as the best current guess.

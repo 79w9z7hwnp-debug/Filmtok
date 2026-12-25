@@ -63,6 +63,16 @@ Learned from the top train video on TikTok (24.6K likes, stills): one simple gro
 - Render about 2.5 to 10 s per frame, 55 minutes in total with two processes (film.py r 0 252 s0.mp4, 252 459 s1.mp4, 459 813 s2.mp4, 813 1020 s3.mp4), then film_ov.py for the text layer.
 - The cat is grey on purpose, an orange one with big eyes looks like a known film cat.
 
+## Fourth new template: studio/006_snowball (huge outdoor world, one growing object, two layers)
+- One real sized alpine world in metres (600 m mountain, lake, village, 5,000 trees, ski lift) with ONE shared light shader. Terrain light is baked once at load, the shadow of the ball is calculated exactly in the shader, so the eclipse comes for free.
+- Foreground (rail, snowman, mittens) is its own small scene with its own camera, drawn on top. Good for a passenger with a face right in front of a giant world.
+- Hook idea: show the final disaster first, then "30 seconds ago" and jump back to the harmless start.
+- Payoff idea: a small object lost at the start (the glove) comes back at the end.
+- One text file for both languages (overlay.js looks at the page name). compose.sh builds both films.
+- A soft dark haze behind the text keeps white type readable on snow.
+- Pitfalls: a moving object may not pass through the camera (check single frames around every hit), InstancedMesh with the same geometry must clone it, and after an action the camera has to follow the object, not stare at the rail.
+- Render: about 60 minutes for 35 s with two processes. To repair a part, render only those frames and splice them.
+
 ## Topic check results for the next days (YouTube Shorts, 2026-12-24)
 Hot right now and still few good ones: swing that keeps speeding up (43K views in 2 days), playground merry-go-round (41K in 1 day). Both are fresh, so do not copy them, but toys and small machines clearly work. Full: elevator, snow, friction, lights out, clouds, gravity, frozen or transparent ocean, snow globe, bath drain. Not checked: airport walkway, car wash, office chair, treadmill, washing machine, cable car, escalator, shopping trolley, lawn mower.
 Prefer ONE runaway machine per day at most. Mix with other formats, so that the channel does not repeat itself.

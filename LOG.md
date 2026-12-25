@@ -46,5 +46,10 @@ Platforms:
 | 2026-12-25 20:05 | 006 | 323 (TikTok, English) | 11.1 s of 35 s | 17% | 8 | 0 | 3 hours online, faster start than 005 |
 | 2026-12-25 20:12 | 005 DE, 006 DE | 0 and 0 (Waswenn.0202) | none | none | 0 | 0 | Still 0 views |
 | 2026-12-25 20:12 | 007 DE | 77 (Waswenn.0202) | none yet | none | 0 | 0 | 12 minutes online. So the German account does get views. The AI label is one difference to 005 DE and 006 DE, not proven to be the reason |
+| 2026-12-25 23:00 | 005 | 417 (TikTok, English) | 9.2 s of 34 s | 19% | 10 | 0 | 11 hours online |
+| 2026-12-25 23:00 | 006 | 366 (TikTok, English) | 10.7 s of 35 s | 17% | 9 | 0 | 6 hours online, 34% still watching at 5 s |
+| 2026-12-25 23:00 | 007 | 255 (TikTok, English) | 13.5 s of 39 s | 11% | 5 | 0 | 3 hours online. Still watching: 81% at 1 s, 53% at 3 s, 42% at 5 s, 28% at 10 s, 9% at the end |
+| 2026-12-25 23:00 | 007 DE | 1,004 (Waswenn.0202) | 14.7 s of 39 s | 16% | 36 | 0 | 3 hours online, 3 new followers, best TikTok video so far. Still watching: 80% at 1 s, 60% at 3 s, 51% at 5 s, 37% at 10 s, 15% at the end |
+| 2026-12-25 23:00 | 005 DE, 006 DE | 0 and 0 (Waswenn.0202) | none | none | 0 | 0 | Still 0 views |
 
 Waswenn.0202 (German) had no videos before 005.

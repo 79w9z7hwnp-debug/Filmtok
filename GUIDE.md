@@ -13,6 +13,17 @@ Everything on screen and spoken is in ENGLISH. Talk to the owner in German, plai
 - German caption: one hook, a question at the end, "(KI-Stimme)", 5 to 7 German hashtags.
 - File names: videos/NNN_topic.mp4 and videos/NNN_topic_de.mp4. Keep numbers of both channels apart in LOG.md.
 
+## NEWEST FINDINGS (2026-12-25 23:00, read before choosing a topic)
+**Numbers after 3 hours for 007 (dog, every blink):** German 1,004 views, 36 likes, 3 new followers, 14.7 s average watch. English 255 views, 13.5 s. Still watching at 5 s: 51% German, 42% English. Compare English 005 (cat) 35% and 006 (snowball) 34%. English 007 held people longer at 5 s but only 11% watched to the end (005: 19%, 006: 17%). One video is no proof, treat it as the best current guess.
+What to try next: an animal with a face close to the camera from frame 1, one simple rule, a clear emotional arc. Tighten the second half.
+**Shares are 0 on every video.** Build in one moment people want to send to a specific person ("this is your dog"), and put it before second 15.
+**German 005 and 006 still have 0 views.** Reason unknown. 007 was the first one with the AI label. Keep using the label.
+**Topic check (YouTube Shorts search, 2026-12-25):**
+- FULL, do not build: washing machine, hamster or pet that keeps growing (one hit with 487K, a dozen copies mostly around 1K), shadow that is late or early, every door is another year or place, car wash that never ends.
+- Next topic, no direct copy found in one search: **every step on the dog walk goes 1,000 years back, and your dog slowly turns into a wolf.** Work out the real dates first (dogs split from wolves at least about 15,000 years ago, look it up). The dog stays loyal at the end: that is the moment to share. New place and new dog, it must not look like 007.
+- Second: **your dog brings back something bigger after every throw** (stick, tree, street sign, Moon). Nearby clips exist ("throws twice as far every time", "dog gets bigger every fetch"), so the title and the rule must be clearly different.
+- Do not post both dog ideas on the same day, and leave another kind of video between them.
+
 ## What the owner approved
 Video 001 "Hole Through The Earth" is the quality bar ("very good"). Same standard, new topic each day.
 He rejected: flat 2D cartoons, the popcorn mascot (it is only the profile picture), a tame voice, the voices onyx and fenrir.

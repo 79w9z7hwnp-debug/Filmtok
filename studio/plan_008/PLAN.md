@@ -15,7 +15,7 @@ Suggestion: use the puppy with the red collar from 007 again, he did best. A cha
 | 9.0 | Fast: 8,000, 11,000, forest, open cold land, wind | He won't stop. | Er hört nicht auf. |
 | 11.5 | 14,000. Night, near silence for 0.4 s, a fire, a man and a woman. He pulls to them | Fourteen thousand. | Vierzehntausend. |
 | 13.5 | Next to them sits another dog. The two dogs sniff each other | And they already have one. | Und die haben auch schon einen. |
-| 16.0 | The fire, all of them together, text small: "Bonn-Oberkassel, Germany" | They were buried together. That grave is real. | Sie wurden zusammen begraben. Das Grab gibt es wirklich. |
+| 16.0 | The fire, all of them together, text small: "Bonn-Oberkassel, Germany" | They were buried together. That grave is real. | Man hat sie zusammen begraben. Dieses Grab ist echt. |
 | 20.0 | Back at the lamp post. He looks up at you | So let him sniff. | Also lass ihn schnüffeln. |
 
 Loop: the last picture is the first one.
@@ -30,3 +30,4 @@ Caption question: How long does yours sniff at one lamp post? / Wie lange schnü
 
 ## Measured with the real voices (25 Dec, 23:50)
 voice.py and voice_de.py in this folder speak the final lines, start times for both languages are in st.json. Spoken part ends at 19.9 s (English) and 20.1 s (German). So the film can be about 20.5 s long with the loop, half of 007. All lines fit into the same cuts in both languages. Small wording changes against the table above, the scripts are the newer version. Run with the older sherpa-onnx (<1.13) for English and the 2.x one for German, as in 007.
+Speech recogniser heard every line correctly in both languages. "Das Grab" at the start of a sentence sounded like "das gab", so it now says "Dieses Grab".

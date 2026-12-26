@@ -11,8 +11,8 @@ Ours is different because: same two friends as in 008 (orange hoodie = you, gree
 | 0 | First person in the cockpit door: both pilots hang in their seats, warning light, clouds rush by | Beide Piloten sind ohnmächtig! | Both pilots are out cold! |
 | 2.5 | Friend behind you holds snacks, chews, stops chewing | Und dein Kumpel hat Hunger. | And your friend is hungry. |
 | 5 | You pull the pilot back from the wheel, sit down, hundred switches | Setz dich. Nichts anfassen! | Sit down. Touch nothing! |
-| 8 | Friend leans on a switch, all lights go off and on, passengers scream | Das galt auch für dich! | That means you too! |
-| 11 | Calm: the wheel moves by itself | Gute Nachricht: Der Autopilot fliegt noch. | Good news: the autopilot is still flying. |
+| 8 | Friend leans on a switch, all lights go off and on, passengers scream | Das galt auch für dich! | I meant you too! |
+| 11 | Calm: the wheel moves by itself | Zum Glück fliegt der Autopilot noch. | Luckily the autopilot is still flying. |
 | 15 | You put the headset on, thumb on the button on the wheel | Kopfhörer auf. Knopf am Steuer drücken. Hilfe rufen! | Headset on. Press the button on the wheel. Call for help! |
 | 20 | Tower: controller spills coffee | Der Tower erklärt dir jeden Schritt. | The tower explains every step. |
 | 24 | Friend sits in the other seat and pulls the wheel, plane tilts, snacks and pilot's cap float | Nicht DU! | Not YOU! |
@@ -21,11 +21,11 @@ Ours is different because: same two friends as in 008 (orange hoodie = you, gree
 | 36 | Wheels come out, plane shakes | Räder raus. Langsamer! | Wheels down. Slower! |
 | 40 | First bounce, second bounce, friend hits the ceiling | Eins. Zwei. Drei. Steht! | One. Two. Three. Stopped! |
 | 45 | Silence. Applause from the cabin | Alle leben. | Everyone is alive. |
-| 48 | Card and small drawing: flip-flops on pedals | 2022 hat das wirklich einer geschafft. In Flipflops. | In 2022 someone really did it. In flip-flops. |
+| 48 | Card and small drawing: flip-flops on pedals | 2022 hat das wirklich ein Passagier geschafft, mit einem kleinen Flugzeug und in Flipflops. | In 2022 a passenger really did this, in a small plane and in flip-flops. |
 | 53 | Pilot wakes up: "Sind wir schon da?" Loop: he faints again when he sees the friend at the wheel | Sind wir schon da? | Are we there yet? |
 
 ## Facts (checked)
-- May 2022, Florida: a passenger without flying experience landed a single-engine Cessna 208 with help from a controller who was also a flight instructor, after the pilot collapsed. He wore a T-shirt, shorts and flip-flops (FAA podcast, NBC News, USA Today Network). It was a SMALL plane: say so in the caption. Do not use his name or face.
+- May 2022, Florida: a passenger without flying experience landed a single-engine Cessna 208 with help from a controller who was also a flight instructor, after the pilot collapsed. He wore a T-shirt, shorts and flip-flops (FAA podcast, NBC News, USA Today Network). It was a SMALL plane: say so in the voice line and in the caption. Do not use his name or face.
 - No passenger has ever landed an airliner (CNN, 2022). Never claim it.
 - The talk button sits on the control wheel, let go to listen (Business Jet Traveler).
 - Everything else is comedy. No crash, nobody hurt.

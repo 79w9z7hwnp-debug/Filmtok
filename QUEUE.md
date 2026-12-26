@@ -47,10 +47,15 @@ Facts behind it: jumps of 1 hour, 10 hours, 100 hours and so on, added up: 4.6 d
 Topic check: web search only. Clips where something comes closer with every blink exist, and a game where blinking moves time forward. None found with a dog and jumps that get ten times longer.
 
 ## Texts for 008
-TikTok caption: Your roller coaster bar just opened. At the very top 🎢 Your friend is still laughing. Then your shoe is gone 😳 Hold on or duck down? 👇 (AI voice) #rollercoaster #whatif #pov #3danimation #fyp
-German TikTok caption (Waswenn.0202): Dein Bügel in der Achterbahn ist gerade aufgegangen. Ganz oben 🎢 Dein Kumpel lacht noch. Dann ist dein Schuh weg 😳 Festhalten oder ducken? 👇 (KI-Stimme) #achterbahn #waswärewenn #pov #3danimation #fürdich
+TikTok caption: Your roller coaster bar opens at the very top and your friend is still laughing 🎢 Your shoe is the first thing to go. Would you hold on or duck down? 👇 (AI voice) #rollercoaster #whatif #pov #3danimation #fyp
+German TikTok caption (Waswenn.0202): Ganz oben in der Achterbahn geht dein Bügel auf und dein Kumpel lacht noch 🎢 Als Erstes ist dein Schuh weg. Würdest du dich festhalten oder ducken? 👇 (KI-Stimme) #achterbahn #waswärewenn #pov #3danimation #fürdich
 YouTube title: What If Your Roller Coaster Bar Opened? 🎢
-YouTube description: At the very top. Your friend is still laughing. AI voice, animated. Real bars lock several times over, this is a cartoon. #shorts #whatif #rollercoaster
+YouTube description: The bar opens at the very top and your friend is still laughing. AI voice, animated. Real bars lock several times over, this is a cartoon. #shorts #whatif #rollercoaster
 AI label ON everywhere.
 Facts behind it: in a loop taken fast enough riders are pressed into the seat, on the top of hills they lift off (airtime). Exaggerated on purpose, nobody gets hurt.
 Topic check: several clips with this question exist (24K to 53K, others under 3K). Ours differs: funny, first person and friend, second round as the ending.
+
+## Texts for 009
+TikTok caption: Both pilots passed out and your friend keeps touching the switches ✈️ In 2022 a passenger with no flying experience really landed a small plane in Florida, in flip-flops. Would you take the wheel? 👇 (AI voice) #airplane #whatif #pov #3danimation #fyp
+German TikTok caption (Waswenn.0202): Beide Piloten sind ohnmächtig und dein Kumpel fasst ständig die Schalter an ✈️ 2022 hat ein Passagier ohne Flugerfahrung in Florida wirklich ein kleines Flugzeug gelandet, in Flipflops. Würdest du dich ans Steuer setzen? 👇 (KI-Stimme) #flugzeug #waswärewenn #pov #3danimation #fürdich
+AI label ON everywhere.

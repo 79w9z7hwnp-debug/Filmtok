@@ -358,3 +358,11 @@ Setup in a fresh workspace:
 8. You are one second ahead of everyone else
 9. A single grain of sand hits Earth at almost light speed
 10. You ride an elevator to space
+
+## CAPTIONS: do not repeat the same skeleton (26 Dec)
+Captions 002 to 007 mostly had the same build: short sentence, short sentence, "First ... Then ... And then", 😳, question. That reads like a machine. Rules:
+- Write one normal sentence that joins situation and joke ("and", "because"), then one concrete detail, then one question people can answer.
+- Read the last two captions first and use a different opening and order.
+- No chains of three or more tiny sentences, no "Good news:" style colon reveals, no dashes.
+- A true fact needs its limits in the same sentence (example: SMALL plane). Never add a fact that is not in the facts list.
+- In the spoken lines short sentences stay: they have to fit the shots.

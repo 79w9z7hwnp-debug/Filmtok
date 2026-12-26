@@ -12,6 +12,10 @@ TEST FOR EVERY IDEA FROM NOW ON, before any building:
 4. There is proof that people watch this kind (views on comparable shorts), not only that nobody has made it. "No copies found" can simply mean nobody cares.
 This wins over every older topic order in this file.
 
+WHAT PEOPLE DO WATCH (views read on 26 Dec, two small channels): train never stops accelerating 6.4M, air turns into water 2M, you keep dropping your phone 1.9M, elevator falls from the top floor 1.6M, forgot where you parked 1.2M, plane window breaks 1M. The same channels with odd ideas: fish can fly 83K, pop star shrinks with every beat 99K, Earth turns to glass 106K. So: a known everyday thing goes wrong and gets worse.
+Checked for us: Ferris wheel breaks loose = clear idea but about ten clips around 1K to 1.4K, DROPPED. Roller coaster bar opens during the ride = several clips with 24K, 25K, 34K, 39K and 53K, others under 3K, so interest is there but it needs a strong film.
+NEXT TOPIC, unless the owner picks another one: "Was, wenn dein Bügel in der Achterbahn aufgeht?" / "What if your roller coaster bar opened?" First person, your own hands on the bar, it clicks open on the way up, you see the drop. No injuries shown, funny ending. Show the owner a few stills and the title BEFORE building the whole film.
+
 ## TWO TIKTOK CHANNELS (owner's decision, 2026-12-24 evening)
 - FilmTok (@filmtok19): English. Waswenn.0202: GERMAN. Every slot (12:00, 17:00, 20:00) posts the SAME video on both, at the same time, each in its own language. Never the English file on the German channel or the other way round. YouTube stays English and only at 17:00. Starts with 005, videos 001 to 004 are not posted again in German.
 - Render the picture once WITHOUT text (film.py), then make two text layers, two voices and two mixes. The German version costs about 10 minutes extra. Example: studio/005_shrinking_cat (voice_de.py, overlay_de.js, ov_de.html, OV=ov_de python3 film_ov.py r 0 N ov_de.mov, python3 snd.py voice_de.wav mix_de.wav).

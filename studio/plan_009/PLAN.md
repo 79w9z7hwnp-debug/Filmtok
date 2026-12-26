@@ -1,3 +1,5 @@
+# ON HOLD SINCE 26 DEC 2026, same weakness as plan 008 (needs a rule to be understood). Do not build.
+
 # Plan without an animal: "Don't look down" (not built yet, free to take)
 Copies: the bare title "Don't look down" exists often (mostly 1K to 7K). The rule "every look down puts you ten times higher" was not found in two searches (25 Dec 2026). Title must carry the rule. Search again before building.
 

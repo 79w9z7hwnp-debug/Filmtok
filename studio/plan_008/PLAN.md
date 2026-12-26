@@ -1,3 +1,5 @@
+# DROPPED BY THE OWNER ON 26 DEC 2026. DO NOT BUILD, DO NOT POST.
+
 # Plan for the next dog video: "Don't let him sniff" (not built yet, free to take)
 Checked for copies twice on YouTube (25 Dec 2026, about 23:35): none found with a dog whose sniffing jumps back in time. "Every step goes back" exists, so never use "every step" in the title. Search once more before building.
 

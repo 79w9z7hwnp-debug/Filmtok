@@ -3,6 +3,15 @@
 TikTok account: FilmTok (@filmtok19). THREE new videos a day (owner's decision, 2026-12-24), online on TikTok at 12:00, 17:00 and 20:00 Europe/Berlin. YOUTUBE: only ONE a day for now, the 17:00 video (owner's decision, 2026-12-24 04:02, trial phase). The 12:00 and 20:00 videos do not go on YouTube.
 Everything on screen and spoken is in ENGLISH. Talk to the owner in German, plainly, no dashes used as punctuation.
 
+## STOP, READ FIRST (owner, 26 Dec 01:05): "Don't let him sniff" (plan 008) IS DROPPED. DO NOT BUILD IT, DO NOT POST IT.
+His words in short: he does not get the point of the video, who cares about "1,000 years back", make videos that people are interested in. Plan 009 ("Don't look down", ten times higher per look) has the same weakness and is on hold too.
+TEST FOR EVERY IDEA FROM NOW ON, before any building:
+1. A stranger understands it from the title alone in one second, without learning a rule.
+2. It is a situation people know or fear themselves, and they want to know how it ends.
+3. Say it to a friend: does he ask "and then?" If he asks "huh?" or "so what?", drop it.
+4. There is proof that people watch this kind (views on comparable shorts), not only that nobody has made it. "No copies found" can simply mean nobody cares.
+This wins over every older topic order in this file.
+
 ## TWO TIKTOK CHANNELS (owner's decision, 2026-12-24 evening)
 - FilmTok (@filmtok19): English. Waswenn.0202: GERMAN. Every slot (12:00, 17:00, 20:00) posts the SAME video on both, at the same time, each in its own language. Never the English file on the German channel or the other way round. YouTube stays English and only at 17:00. Starts with 005, videos 001 to 004 are not posted again in German.
 - Render the picture once WITHOUT text (film.py), then make two text layers, two voices and two mixes. The German version costs about 10 minutes extra. Example: studio/005_shrinking_cat (voice_de.py, overlay_de.js, ov_de.html, OV=ov_de python3 film_ov.py r 0 N ov_de.mov, python3 snd.py voice_de.wav mix_de.wav).

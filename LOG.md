@@ -8,6 +8,7 @@
 | 2026-12-25 12:00 | 005 | You shrink by half every 3 seconds, and the cat noticed | videos/005_shrinking_cat.mp4 and videos/005_shrinking_cat_de.mp4 | EN on FilmTok: You shrink by half every 3 seconds. And the cat just noticed. DE on Waswenn.0202: Alle 3 Sekunden bist du nur noch halb so groß. Und die Katze hat es gemerkt. (TikTok only) |
 | 2026-12-25 17:00 | 006 | A snowball that doubles every 2 seconds, and you threw it | videos/006_snowball.mp4 and videos/006_snowball_de.mp4 | EN on FilmTok and YouTube: You threw one snowball off a mountain. It doubles every 2 seconds. DE on Waswenn.0202: Du wirfst einen Schneeball vom Berg. Und alle 2 Sekunden wird er doppelt so groß. |
 | 2026-12-25 20:00 | 007 | Every blink skips 10 times further into the future, and your puppy is waiting | videos/007_every_blink.mp4 and videos/007_every_blink_de.mp4 | EN on FilmTok: Don't blink. Every blink skips 10 times further into the future. DE on Waswenn.0202: Nicht blinzeln. Jedes Blinzeln springt zehnmal weiter in die Zukunft. (TikTok only) |
+| 2026-12-26 12:00 | 009 | Both pilots passed out, you have to land | videos/009_land_the_plane.mp4 and videos/009_land_the_plane_de.mp4 | EN on FilmTok: Both pilots passed out and your friend keeps touching the switches. DE on Waswenn.0202: Beide Piloten sind ohnmächtig und dein Kumpel fasst ständig die Schalter an. (TikTok only) |
 
 Platforms:
 - 001: TikTok 2026-12-23, YouTube 2026-12-24 at about 02:00 (https://www.youtube.com/watch?v=jeReN47xjLU). This was a late extra upload of YESTERDAY's video, asked for by the channel owner. It is NOT the video of 2026-12-24: video 002 goes out on 2026-12-24 at 12:00 on TikTok only. On YouTube the 17:00 video (003) is the one for 2026-12-24.
@@ -17,6 +18,7 @@ Platforms:
 - 005: TikTok 2026-12-25 12:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7723194810659622145), German on Waswenn.0202 (https://www.tiktok.com/@waswenn.0202/video/7723194937767955745). Not on YouTube.
 - 006: 2026-12-25 17:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7723272124231617813), German on Waswenn.0202 (https://www.tiktok.com/@waswenn.0202/video/7723272244557843751), YouTube (https://www.youtube.com/watch?v=79I39iz9NQM).
 - 007: TikTok 2026-12-25 20:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7723318453033110791), German on Waswenn.0202 (https://www.tiktok.com/@waswenn.0202/video/7723318599040896295). Not on YouTube. First video posted with TikTok's label for AI made content (is_ai_generated true), 001 to 006 went out without it.
+- 009: TikTok 2026-12-26 12:00, English on FilmTok, German on Waswenn.0202 34 seconds later. Both with the AI label. Both actions succeeded, TikTok gave no post id, add the links in the next run. Not on YouTube. The German picture was rendered separately (other camera sides, other light), to test if that helps against 0% For You.
 
 # Numbers
 | Checked | No. | Views | Avg watch | Full watch | Likes | Shares | Note |

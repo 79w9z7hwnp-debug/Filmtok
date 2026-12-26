@@ -306,6 +306,13 @@ Glass lift so the stages show: city, clouds, higher than Everest, passenger jet 
 Twist: at the height of the space station you do NOT float, gravity there is still almost 90%. Stations float because they fall around Earth. Then the doors open. Loop: announcer says "Going down" and it cuts to frame 1.
 Change it only if a better idea comes up. Build it to look much better than 001: detailed lift interior, reflections, real light, good hands. Check the hands closely in stills, bad hands ruin it.
 
+## Sixth new template: studio/009_land_the_plane (two friends, 31 shots in 44 s, inside and outside)
+- Same people as 008. New and reusable: cockpit and cabin, airliner, small plane, runway, village, tower room, cow, puffy clouds, flip-flops.
+- One list TM holds the shot times, shoot() has one line per shot, sit / stand / limp are ready poses.
+- index.html?v=de gives the German picture: mirrored camera positions and pinker light, own render. About 25 minutes per language with two processes (render.sh does both), then compose.sh.
+- st.json holds the start time of every spoken line for both voices, text.py the text times. Find pauses in the voice file before setting text times.
+- Do not run voice check and render in one foreground call, that times out.
+
 ## Format
 - 1080x1920, 30 fps, 25 to 40 s, real 3D (three.js), the voice named above, music plus sound design.
 - One insane "what if" sentence in second person as the hook, danger within 3 s, then steady escalation.

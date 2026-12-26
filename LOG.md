@@ -10,6 +10,7 @@
 | 2026-12-25 20:00 | 007 | Every blink skips 10 times further into the future, and your puppy is waiting | videos/007_every_blink.mp4 and videos/007_every_blink_de.mp4 | EN on FilmTok: Don't blink. Every blink skips 10 times further into the future. DE on Waswenn.0202: Nicht blinzeln. Jedes Blinzeln springt zehnmal weiter in die Zukunft. (TikTok only) |
 | 2026-12-26 12:00 | 009 | Both pilots passed out, you have to land | videos/009_land_the_plane.mp4 and videos/009_land_the_plane_de.mp4 | EN on FilmTok: Both pilots passed out and your friend keeps touching the switches. DE on Waswenn.0202: Beide Piloten sind ohnmächtig und dein Kumpel fasst ständig die Schalter an. (TikTok only) |
 | 2026-12-26 17:00 | 008 | What if your roller coaster bar opened? | videos/008_coaster_bar.mp4 and videos/008_coaster_bar_de.mp4 | EN on FilmTok and YouTube: Your roller coaster bar opens at the very top and your friend is still laughing. DE on Waswenn.0202: Ganz oben in der Achterbahn geht dein Bügel auf und dein Kumpel lacht noch. |
+| 2026-12-26 20:00 | 010 | The ski lift closed and you are still on it | videos/010_ski_lift.mp4 and videos/010_ski_lift_de.mp4 | EN on FilmTok: The ski lift shuts down for the night while you and your friend are still hanging thirty feet up. DE on Waswenn.0202: Feierabend am Skilift, nur hängst du mit deinem Kumpel noch zehn Meter über der Piste. (TikTok only) |
 
 Platforms:
 - 001: TikTok 2026-12-23, YouTube 2026-12-24 at about 02:00 (https://www.youtube.com/watch?v=jeReN47xjLU). This was a late extra upload of YESTERDAY's video, asked for by the channel owner. It is NOT the video of 2026-12-24: video 002 goes out on 2026-12-24 at 12:00 on TikTok only. On YouTube the 17:00 video (003) is the one for 2026-12-24.
@@ -21,6 +22,7 @@ Platforms:
 - 007: TikTok 2026-12-25 20:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7723318453033110791), German on Waswenn.0202 (https://www.tiktok.com/@waswenn.0202/video/7723318599040896295). Not on YouTube. First video posted with TikTok's label for AI made content (is_ai_generated true), 001 to 006 went out without it.
 - 009: TikTok 2026-12-26 12:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7723565870542228737), German on Waswenn.0202 34 seconds later (https://www.tiktok.com/@waswenn.0202/video/7723565983876631847). Both with the AI label. Not on YouTube. The German picture was rendered separately (other camera sides, other light), to test if that helps against 0% For You.
 - 008: 2026-12-26 17:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7723643176094813492), German on Waswenn.0202 (https://www.tiktok.com/@waswenn.0202/video/7723643295674486055), YouTube (https://www.youtube.com/watch?v=kcRqI9y593Y). TikTok with the AI label. The German picture was rendered separately.
+- 010: TikTok 2026-12-26 20:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7723689541013392661), German on Waswenn.0202 21 seconds later (https://www.tiktok.com/@waswenn.0202/video/7723689702737399079). Both with the AI label. Not on YouTube. The German picture was rendered separately.
 
 # Numbers
 | Checked | No. | Views | Avg watch | Full watch | Likes | Shares | Note |
@@ -80,5 +82,9 @@ Platforms:
 | 2026-12-26 17:15 | 009 / 009 DE | 284 / 767 | 8.1 / 11.5 s of 44 s | 10 / 14% | 5 / 23 | 0 / 1 | 5 hours online |
 | 2026-12-26 17:15 | 008 / 008 DE | 7 / 151 | none / 10.5 s | none / 27% | 0 / 7 | 0 | 15 minutes online. 27% full watch is the best start so far, shorter film |
 | 2026-12-26 17:15 | 007 DE, 005 DE, 006 DE | 1,031, 0, 0 | 14.8 s | 17% | 38, 0, 0 | 0 | 005 DE and 006 DE still not distributed |
+| 2026-12-26 20:08 | 010 / 010 DE | 15 / 141 | none yet | none | 0 / 3 | 0 | 8 minutes online. German is distributed |
+| 2026-12-26 20:08 | 008 / 008 DE | 130 / 859 | 8.8 / 12.5 s | 23 / 36% | 2 / 31 | 0 | 3 hours online. 36% full watch is the best value of all videos so far |
+| 2026-12-26 20:08 | 009 / 009 DE | 336 / 828 | 7.6 / 11.3 s of 44 s | 9 / 14% | 7 / 23 | 0 / 1 | 8 hours online, slow growth |
+| 2026-12-26 20:08 | 005, 006, 007 / 007 DE | 432, 383, 397 / 1,034 | 9.3, 10.7, 12.6 / 14.8 s | 20, 17, 12 / 17% | 11, 9, 7 / 38 | 0 | Stopped. 005 DE and 006 DE still 0 |
 
 Waswenn.0202 (German) had no videos before 005.

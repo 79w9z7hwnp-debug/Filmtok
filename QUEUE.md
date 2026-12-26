@@ -9,7 +9,7 @@
 | 2026-12-25 20:00 | 007 | Every blink skips 10 times further into the future, and your puppy is waiting (one room, locked view, 1 hour to 12.7 billion years) | POSTED 2026-12-25 20:00 on FilmTok (English) and Waswenn.0202 (German), do not post again. Not on YouTube | videos/007_every_blink.mp4 and videos/007_every_blink_de.mp4 |
 | 2026-12-26 12:00 | 009 | Both pilots passed out, you have to land (two friends from 008) | POSTED 2026-12-26 12:00 on FilmTok (English) and Waswenn.0202 (German), do not post again. Not on YouTube | videos/009_land_the_plane.mp4 and videos/009_land_the_plane_de.mp4 |
 | 2026-12-26 17:00 | 008 | What if your roller coaster bar opened? (first person, front row, friend laughs, second round) | POSTED 2026-12-26 17:00 on FilmTok and YouTube (English) and Waswenn.0202 (German), do not post again | videos/008_coaster_bar.mp4 and videos/008_coaster_bar_de.mp4 |
-| 2026-12-26 20:00 | 010 | The ski lift closed and you are still on it (two friends from 008) | READY, checked 2026-12-26 18:45, the 20:00 run posts it | videos/010_ski_lift.mp4 and videos/010_ski_lift_de.mp4 |
+| 2026-12-26 20:00 | 010 | The ski lift closed and you are still on it (two friends from 008) | POSTED 2026-12-26 20:00 on FilmTok (English) and Waswenn.0202 (German), do not post again. Not on YouTube | videos/010_ski_lift.mp4 and videos/010_ski_lift_de.mp4 |
 
 ## Texts for 002
 TikTok caption: You have 30 seconds without gravity 🌍 Your coffee leaves first. Then you, the cars and the whole pool. And then gravity comes back 😳 What are you grabbing first? 👇 (AI voice) #whatif #pov #gravity #simulation #3danimation #space #science #fyp

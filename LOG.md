@@ -57,5 +57,9 @@ Platforms:
 | 2026-12-25 23:50 | 007 DE | 1,007 (Waswenn.0202) | 14.6 s of 39 s | 16% | 36 | 0 | Stopped, 99.5% from For You |
 | 2026-12-25 23:50 | 005 DE, 006 DE | 0 and 0 (Waswenn.0202) | none | none | 0 | 0 | 0% from For You, 100% own profile: never distributed |
 | 2026-12-26 00:05 | 005, 006, 007 / 007 DE | 423, 369, 336 / 1,007 | 9.2 s, 10.7 s, 12.7 s / 14.6 s | 19%, 17%, 11% / 16% (from 23:50) | 10, 9, 7 / 36 | 0 (from 23:50) | Pushes are over. 005 DE and 006 DE still 0. No country data yet |
+| 2026-12-26 10:14 | 001, 002, 003, 004 (TikTok, English) | 181, 131, 43, 101 | 12.3, 7.1, 4.2, 7.1 s | 17, 8, 2, 10% | 11, 5, 0, 5 | 0 | Stopped |
+| 2026-12-26 10:14 | 005, 006, 007 (TikTok, English) | 429, 380, 391 | 9.3, 10.7, 12.6 s | 20, 17, 12% | 11, 9, 7 | 0 | Hardly any growth over night, 007 got 55 more |
+| 2026-12-26 10:14 | 007 DE (Waswenn.0202) | 1,017 | 14.6 s of 39 s | 16% | 37 | 0 | Stopped, still the best TikTok video |
+| 2026-12-26 10:14 | 005 DE, 006 DE (Waswenn.0202) | 0 and 0 | none | 0% | 0 | 0 | Still not distributed |
 
 Waswenn.0202 (German) had no videos before 005.

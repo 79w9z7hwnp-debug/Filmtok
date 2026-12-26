@@ -7,7 +7,7 @@
 | 2026-12-25 12:00 | 005 | You shrink by half every 3 seconds, and the cat noticed (Christmas tree, first person) | POSTED 2026-12-25 12:00 on FilmTok (English) and Waswenn.0202 (German), do not post again. Not on YouTube | videos/005_shrinking_cat.mp4 and videos/005_shrinking_cat_de.mp4 |
 | 2026-12-25 17:00 | 006 | You throw a snowball off a mountain and it doubles every 2 seconds (alpine village, snowman as passenger) | POSTED 2026-12-25 17:00 on FilmTok and YouTube (English) and Waswenn.0202 (German), do not post again | videos/006_snowball.mp4 and videos/006_snowball_de.mp4 |
 | 2026-12-25 20:00 | 007 | Every blink skips 10 times further into the future, and your puppy is waiting (one room, locked view, 1 hour to 12.7 billion years) | POSTED 2026-12-25 20:00 on FilmTok (English) and Waswenn.0202 (German), do not post again. Not on YouTube | videos/007_every_blink.mp4 and videos/007_every_blink_de.mp4 |
-| 2026-12-26 12:00 | 009 | Both pilots passed out, you have to land (two friends from 008) | IN WORK (12:00 run of 26 Dec), script in studio/plan_010/PLAN.md | videos/009_land_the_plane.mp4 and videos/009_land_the_plane_de.mp4 |
+| 2026-12-26 12:00 | 009 | Both pilots passed out, you have to land (two friends from 008) | READY, waits for the 12:00 slot, source in studio/009_land_the_plane | videos/009_land_the_plane.mp4 and videos/009_land_the_plane_de.mp4 |
 | 2026-12-26 17:00 | 008 | What if your roller coaster bar opened? (first person, front row, friend laughs, second round) | READY, waits for the 17:00 slot (FilmTok and YouTube English, Waswenn.0202 German). First look here if the owner said no | videos/008_coaster_bar.mp4 and videos/008_coaster_bar_de.mp4 |
 
 ## Texts for 002

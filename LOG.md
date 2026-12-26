@@ -76,5 +76,9 @@ Platforms:
 | 2026-12-26 17:05 | 009 DE | 735 (Waswenn.0202), 762 at 17:13 | 11.6 s of 44 s | 15% | 23 | 1 | 5 hours online, still growing. FIRST SHARE of all videos |
 | 2026-12-26 17:13 | 008 / 008 DE | not refreshed / 141 (Waswenn.0202) | none yet | none | none yet | 0 | 13 minutes online. German is distributed |
 | 2026-12-26 17:13 | YouTube 001, 003, 006, 008 | 1,415, 778, 4, 60 | not read | not read | 11, 5, 1, 0 | not read | 008 got 60 views in 12 minutes, 006 stays dead at 4 |
+| 2026-12-26 17:15 | 001 to 004 / 005, 006, 007 | 181, 132, 43, 102 / 432, 382, 396 (TikTok, English) | 12.3, 7.1, 4.2, 7.0 / 9.3, 10.7, 12.8 s | 17, 8, 2, 10 / 20, 17, 12% | 11, 5, 0, 5 / 11, 9, 7 | 0 | Stopped |
+| 2026-12-26 17:15 | 009 / 009 DE | 284 / 767 | 8.1 / 11.5 s of 44 s | 10 / 14% | 5 / 23 | 0 / 1 | 5 hours online |
+| 2026-12-26 17:15 | 008 / 008 DE | 7 / 151 | none / 10.5 s | none / 27% | 0 / 7 | 0 | 15 minutes online. 27% full watch is the best start so far, shorter film |
+| 2026-12-26 17:15 | 007 DE, 005 DE, 006 DE | 1,031, 0, 0 | 14.8 s | 17% | 38, 0, 0 | 0 | 005 DE and 006 DE still not distributed |
 
 Waswenn.0202 (German) had no videos before 005.

@@ -9,7 +9,7 @@
 | 2026-12-25 20:00 | 007 | Every blink skips 10 times further into the future, and your puppy is waiting (one room, locked view, 1 hour to 12.7 billion years) | POSTED 2026-12-25 20:00 on FilmTok (English) and Waswenn.0202 (German), do not post again. Not on YouTube | videos/007_every_blink.mp4 and videos/007_every_blink_de.mp4 |
 | 2026-12-26 12:00 | 009 | Both pilots passed out, you have to land (two friends from 008) | POSTED 2026-12-26 12:00 on FilmTok (English) and Waswenn.0202 (German), do not post again. Not on YouTube | videos/009_land_the_plane.mp4 and videos/009_land_the_plane_de.mp4 |
 | 2026-12-26 17:00 | 008 | What if your roller coaster bar opened? (first person, front row, friend laughs, second round) | POSTED 2026-12-26 17:00 on FilmTok and YouTube (English) and Waswenn.0202 (German), do not post again | videos/008_coaster_bar.mp4 and videos/008_coaster_bar_de.mp4 |
-| 2026-12-26 20:00 | 010 | The ski lift closed and you are still on it (two friends from 008) | IN WORK by the 20:00 run | studio/010_ski_lift |
+| 2026-12-26 20:00 | 010 | The ski lift closed and you are still on it (two friends from 008) | READY, checked 2026-12-26 18:45, the 20:00 run posts it | videos/010_ski_lift.mp4 and videos/010_ski_lift_de.mp4 |
 
 ## Texts for 002
 TikTok caption: You have 30 seconds without gravity 🌍 Your coffee leaves first. Then you, the cars and the whole pool. And then gravity comes back 😳 What are you grabbing first? 👇 (AI voice) #whatif #pov #gravity #simulation #3danimation #space #science #fyp
@@ -61,3 +61,10 @@ TikTok caption: Both pilots passed out and your friend keeps touching the switch
 German TikTok caption (Waswenn.0202): Beide Piloten sind ohnmächtig und dein Kumpel fasst ständig die Schalter an ✈️ 2022 hat ein Passagier ohne Flugerfahrung in Florida wirklich ein kleines Flugzeug gelandet, in Flipflops. Würdest du dich ans Steuer setzen? 👇 (KI-Stimme) #flugzeug #waswärewenn #pov #3danimation #fürdich
 AI label ON everywhere.
 Facts checked again on 26 Dec (AOPA, NPR, NBC, CBS, May 2022): passenger without flying experience, single-engine Cessna 208, Palm Beach, talked down by a controller. Flip-flops from the earlier check in studio/plan_010/PLAN.md. An airliner was never landed this way, the film says small plane.
+
+## Texts for 010
+TikTok caption: The ski lift shuts down for the night while you and your friend are still hanging thirty feet up ⛷️ A snowboarder in Austria really sat there for six hours in 2010 and burned his cash so somebody would notice him. What would you set on fire first? 👇 (AI voice) #skiing #whatif #pov #3danimation #fyp
+German TikTok caption (Waswenn.0202): Feierabend am Skilift, nur hängst du mit deinem Kumpel noch zehn Meter über der Piste ⛷️ In Österreich saß 2010 wirklich ein Snowboarder sechs Stunden fest und hat sein Geld angezündet, damit ihn jemand sieht. Was hättest du zuerst verbrannt? 👇 (KI-Stimme) #skifahren #waswärewenn #pov #3danimation #fürdich
+AI label ON everywhere. Not on YouTube (20:00 slot).
+Facts checked 26 Dec (Bdaily, eTurboNews, See Chamonix, February 2010): snowboarder, 22, Hochzillertal in Austria, lift switched off, about 10 m up, six hours, minus 18 degrees, burned paper, business cards and then his banknotes with a lighter until staff saw the last one. Sources differ on the sum (80 to 120 euros) and on who saw him, so the film names neither. No name used. Tongue, fondue, groomer driver with headphones and the ride up are jokes.
+Topic check: web search only, one short with the same question found ("What If You Got Stuck on a Ski Lift Overnight?", its views could not be read).

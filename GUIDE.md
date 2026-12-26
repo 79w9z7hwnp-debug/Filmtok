@@ -318,6 +318,16 @@ Change it only if a better idea comes up. Build it to look much better than 001:
 - st.json holds the start time of every spoken line for both voices, text.py the text times. Find pauses in the voice file before setting text times.
 - Do not run voice check and render in one foreground call, that times out.
 
+## Seventh new template: studio/010_ski_lift (winter mountain, chairlift, two friends, day and night, fire)
+- head.js (engine and people from 009) + body.js (this film) are joined: cat head.js body.js > scene.js.
+- New and reusable: ski slope with village, 1,700 low poly snow firs, chairlift with pylons, snow groomer with driver, fire(), falling snow, frost() on faces, tongue between two points, phone, banknote (invented, never real money), fondue pot.
+- TM holds the shot times, shoot() has one block per shot. cs() is a camera relative to the chair. index.html?v=de gives the German picture: mirrored camera positions, pink evening, violet night.
+- Two people next to each other in portrait format: put them 0.76 m apart and the camera 2.6 to 3 m away, otherwise the faces are cut off.
+- In first person shots hide the own body (noTorso), otherwise the collar fills half of the picture.
+- Render: about 33 minutes per language with two processes (render.sh does both), then compose.sh.
+- Not in the folder: three.module.js and the fonts capr.ttf, capi.ttf, lab.ttf (copy them from studio/007_every_blink), models are read from ../setup.
+- German voice: "Pistenraupe" only came out right as "Pisten-Raupe". Always run chk.py.
+
 ## Format
 - 1080x1920, 30 fps, 25 to 40 s, real 3D (three.js), the voice named above, music plus sound design.
 - One insane "what if" sentence in second person as the hook, danger within 3 s, then steady escalation.

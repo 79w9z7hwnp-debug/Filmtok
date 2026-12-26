@@ -7,6 +7,7 @@
 | 2026-12-25 12:00 | 005 | You shrink by half every 3 seconds, and the cat noticed (Christmas tree, first person) | POSTED 2026-12-25 12:00 on FilmTok (English) and Waswenn.0202 (German), do not post again. Not on YouTube | videos/005_shrinking_cat.mp4 and videos/005_shrinking_cat_de.mp4 |
 | 2026-12-25 17:00 | 006 | You throw a snowball off a mountain and it doubles every 2 seconds (alpine village, snowman as passenger) | POSTED 2026-12-25 17:00 on FilmTok and YouTube (English) and Waswenn.0202 (German), do not post again | videos/006_snowball.mp4 and videos/006_snowball_de.mp4 |
 | 2026-12-25 20:00 | 007 | Every blink skips 10 times further into the future, and your puppy is waiting (one room, locked view, 1 hour to 12.7 billion years) | POSTED 2026-12-25 20:00 on FilmTok (English) and Waswenn.0202 (German), do not post again. Not on YouTube | videos/007_every_blink.mp4 and videos/007_every_blink_de.mp4 |
+| 2026-12-26 12:00 | 008 | What if your roller coaster bar opened? (first person, front row, friend laughs, second round) | IN WORK since 2026-12-26 02:00, do not build another 008 | videos/008_coaster_bar.mp4 and videos/008_coaster_bar_de.mp4 |
 
 ## Texts for 002
 TikTok caption: You have 30 seconds without gravity 🌍 Your coffee leaves first. Then you, the cars and the whole pool. And then gravity comes back 😳 What are you grabbing first? 👇 (AI voice) #whatif #pov #gravity #simulation #3danimation #space #science #fyp

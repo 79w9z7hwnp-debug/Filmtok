@@ -9,6 +9,7 @@
 | 2026-12-25 17:00 | 006 | A snowball that doubles every 2 seconds, and you threw it | videos/006_snowball.mp4 and videos/006_snowball_de.mp4 | EN on FilmTok and YouTube: You threw one snowball off a mountain. It doubles every 2 seconds. DE on Waswenn.0202: Du wirfst einen Schneeball vom Berg. Und alle 2 Sekunden wird er doppelt so groß. |
 | 2026-12-25 20:00 | 007 | Every blink skips 10 times further into the future, and your puppy is waiting | videos/007_every_blink.mp4 and videos/007_every_blink_de.mp4 | EN on FilmTok: Don't blink. Every blink skips 10 times further into the future. DE on Waswenn.0202: Nicht blinzeln. Jedes Blinzeln springt zehnmal weiter in die Zukunft. (TikTok only) |
 | 2026-12-26 12:00 | 009 | Both pilots passed out, you have to land | videos/009_land_the_plane.mp4 and videos/009_land_the_plane_de.mp4 | EN on FilmTok: Both pilots passed out and your friend keeps touching the switches. DE on Waswenn.0202: Beide Piloten sind ohnmächtig und dein Kumpel fasst ständig die Schalter an. (TikTok only) |
+| 2026-12-26 17:00 | 008 | What if your roller coaster bar opened? | videos/008_coaster_bar.mp4 and videos/008_coaster_bar_de.mp4 | EN on FilmTok and YouTube: Your roller coaster bar opens at the very top and your friend is still laughing. DE on Waswenn.0202: Ganz oben in der Achterbahn geht dein Bügel auf und dein Kumpel lacht noch. |
 
 Platforms:
 - 001: TikTok 2026-12-23, YouTube 2026-12-24 at about 02:00 (https://www.youtube.com/watch?v=jeReN47xjLU). This was a late extra upload of YESTERDAY's video, asked for by the channel owner. It is NOT the video of 2026-12-24: video 002 goes out on 2026-12-24 at 12:00 on TikTok only. On YouTube the 17:00 video (003) is the one for 2026-12-24.
@@ -19,6 +20,7 @@ Platforms:
 - 006: 2026-12-25 17:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7723272124231617813), German on Waswenn.0202 (https://www.tiktok.com/@waswenn.0202/video/7723272244557843751), YouTube (https://www.youtube.com/watch?v=79I39iz9NQM).
 - 007: TikTok 2026-12-25 20:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7723318453033110791), German on Waswenn.0202 (https://www.tiktok.com/@waswenn.0202/video/7723318599040896295). Not on YouTube. First video posted with TikTok's label for AI made content (is_ai_generated true), 001 to 006 went out without it.
 - 009: TikTok 2026-12-26 12:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7723565870542228737), German on Waswenn.0202 34 seconds later (https://www.tiktok.com/@waswenn.0202/video/7723565983876631847). Both with the AI label. Not on YouTube. The German picture was rendered separately (other camera sides, other light), to test if that helps against 0% For You.
+- 008: 2026-12-26 17:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7723643176094813492), German on Waswenn.0202 (https://www.tiktok.com/@waswenn.0202/video/7723643295674486055), YouTube (https://www.youtube.com/watch?v=kcRqI9y593Y). TikTok with the AI label. The German picture was rendered separately.
 
 # Numbers
 | Checked | No. | Views | Avg watch | Full watch | Likes | Shares | Note |
@@ -69,5 +71,10 @@ Platforms:
 | 2026-12-26 12:16 | 005 DE, 006 DE, 007 DE | 0, 0, 1,021 | none, none, 14.7 s | 0, 0, 16% | 0, 0, 37 | 0 | 005 DE and 006 DE still not distributed |
 | 2026-12-26 12:16 | 009 / 009 DE | 12 / 236 | 12.9 s / 11.3 s of 44 s | 20% / 12% | 1 / 4 | 0 | 15 minutes online. German is distributed |
 | 2026-12-26 12:16 | YouTube 001, 003, 006 | 1,410, 755, 4 | not read | not read | 11, 5, 1 | not read | 006 has only 4 views after 19 hours, so YouTube never pushed it |
+| 2026-12-26 17:05 | 005, 006, 007 / 007 DE | 432, 382, 395 / 1,031 | 9.3, 10.7, 12.8 s / 14.8 s | 20, 17, 12% / 17% | 11, 9, 7 / 38 | 0 | Stopped. 005 DE and 006 DE still 0 |
+| 2026-12-26 17:05 | 009 | 270 (TikTok, English) | 8.2 s of 44 s | 11% | 5 | 0 | 5 hours online, weaker watch time than 007 |
+| 2026-12-26 17:05 | 009 DE | 735 (Waswenn.0202), 762 at 17:13 | 11.6 s of 44 s | 15% | 23 | 1 | 5 hours online, still growing. FIRST SHARE of all videos |
+| 2026-12-26 17:13 | 008 / 008 DE | not refreshed / 141 (Waswenn.0202) | none yet | none | none yet | 0 | 13 minutes online. German is distributed |
+| 2026-12-26 17:13 | YouTube 001, 003, 006, 008 | 1,415, 778, 4, 60 | not read | not read | 11, 5, 1, 0 | not read | 008 got 60 views in 12 minutes, 006 stays dead at 4 |
 
 Waswenn.0202 (German) had no videos before 005.

@@ -7,7 +7,7 @@
 | 2026-12-25 12:00 | 005 | You shrink by half every 3 seconds, and the cat noticed (Christmas tree, first person) | POSTED 2026-12-25 12:00 on FilmTok (English) and Waswenn.0202 (German), do not post again. Not on YouTube | videos/005_shrinking_cat.mp4 and videos/005_shrinking_cat_de.mp4 |
 | 2026-12-25 17:00 | 006 | You throw a snowball off a mountain and it doubles every 2 seconds (alpine village, snowman as passenger) | POSTED 2026-12-25 17:00 on FilmTok and YouTube (English) and Waswenn.0202 (German), do not post again | videos/006_snowball.mp4 and videos/006_snowball_de.mp4 |
 | 2026-12-25 20:00 | 007 | Every blink skips 10 times further into the future, and your puppy is waiting (one room, locked view, 1 hour to 12.7 billion years) | POSTED 2026-12-25 20:00 on FilmTok (English) and Waswenn.0202 (German), do not post again. Not on YouTube | videos/007_every_blink.mp4 and videos/007_every_blink_de.mp4 |
-| 2026-12-26 12:00 | 008 | What if your roller coaster bar opened? (first person, front row, friend laughs, second round) | IN WORK since 2026-12-26 02:00, do not build another 008 | videos/008_coaster_bar.mp4 and videos/008_coaster_bar_de.mp4 |
+| 2026-12-26 17:00 | 008 | What if your roller coaster bar opened? (first person, front row, friend laughs, second round) | READY, waits for the 17:00 slot (FilmTok and YouTube English, Waswenn.0202 German). First look here if the owner said no | videos/008_coaster_bar.mp4 and videos/008_coaster_bar_de.mp4 |
 
 ## Texts for 002
 TikTok caption: You have 30 seconds without gravity 🌍 Your coffee leaves first. Then you, the cars and the whole pool. And then gravity comes back 😳 What are you grabbing first? 👇 (AI voice) #whatif #pov #gravity #simulation #3danimation #space #science #fyp
@@ -44,3 +44,12 @@ TikTok caption: Don't blink. Every blink skips 10 times further into the future 
 German TikTok caption (Waswenn.0202): Nicht blinzeln. Jedes Blinzeln springt zehnmal weiter in die Zukunft 👁️ Erst frisst er deinen Schuh. Dann wird er alt. Und nach 15 Mal ist sogar die Sonne weg 😳 Wie weit bist du gekommen, ohne zu blinzeln? 👇 (KI-Stimme) #waswärewenn #hund #welpe #pov #3danimation #weltall #fürdich
 Facts behind it: jumps of 1 hour, 10 hours, 100 hours and so on, added up: 4.6 days after 3 blinks, 12.7 years after 6, 12,675 years after 9, 1.27 million after 11, 12.7 billion after 15. Vega is near the north pole of the sky around the year 13,700 to 14,000. The star Gliese 710 passes the sun in about 1.29 million years, about as bright as the brightest planets. The oceans are expected to be gone after roughly 1 billion years, the sun turns into a red giant in about 7.6 billion years, what is left is a white dwarf (the small bright star in the last scene). Adults blink about 14 to 17 times a minute (Cleveland Clinic). Ice, sea, mushroom trees, the new animal, the bones and the floating collar are invented.
 Topic check: web search only. Clips where something comes closer with every blink exist, and a game where blinking moves time forward. None found with a dog and jumps that get ten times longer.
+
+## Texts for 008
+TikTok caption: Your roller coaster bar just opened. At the very top 🎢 Your friend is still laughing. Then your shoe is gone 😳 Hold on or duck down? 👇 (AI voice) #rollercoaster #whatif #pov #3danimation #fyp
+German TikTok caption (Waswenn.0202): Dein Bügel in der Achterbahn ist gerade aufgegangen. Ganz oben 🎢 Dein Kumpel lacht noch. Dann ist dein Schuh weg 😳 Festhalten oder ducken? 👇 (KI-Stimme) #achterbahn #waswärewenn #pov #3danimation #fürdich
+YouTube title: What If Your Roller Coaster Bar Opened? 🎢
+YouTube description: At the very top. Your friend is still laughing. AI voice, animated. Real bars lock several times over, this is a cartoon. #shorts #whatif #rollercoaster
+AI label ON everywhere.
+Facts behind it: in a loop taken fast enough riders are pressed into the seat, on the top of hills they lift off (airtime). Exaggerated on purpose, nobody gets hurt.
+Topic check: several clips with this question exist (24K to 53K, others under 3K). Ours differs: funny, first person and friend, second round as the ending.

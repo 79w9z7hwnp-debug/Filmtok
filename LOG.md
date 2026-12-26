@@ -18,7 +18,7 @@ Platforms:
 - 005: TikTok 2026-12-25 12:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7723194810659622145), German on Waswenn.0202 (https://www.tiktok.com/@waswenn.0202/video/7723194937767955745). Not on YouTube.
 - 006: 2026-12-25 17:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7723272124231617813), German on Waswenn.0202 (https://www.tiktok.com/@waswenn.0202/video/7723272244557843751), YouTube (https://www.youtube.com/watch?v=79I39iz9NQM).
 - 007: TikTok 2026-12-25 20:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7723318453033110791), German on Waswenn.0202 (https://www.tiktok.com/@waswenn.0202/video/7723318599040896295). Not on YouTube. First video posted with TikTok's label for AI made content (is_ai_generated true), 001 to 006 went out without it.
-- 009: TikTok 2026-12-26 12:00, English on FilmTok, German on Waswenn.0202 34 seconds later. Both with the AI label. Both actions succeeded, TikTok gave no post id, add the links in the next run. Not on YouTube. The German picture was rendered separately (other camera sides, other light), to test if that helps against 0% For You.
+- 009: TikTok 2026-12-26 12:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7723565870542228737), German on Waswenn.0202 34 seconds later (https://www.tiktok.com/@waswenn.0202/video/7723565983876631847). Both with the AI label. Not on YouTube. The German picture was rendered separately (other camera sides, other light), to test if that helps against 0% For You.
 
 # Numbers
 | Checked | No. | Views | Avg watch | Full watch | Likes | Shares | Note |
@@ -63,5 +63,6 @@ Platforms:
 | 2026-12-26 10:14 | 005, 006, 007 (TikTok, English) | 429, 380, 391 | 9.3, 10.7, 12.6 s | 20, 17, 12% | 11, 9, 7 | 0 | Hardly any growth over night, 007 got 55 more |
 | 2026-12-26 10:14 | 007 DE (Waswenn.0202) | 1,017 | 14.6 s of 39 s | 16% | 37 | 0 | Stopped, still the best TikTok video |
 | 2026-12-26 10:14 | 005 DE, 006 DE (Waswenn.0202) | 0 and 0 | none | 0% | 0 | 0 | Still not distributed |
+| 2026-12-26 12:10 | 009 / 009 DE | 10 (FilmTok) / 162 (Waswenn.0202) | none yet | none | 0 | 0 | 10 minutes online. The German one is being shown to people |
 
 Waswenn.0202 (German) had no videos before 005.

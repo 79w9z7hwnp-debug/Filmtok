@@ -71,3 +71,6 @@ Still to improve: village has sand and water (use grass and a path), houses in t
 ## Whole film is built as a draft (26 Dec, about 00:50): studio/plan_008/build
 14 shots, 20.6 s, German text and voice, sound and own music (snd8.py), text layer (t2.py, draft with drawtext). Village, houses, soldier, chickens and glove from the list above are fixed. The Stone Age dog has no collar. The owner has the draft (half resolution), nothing is posted. If he said something about it, that comes first.
 Missing for the real film: 1080x1920, English text and voice, own cover, the German opening of its own (table "Real own German version"), text layer in the style of 007, check the faces of the people in full size, 12.0 to 13.6 s is a quiet stretch (let the people turn their heads to the dog).
+
+## Second draft, alive (26 Dec, about 01:10)
+The owner called the first draft dead ("Totes Video"). True: the dog sat like a statue in all 14 shots, only the head moved. Now he hops, runs, shakes, chases the chickens, the soldier bends down, the people look up, the other dog jumps too. hop() in scene.js does arc, stretch and squash. mot.py measures picture change per shot: average 7.4 before, 17.4 now. Wait for the owner's word on this draft before rendering in full size or posting.

@@ -306,6 +306,11 @@ Glass lift so the stages show: city, clouds, higher than Everest, passenger jet 
 Twist: at the height of the space station you do NOT float, gravity there is still almost 90%. Stations float because they fall around Earth. Then the doors open. Loop: announcer says "Going down" and it cuts to frame 1.
 Change it only if a better idea comes up. Build it to look much better than 001: detailed lift interior, reflections, real light, good hands. Check the hands closely in stills, bad hands ruin it.
 
+## German picture of 008 (26 Dec, 17:00 run)
+- The German film got its own picture: index.html?v=de (Q='?v=de' python3 film.py r 0 345 d0.mp4, and 345 690 d1.mp4 at the same time, 12 minutes). Late sun, the head turns to the laughing friend in the first second, other camera places in most shots, the loop is first seen from the ground. No mirrored pictures.
+- Leaves right in front of the camera looked like green boards. Trees near the track are left out in the German version.
+- The English sound had one peak above 0 dB, now limited. Check the peak of every file (ebur128=peak=true), it should be under -1.
+
 ## Sixth new template: studio/009_land_the_plane (two friends, 31 shots in 44 s, inside and outside)
 - Same people as 008. New and reusable: cockpit and cabin, airliner, small plane, runway, village, tower room, cow, puffy clouds, flip-flops.
 - One list TM holds the shot times, shoot() has one line per shot, sit / stand / limp are ready poses.

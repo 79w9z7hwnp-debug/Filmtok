@@ -6,7 +6,7 @@ sv=http.server.ThreadingHTTPServer(('127.0.0.1',0),Q); threading.Thread(target=s
 with sync_playwright() as p:
     b=p.chromium.launch(args=['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']); g=b.new_page()
     g.on('console',lambda m:print('LOG',m.text[:900]) if m.type in('error','warning') and 'GPU stall' not in m.text else None); g.on('pageerror',lambda e:print('ERR',str(e)[:900]))
-    g.goto(f'http://127.0.0.1:{sv.server_port}/index.html'); g.wait_for_function('window.READY',timeout=90000)
+    g.goto(f'http://127.0.0.1:{sv.server_port}/index.html'+(os.environ.get('Q') or '')); g.wait_for_function('window.READY',timeout=90000)
     print('INFO',g.evaluate('JSON.stringify(window.INFO)')); J=lambda t: base64.b64decode(g.evaluate(f'frame({t},.92)').split(',',1)[1])
     if sys.argv[1]=='still':
         import cv2,numpy as np

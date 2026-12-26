@@ -64,10 +64,10 @@ Platforms:
 | 2026-12-26 10:14 | 007 DE (Waswenn.0202) | 1,017 | 14.6 s of 39 s | 16% | 37 | 0 | Stopped, still the best TikTok video |
 | 2026-12-26 10:14 | 005 DE, 006 DE (Waswenn.0202) | 0 and 0 | none | 0% | 0 | 0 | Still not distributed |
 | 2026-12-26 12:10 | 009 / 009 DE | 10 (FilmTok) / 162 (Waswenn.0202) | none yet | none | 0 | 0 | 10 minutes online. The German one is being shown to people |
-| 2026-12-26 12:20 | 001 to 004 (TikTok) | 181, 132, 43, 101 | 12.3, 7.1, 4.2, 7.1 s | 17, 8, 2, 10% | 11, 5, 0, 5 | 0 | Stopped |
-| 2026-12-26 12:20 | 005, 006, 007 (TikTok, English) | 430, 381, 393 | 9.3, 10.7, 12.7 s | 20, 17, 12% | 11, 9, 7 | 0 | Stopped |
-| 2026-12-26 12:20 | 005 DE, 006 DE, 007 DE | 0, 0, 1,021 | none, none, 14.7 s | 0, 0, 16% | 0, 0, 37 | 0 | 005 DE and 006 DE still not distributed |
-| 2026-12-26 12:20 | 009 / 009 DE | 12 / 236 | 12.9 s / 11.3 s of 44 s | 20% / 12% | 1 / 4 | 0 | 20 minutes online. German is distributed |
-| 2026-12-26 12:20 | YouTube 001, 003, 006 | 1,410, 755, 4 | not read | not read | 11, 5, 1 | not read | 006 has only 4 views after 19 hours, so YouTube never pushed it |
+| 2026-12-26 12:16 | 001 to 004 (TikTok) | 181, 132, 43, 101 | 12.3, 7.1, 4.2, 7.1 s | 17, 8, 2, 10% | 11, 5, 0, 5 | 0 | Stopped |
+| 2026-12-26 12:16 | 005, 006, 007 (TikTok, English) | 430, 381, 393 | 9.3, 10.7, 12.7 s | 20, 17, 12% | 11, 9, 7 | 0 | Stopped |
+| 2026-12-26 12:16 | 005 DE, 006 DE, 007 DE | 0, 0, 1,021 | none, none, 14.7 s | 0, 0, 16% | 0, 0, 37 | 0 | 005 DE and 006 DE still not distributed |
+| 2026-12-26 12:16 | 009 / 009 DE | 12 / 236 | 12.9 s / 11.3 s of 44 s | 20% / 12% | 1 / 4 | 0 | 15 minutes online. German is distributed |
+| 2026-12-26 12:16 | YouTube 001, 003, 006 | 1,410, 755, 4 | not read | not read | 11, 5, 1 | not read | 006 has only 4 views after 19 hours, so YouTube never pushed it |
 
 Waswenn.0202 (German) had no videos before 005.

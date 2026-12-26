@@ -14,6 +14,12 @@ This wins over every older topic order in this file.
 
 WHAT PEOPLE DO WATCH (views read on 26 Dec, two small channels): train never stops accelerating 6.4M, air turns into water 2M, you keep dropping your phone 1.9M, elevator falls from the top floor 1.6M, forgot where you parked 1.2M, plane window breaks 1M. The same channels with odd ideas: fish can fly 83K, pop star shrinks with every beat 99K, Earth turns to glass 106K. So: a known everyday thing goes wrong and gets worse.
 Checked for us: Ferris wheel breaks loose = clear idea but about ten clips around 1K to 1.4K, DROPPED. Roller coaster bar opens during the ride = several clips with 24K, 25K, 34K, 39K and 53K, others under 3K, so interest is there but it needs a strong film.
+OWNER ABOUT 008: "Schön besser". This is the direction: known danger, two friends with faces, jokes, clear end.
+NEXT FILM IS PLANNED: studio/plan_010/PLAN.md (both pilots pass out).
+LENGTH, corrected 26 Dec 02:55: our rule "20 to 25 s" is only for one single gag. When the title is a question with several steps ("can you land it?"), 50 to 60 s can work: the three big pilot films last 54, 73 and 87 s, the 444K diving board film 35 s. Every 5 s needs a new problem or joke.
+SAME QUESTION, VERY DIFFERENT RESULT: pilots pass out 5M, 102K, 84K and many times about 1K. A good topic only opens the door.
+Other topics checked at 02:50: bungee rope breaks 6M (old), "jumping without a rope" 412K in 11 hours, long rope mostly about 1K. Car brakes fail downhill: ten or more clips, nearly all 1K to 2.5K, one truck film 62K. Brakes DROPPED.
+
 BUILT AS 008 (26 Dec, 02:00, studio/008_coaster_bar, people, train, track and park can be reused; about 1.3 s per frame in full size with two processes). The owner said: decide yourself what is interesting. Topic was: "Was, wenn dein Bügel in der Achterbahn aufgeht?" / "What if your roller coaster bar opened?" First person, your own hands on the bar, it clicks open on the way up, you see the drop. No injuries shown, funny ending. Next films: same test, same kind of topic, people with faces and reactions in it.
 
 ## TWO TIKTOK CHANNELS (owner's decision, 2026-12-24 evening)

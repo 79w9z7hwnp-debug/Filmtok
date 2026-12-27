@@ -94,5 +94,10 @@ Platforms:
 | 2026-12-27 10:14 | 008 DE, 009 DE, 007 DE | 869, 829, 1,036 | 12.4, 11.3, 14.8 s | 36, 14, 17% | 31, 23, 38 | 0, 1, 0 | Stopped |
 | 2026-12-27 10:14 | 005 DE, 006 DE | 0 and 1 | none | 0% | 0 | 0 | Still not distributed |
 | 2026-12-27 12:05 | 011 / 011 DE | 8 / 53 | none yet | none | 0 / 0 | not read | 5 minutes online. German is distributed |
+| 2026-12-27 12:35 | 001 to 007 (TikTok, English) | 181, 138, 43, 102, 432, 384, 398 | 12.3, 7.0, 4.2, 7.1, 9.3, 10.7, 12.6 s | 17, 8, 2, 10, 20, 17, 12% | 11, 5, 0, 5, 11, 9, 7 | 0 | Stopped |
+| 2026-12-27 12:35 | 008, 009, 010 (TikTok, English) | 347, 341, 404 | 8.6, 7.5, 9.3 s | 24, 9, 20% | 2, 8, 2 | 0 | Stopped |
+| 2026-12-27 12:35 | 007, 008, 009, 010 DE | 1,036, 869, 829, 1,598 | 14.8, 12.4, 11.3, 13.5 s | 17, 36, 14, 31% | 38, 31, 23, 51 | 0, 0, 1, 7 | 010 DE stays the best one |
+| 2026-12-27 12:35 | 011 / 011 DE | 14 / 249 | none / 7.3 s of 28 s | none / 16% | 0 / 0 | 0 | About half an hour online |
+| 2026-12-27 12:35 | YouTube 001, 003 | 1,404, 716 | 69%, 58% watched | not read | 11, 4 | not read | 006 and 008 not in this report yet |
 
 Waswenn.0202 (German) had no videos before 005.

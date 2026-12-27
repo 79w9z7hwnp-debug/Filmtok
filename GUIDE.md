@@ -335,6 +335,13 @@ Change it only if a better idea comes up. Build it to look much better than 001:
 - German voice: "Pinguine" came out unclear in "Sogar die Pinguine", but fine in "Selbst die Pinguine".
 - Why this topic: 010 DE (closed place, two friends, night, twist at the end) got 7 shares and 1,593 views, so 011 keeps that shape with a new place and an animal.
 
+## Ninth new template: studio/012_missed_ship (harbour, two cruise ships, sea, flamingo float, dolphin, two friends)
+- Same way as 011: head.js + body.js = scene.js, index.html?v=de is the German picture (mirrored, softer light, pink evening).
+- New and reusable: ship(colour, picture, lit) with decks, passengers, funnel and slide; sea shader with wakes WK and splash rings RG; pier and coloured hill town; ride() puts both friends on the float (fw = direction they look); dolph(); deck set; seven islands with numbered flags; captain; ticket; gulls.
+- The last picture (both in front of a leaving ship) is the same as the first one, so the film loops.
+- "You do two" sounds like "you do too", say "about two". German "das" in capitals is read badly, keep it small in the voice text.
+- Render: about 20 minutes per language with two processes, then compose.sh.
+
 ## Format
 - 1080x1920, 30 fps, 25 to 40 s, real 3D (three.js), the voice named above, music plus sound design.
 - One insane "what if" sentence in second person as the hook, danger within 3 s, then steady escalation.

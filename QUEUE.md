@@ -11,7 +11,7 @@
 | 2026-12-26 17:00 | 008 | What if your roller coaster bar opened? (first person, front row, friend laughs, second round) | POSTED 2026-12-26 17:00 on FilmTok and YouTube (English) and Waswenn.0202 (German), do not post again | videos/008_coaster_bar.mp4 and videos/008_coaster_bar_de.mp4 |
 | 2026-12-26 20:00 | 010 | The ski lift closed and you are still on it (two friends from 008) | POSTED 2026-12-26 20:00 on FilmTok (English) and Waswenn.0202 (German), do not post again. Not on YouTube | videos/010_ski_lift.mp4 and videos/010_ski_lift_de.mp4 |
 | 2026-12-27 12:00 | 011 | The zoo just closed, you are still inside and the lion's cage is open (two friends from 008) | POSTED 2026-12-27 12:00 on FilmTok (English) and Waswenn.0202 (German), do not post again. Not on YouTube | videos/011_zoo_closed.mp4 and videos/011_zoo_closed_de.mp4 |
-| 2026-12-27 17:00 | 012 | The cruise ship is leaving and you are not on it (two friends from 008, harbour, chase) | IN WORK since 12:35, FilmTok, Waswenn.0202 and YouTube | videos/012_missed_ship.mp4 and videos/012_missed_ship_de.mp4 |
+| 2026-12-27 17:00 | 012 | The cruise ship is leaving and you are not on it (two friends from 008, harbour, chase) | FINISHED, waits for 17:00: FilmTok and YouTube (English), Waswenn.0202 (German) | videos/012_missed_ship.mp4 and videos/012_missed_ship_de.mp4 |
 
 ## Texts for 002
 TikTok caption: You have 30 seconds without gravity 🌍 Your coffee leaves first. Then you, the cars and the whole pool. And then gravity comes back 😳 What are you grabbing first? 👇 (AI voice) #whatif #pov #gravity #simulation #3danimation #space #science #fyp
@@ -77,3 +77,12 @@ German TikTok caption (Waswenn.0202): Nach Feierabend im Zoo eingesperrt zu sein
 AI label ON everywhere. Not on YouTube (12:00 slot).
 Facts checked 27 Dec: lions rest up to 20 to 21 hours a day on average in the wild (San Diego Zoo fact sheet, after Schaller 1972), in zoos they sleep 10 to 15 hours. Do not run from a lion (safety advice, scienceinsights.org). Top speed is left out on purpose, sources disagree (28 to 37 mph or 50 mph). Lion, ice cream, penguins and the swap at the end are jokes.
 Topic check: web search only, no animated short with this story found. View numbers of comparable clips could not be read, so point 4 of the idea test is open.
+
+## Texts for 012
+TikTok caption: The whole deck is filming you, and your friend still refuses to drop the flamingo 🦩 In 2024, eight passengers really spent days catching up with their cruise ship in Africa. Would you jump or take the next flight? 👇 (AI voice) #cruise #whatif #pov #3danimation #fyp
+German TikTok caption (Waswenn.0202): Das ganze Deck filmt, wie du deinem Schiff hinterherrennst, und dein Kumpel lässt den Flamingo einfach nicht los 🦩 2024 mussten acht Passagiere ihr Kreuzfahrtschiff wirklich quer durch Afrika einholen. Springen oder den nächsten Flug nehmen? 👇 (KI-Stimme) #kreuzfahrt #waswärewenn #pov #3danimation #fürdich
+YouTube title: Your Cruise Ship Is Leaving. You're Not On It. 🚢
+YouTube description: The whole deck is filming and your friend won't drop the flamingo. AI voice, animated. #shorts #whatif #cruise
+AI label ON everywhere.
+Facts checked 27 Dec: eight passengers missed their ship on São Tomé in March 2024, travelled through seven countries and got back on in Dakar, Senegal, about six days later (NBC News, People, Business Insider). No ship or company named. Cruise ships usually do 21 to 23 knots, about 24 to 26 mph, 40 km/h (Cruise Critic). Paddling a float with your hands at about 2 mph (3 km/h) is our own guess. Dolphin, flamingo and the wrong ship are jokes.
+Topic check: web search only. One YouTube short asks nearly the same question ("What If Your Cruise Ship Leaves Without You?"), its views could not be read. Real clips of late passengers running to the ship ("pier runners") are well known on TikTok. Our title and story are different.

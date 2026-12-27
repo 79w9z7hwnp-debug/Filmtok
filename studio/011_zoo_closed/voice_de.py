@@ -8,7 +8,7 @@ t=sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineT
 sr=24000;o='voice_de.wav'
 # start time in the video, text, speed
 import os
-L=[('Der Zoo hat gerade zugemacht!', 1.18), ('Und du bist noch drin!', 1.16), ('Der Wärter ist schon weg.', 1.16), ('Moment. Warum ist der Käfig da offen?', 1.18), ('Nicht umdrehen.', 1.05), ('Und nicht rennen! Sonst siehst du aus wie Futter.', 1.2), ('Er rennt.', 1.0), ('Selbst die Pinguine sind schneller!', 1.14), ('Sackgasse!', 1.1), ('Er wollte nur das Eis!', 1.12), ('Löwen faulenzen bis zu zwanzig Stunden am Tag.', 1.14), ('Und du bist das Kissen.', 1.12), ('Endlich! Leute!', 1.12), ('Moment. Warum sind WIR im Käfig?', 1.1)]
+L=[('Der Zoo hat gerade zugemacht!', 1.18), ('Und du bist noch drin!', 1.16), ('Der Wärter ist schon weg.', 1.16), ('Moment. Warum ist der Käfig da offen?', 1.18), ('Nicht umdrehen.', 1.05), ('Und nicht rennen! Sonst siehst du aus wie Futter.', 1.14), ('Er rennt.', 1.0), ('Selbst die Pinguine sind schneller!', 1.03), ('Sackgasse!', 1.1), ('Er wollte nur das Eis!', 1.12), ('Löwen faulenzen bis zu zwanzig Stunden am Tag.', 1.14), ('Und du bist das Kissen.', 1.12), ('Endlich! Leute!', 0.97), ('Moment. Warum sind WIR im Käfig?', 1.1)]
 ST=json.load(open("st.json")) if os.path.exists("st.json") else [i*4.0 for i in range(14)]
 S=[(a,x,p) for a,(x,p) in zip(ST,L)]
 D=max(ST)+6; y=np.zeros(int(D*sr),np.float32); meta=[]

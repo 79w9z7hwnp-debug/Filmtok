@@ -11,6 +11,7 @@
 | 2026-12-26 12:00 | 009 | Both pilots passed out, you have to land | videos/009_land_the_plane.mp4 and videos/009_land_the_plane_de.mp4 | EN on FilmTok: Both pilots passed out and your friend keeps touching the switches. DE on Waswenn.0202: Beide Piloten sind ohnmächtig und dein Kumpel fasst ständig die Schalter an. (TikTok only) |
 | 2026-12-26 17:00 | 008 | What if your roller coaster bar opened? | videos/008_coaster_bar.mp4 and videos/008_coaster_bar_de.mp4 | EN on FilmTok and YouTube: Your roller coaster bar opens at the very top and your friend is still laughing. DE on Waswenn.0202: Ganz oben in der Achterbahn geht dein Bügel auf und dein Kumpel lacht noch. |
 | 2026-12-26 20:00 | 010 | The ski lift closed and you are still on it | videos/010_ski_lift.mp4 and videos/010_ski_lift_de.mp4 | EN on FilmTok: The ski lift shuts down for the night while you and your friend are still hanging thirty feet up. DE on Waswenn.0202: Feierabend am Skilift, nur hängst du mit deinem Kumpel noch zehn Meter über der Piste. (TikTok only) |
+| 2026-12-27 12:00 | 011 | The zoo just closed and you are still inside | videos/011_zoo_closed.mp4 and videos/011_zoo_closed_de.mp4 | EN on FilmTok: Getting locked in the zoo after closing is bad enough, and then your friend starts running. DE on Waswenn.0202: Nach Feierabend im Zoo eingesperrt zu sein ist schon blöd genug, und dann rennt dein Kumpel auch noch los. (TikTok only) |
 
 Platforms:
 - 001: TikTok 2026-12-23, YouTube 2026-12-24 at about 02:00 (https://www.youtube.com/watch?v=jeReN47xjLU). This was a late extra upload of YESTERDAY's video, asked for by the channel owner. It is NOT the video of 2026-12-24: video 002 goes out on 2026-12-24 at 12:00 on TikTok only. On YouTube the 17:00 video (003) is the one for 2026-12-24.
@@ -23,6 +24,7 @@ Platforms:
 - 009: TikTok 2026-12-26 12:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7723565870542228737), German on Waswenn.0202 34 seconds later (https://www.tiktok.com/@waswenn.0202/video/7723565983876631847). Both with the AI label. Not on YouTube. The German picture was rendered separately (other camera sides, other light), to test if that helps against 0% For You.
 - 008: 2026-12-26 17:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7723643176094813492), German on Waswenn.0202 (https://www.tiktok.com/@waswenn.0202/video/7723643295674486055), YouTube (https://www.youtube.com/watch?v=kcRqI9y593Y). TikTok with the AI label. The German picture was rendered separately.
 - 010: TikTok 2026-12-26 20:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7723689541013392661), German on Waswenn.0202 21 seconds later (https://www.tiktok.com/@waswenn.0202/video/7723689702737399079). Both with the AI label. Not on YouTube. The German picture was rendered separately.
+- 011: TikTok 2026-12-27 12:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7723936943750384916), German on Waswenn.0202 15 seconds later (https://www.tiktok.com/@waswenn.0202/video/7723937095202376993). Both with the AI label. Not on YouTube. The German picture was rendered separately.
 
 # Numbers
 | Checked | No. | Views | Avg watch | Full watch | Likes | Shares | Note |
@@ -91,5 +93,6 @@ Platforms:
 | 2026-12-27 10:14 | 010 DE | 1,593 (Waswenn.0202) | 13.5 s of 33 s | 30% | 51 | 7 | 14 hours online. BEST VIDEO SO FAR in views, likes and shares |
 | 2026-12-27 10:14 | 008 DE, 009 DE, 007 DE | 869, 829, 1,036 | 12.4, 11.3, 14.8 s | 36, 14, 17% | 31, 23, 38 | 0, 1, 0 | Stopped |
 | 2026-12-27 10:14 | 005 DE, 006 DE | 0 and 1 | none | 0% | 0 | 0 | Still not distributed |
+| 2026-12-27 12:05 | 011 / 011 DE | 8 / 53 | none yet | none | 0 / 0 | not read | 5 minutes online. German is distributed |
 
 Waswenn.0202 (German) had no videos before 005.

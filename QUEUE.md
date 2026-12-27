@@ -10,7 +10,7 @@
 | 2026-12-26 12:00 | 009 | Both pilots passed out, you have to land (two friends from 008) | POSTED 2026-12-26 12:00 on FilmTok (English) and Waswenn.0202 (German), do not post again. Not on YouTube | videos/009_land_the_plane.mp4 and videos/009_land_the_plane_de.mp4 |
 | 2026-12-26 17:00 | 008 | What if your roller coaster bar opened? (first person, front row, friend laughs, second round) | POSTED 2026-12-26 17:00 on FilmTok and YouTube (English) and Waswenn.0202 (German), do not post again | videos/008_coaster_bar.mp4 and videos/008_coaster_bar_de.mp4 |
 | 2026-12-26 20:00 | 010 | The ski lift closed and you are still on it (two friends from 008) | POSTED 2026-12-26 20:00 on FilmTok (English) and Waswenn.0202 (German), do not post again. Not on YouTube | videos/010_ski_lift.mp4 and videos/010_ski_lift_de.mp4 |
-| 2026-12-27 12:00 | 011 | The zoo just closed, you are still inside and the lion's cage is open (two friends from 008) | in work | videos/011_zoo_closed.mp4 and videos/011_zoo_closed_de.mp4 |
+| 2026-12-27 12:00 | 011 | The zoo just closed, you are still inside and the lion's cage is open (two friends from 008) | finished, waits for 12:00 | videos/011_zoo_closed.mp4 and videos/011_zoo_closed_de.mp4 |
 
 ## Texts for 002
 TikTok caption: You have 30 seconds without gravity 🌍 Your coffee leaves first. Then you, the cars and the whole pool. And then gravity comes back 😳 What are you grabbing first? 👇 (AI voice) #whatif #pov #gravity #simulation #3danimation #space #science #fyp
@@ -69,3 +69,10 @@ German TikTok caption (Waswenn.0202): Feierabend am Skilift, nur hängst du mit 
 AI label ON everywhere. Not on YouTube (20:00 slot).
 Facts checked 26 Dec (Bdaily, eTurboNews, See Chamonix, February 2010): snowboarder, 22, Hochzillertal in Austria, lift switched off, about 10 m up, six hours, minus 18 degrees, burned paper, business cards and then his banknotes with a lighter until staff saw the last one. Sources differ on the sum (80 to 120 euros) and on who saw him, so the film names neither. No name used. Tongue, fondue, groomer driver with headphones and the ride up are jokes.
 Topic check: web search only, one short with the same question found ("What If You Got Stuck on a Ski Lift Overnight?", its views could not be read).
+
+## Texts for 011
+TikTok caption: Getting locked in the zoo after closing is bad enough, and then your friend starts running 🦁 Lions can laze around for up to 20 hours a day, so you only have to survive the other four. Stand still or run, what would you do? 👇 (AI voice) #zoo #whatif #pov #3danimation #fyp
+German TikTok caption (Waswenn.0202): Nach Feierabend im Zoo eingesperrt zu sein ist schon blöd genug, und dann rennt dein Kumpel auch noch los 🦁 Löwen faulenzen bis zu 20 Stunden am Tag, du musst also nur die anderen vier überstehen. Stehen bleiben oder rennen, was machst du? 👇 (KI-Stimme) #zoo #waswärewenn #pov #3danimation #fürdich
+AI label ON everywhere. Not on YouTube (12:00 slot).
+Facts checked 27 Dec: lions rest up to 20 to 21 hours a day on average in the wild (San Diego Zoo fact sheet, after Schaller 1972), in zoos they sleep 10 to 15 hours. Do not run from a lion (safety advice, scienceinsights.org). Top speed is left out on purpose, sources disagree (28 to 37 mph or 50 mph). Lion, ice cream, penguins and the swap at the end are jokes.
+Topic check: web search only, no animated short with this story found. View numbers of comparable clips could not be read, so point 4 of the idea test is open.

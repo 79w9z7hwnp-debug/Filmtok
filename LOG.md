@@ -86,5 +86,10 @@ Platforms:
 | 2026-12-26 20:08 | 008 / 008 DE | 130 / 859 | 8.8 / 12.5 s | 23 / 36% | 2 / 31 | 0 | 3 hours online. 36% full watch is the best value of all videos so far |
 | 2026-12-26 20:08 | 009 / 009 DE | 336 / 828 | 7.6 / 11.3 s of 44 s | 9 / 14% | 7 / 23 | 0 / 1 | 8 hours online, slow growth |
 | 2026-12-26 20:08 | 005, 006, 007 / 007 DE | 432, 383, 397 / 1,034 | 9.3, 10.7, 12.6 / 14.8 s | 20, 17, 12 / 17% | 11, 9, 7 / 38 | 0 | Stopped. 005 DE and 006 DE still 0 |
+| 2026-12-27 10:14 | 001 to 004 / 005, 006, 007 | 181, 138, 43, 102 / 432, 384, 398 (TikTok, English) | 12.3, 7.0, 4.2, 7.0 / 9.3, 10.7, 12.6 s | 17, 8, 2, 10 / 20, 17, 12% | 11, 5, 0, 5 / 11, 9, 7 | 0 | Stopped |
+| 2026-12-27 10:14 | 008, 009, 010 | 347, 341, 403 (TikTok, English) | 8.6 s of about 24 s, 7.5 s of 44 s, 9.3 s of 33 s | 24, 9, 20% | 2, 8, 2 | 0 | English side stays at 350 to 400 views |
+| 2026-12-27 10:14 | 010 DE | 1,593 (Waswenn.0202) | 13.5 s of 33 s | 30% | 51 | 7 | 14 hours online. BEST VIDEO SO FAR in views, likes and shares |
+| 2026-12-27 10:14 | 008 DE, 009 DE, 007 DE | 869, 829, 1,036 | 12.4, 11.3, 14.8 s | 36, 14, 17% | 31, 23, 38 | 0, 1, 0 | Stopped |
+| 2026-12-27 10:14 | 005 DE, 006 DE | 0 and 1 | none | 0% | 0 | 0 | Still not distributed |
 
 Waswenn.0202 (German) had no videos before 005.

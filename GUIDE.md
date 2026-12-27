@@ -328,6 +328,13 @@ Change it only if a better idea comes up. Build it to look much better than 001:
 - Not in the folder: three.module.js and the fonts capr.ttf, capi.ttf, lab.ttf (copy them from studio/007_every_blink), models are read from ../setup.
 - German voice: "Pistenraupe" only came out right as "Pisten-Raupe". Always run chk.py.
 
+## Eighth new template: studio/011_zoo_closed (zoo at dusk, night and day, lion, penguins, two friends)
+- Same way as 010: head.js + body.js = scene.js, index.html?v=de is the German picture (mirrored cameras, violet night).
+- New and reusable: LN / lion() with walk, gallop, roar, yawn, lick, sleep; penguins, giraffe, gate with chain and padlock, cage with door and picture signs, park path with lamps, brick wall, ice cream that always stays upright, visitors with phones.
+- Signs are pictures without words, so they work in both languages.
+- German voice: "Pinguine" came out unclear in "Sogar die Pinguine", but fine in "Selbst die Pinguine".
+- Why this topic: 010 DE (closed place, two friends, night, twist at the end) got 7 shares and 1,593 views, so 011 keeps that shape with a new place and an animal.
+
 ## Format
 - 1080x1920, 30 fps, 25 to 40 s, real 3D (three.js), the voice named above, music plus sound design.
 - One insane "what if" sentence in second person as the hook, danger within 3 s, then steady escalation.

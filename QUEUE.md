@@ -12,6 +12,7 @@
 | 2026-12-26 20:00 | 010 | The ski lift closed and you are still on it (two friends from 008) | POSTED 2026-12-26 20:00 on FilmTok (English) and Waswenn.0202 (German), do not post again. Not on YouTube | videos/010_ski_lift.mp4 and videos/010_ski_lift_de.mp4 |
 | 2026-12-27 12:00 | 011 | The zoo just closed, you are still inside and the lion's cage is open (two friends from 008) | POSTED 2026-12-27 12:00 on FilmTok (English) and Waswenn.0202 (German), do not post again. Not on YouTube | videos/011_zoo_closed.mp4 and videos/011_zoo_closed_de.mp4 |
 | 2026-12-27 17:00 | 012 | The cruise ship is leaving and you are not on it (two friends from 008, harbour, chase) | POSTED 2026-12-27 17:00 on FilmTok and YouTube (English) and Waswenn.0202 (German), do not post again | videos/012_missed_ship.mp4 and videos/012_missed_ship_de.mp4 |
+| 2026-12-27 20:00 | 013 | The ghost train stopped, the park is closed, and there is one monster too many (two friends from 008) | IN WORK since 17:35 | videos/013_ghost_train.mp4 and videos/013_ghost_train_de.mp4 |
 
 ## Texts for 002
 TikTok caption: You have 30 seconds without gravity 🌍 Your coffee leaves first. Then you, the cars and the whole pool. And then gravity comes back 😳 What are you grabbing first? 👇 (AI voice) #whatif #pov #gravity #simulation #3danimation #space #science #fyp

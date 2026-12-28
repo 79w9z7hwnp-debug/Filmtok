@@ -13,6 +13,7 @@
 | 2026-12-26 20:00 | 010 | The ski lift closed and you are still on it | videos/010_ski_lift.mp4 and videos/010_ski_lift_de.mp4 | EN on FilmTok: The ski lift shuts down for the night while you and your friend are still hanging thirty feet up. DE on Waswenn.0202: Feierabend am Skilift, nur hängst du mit deinem Kumpel noch zehn Meter über der Piste. (TikTok only) |
 | 2026-12-27 12:00 | 011 | The zoo just closed and you are still inside | videos/011_zoo_closed.mp4 and videos/011_zoo_closed_de.mp4 | EN on FilmTok: Getting locked in the zoo after closing is bad enough, and then your friend starts running. DE on Waswenn.0202: Nach Feierabend im Zoo eingesperrt zu sein ist schon blöd genug, und dann rennt dein Kumpel auch noch los. (TikTok only) |
 | 2026-12-27 17:00 | 012 | The cruise ship is leaving and you are not on it | videos/012_missed_ship.mp4 and videos/012_missed_ship_de.mp4 | EN on FilmTok and YouTube: The whole deck is filming you, and your friend still refuses to drop the flamingo. DE on Waswenn.0202: Das ganze Deck filmt, wie du deinem Schiff hinterherrennst, und dein Kumpel lässt den Flamingo einfach nicht los. |
+| 2026-12-28 12:00 | 014 | The ice is cracking and your friend keeps jumping | videos/014_thin_ice.mp4 and videos/014_thin_ice_de.mp4 | EN on FilmTok: Your friend brought a campfire onto a frozen lake, so guess who's going swimming. DE on Waswenn.0202: Wer ein Lagerfeuer auf einem zugefrorenen See macht, geht danach halt baden. (TikTok only) |
 
 Platforms:
 - 001: TikTok 2026-12-23, YouTube 2026-12-24 at about 02:00 (https://www.youtube.com/watch?v=jeReN47xjLU). This was a late extra upload of YESTERDAY's video, asked for by the channel owner. It is NOT the video of 2026-12-24: video 002 goes out on 2026-12-24 at 12:00 on TikTok only. On YouTube the 17:00 video (003) is the one for 2026-12-24.
@@ -27,6 +28,8 @@ Platforms:
 - 010: TikTok 2026-12-26 20:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7723689541013392661), German on Waswenn.0202 21 seconds later (https://www.tiktok.com/@waswenn.0202/video/7723689702737399079). Both with the AI label. Not on YouTube. The German picture was rendered separately.
 - 011: TikTok 2026-12-27 12:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7723936943750384916), German on Waswenn.0202 15 seconds later (https://www.tiktok.com/@waswenn.0202/video/7723937095202376993). Both with the AI label. Not on YouTube. The German picture was rendered separately.
 - 012: 2026-12-27 17:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7724014287714405639), German on Waswenn.0202 14 seconds later (https://www.tiktok.com/@waswenn.0202/video/7724014432778489127), YouTube (https://www.youtube.com/watch?v=auDeqZi6H6Q). TikTok with the AI label. The German picture was rendered separately.
+- 014: TikTok 2026-12-28 12:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7724308014412451093), German on Waswenn.0202 14 seconds later (https://www.tiktok.com/@waswenn.0202/video/7724308139113286945). Both with the AI label. Not on YouTube. The German picture was rendered separately.
+- 013: never posted. The 20:00 slot of 2026-12-27 was missed, nothing after the claim in QUEUE.md reached the repo.
 
 # Numbers
 | Checked | No. | Views | Avg watch | Full watch | Likes | Shares | Note |
@@ -109,5 +112,6 @@ Platforms:
 | 2026-12-28 10:13 | 011 DE | 972 (Waswenn.0202) | 9.7 s of 28 s | 20% | 6 | 0 | Stopped. Still watching at 5 s: 45% |
 | 2026-12-28 10:13 | 007, 008, 009, 010 DE | 1,037, 869, 830, 1,636 | 14.8, 12.4, 11.2, 13.6 s | 17, 36, 14, 31% | 38, 31, 23, 51 | 0, 0, 1, 7 | 010 DE (winter, danger, two friends) stays the best. Still watching at 5 s: 008 DE 50%, 010 DE 47%, 009 DE 35% |
 | 2026-12-28 10:13 | 005 DE, 006 DE | 0 and 1 | none | 0% | 0 | 0 | Still not distributed |
+| 2026-12-28 12:05 | 014 / 014 DE | 1 / 15 | none yet | none | 0 / 0 | 0 | 5 minutes online |
 
 Waswenn.0202 (German) had no videos before 005.

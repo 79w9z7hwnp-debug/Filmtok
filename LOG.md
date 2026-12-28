@@ -103,5 +103,11 @@ Platforms:
 | 2026-12-27 12:35 | YouTube 001, 003 | 1,404, 716 | 69%, 58% watched | not read | 11, 4 | not read | 006 and 008 not in this report yet |
 | 2026-12-27 17:08 | 011 / 011 DE | 298 / 971 | 8.4 / 9.7 s of 28 s | 16 / 20% | 5 / 6 | 0 / 0 | 5 hours online. Good reach in German, but few likes and no shares compared with 010 DE |
 | 2026-12-27 17:08 | 012 / 012 DE | 5 / 69 | none yet | none | 0 / 1 | 0 | 8 minutes online. German is distributed |
+| 2026-12-28 10:13 | 001 to 004 / 005, 006, 007 | 182, 139, 45, 103 / 433, 388, 399 (TikTok, English) | 12.2, 7.0, 4.1, 7.0 / 9.3, 10.8, 12.6 s | 17, 8, 2, 10 / 20, 18, 12% | 11, 5, 0, 5 / 11, 9, 7 | 0 | Stopped |
+| 2026-12-28 10:13 | 008, 009, 010, 011 | 351, 345, 408, 417 (TikTok, English) | 8.6, 7.5, 9.4, 7.6 s | 24, 9, 20, 14% | 2, 8, 2, 9 | 0 | English side stays at 350 to 420 views |
+| 2026-12-28 10:13 | 012 / 012 DE | 106 / 918 | 8.7 / 11.1 s of 35 s | 13 / 15% | 0 / 7 | 0 / 1 | 18 hours online. English is the weakest since 004. Still watching at 5 s: 34% / 36% |
+| 2026-12-28 10:13 | 011 DE | 972 (Waswenn.0202) | 9.7 s of 28 s | 20% | 6 | 0 | Stopped. Still watching at 5 s: 45% |
+| 2026-12-28 10:13 | 007, 008, 009, 010 DE | 1,037, 869, 830, 1,636 | 14.8, 12.4, 11.2, 13.6 s | 17, 36, 14, 31% | 38, 31, 23, 51 | 0, 0, 1, 7 | 010 DE (winter, danger, two friends) stays the best. Still watching at 5 s: 008 DE 50%, 010 DE 47%, 009 DE 35% |
+| 2026-12-28 10:13 | 005 DE, 006 DE | 0 and 1 | none | 0% | 0 | 0 | Still not distributed |
 
 Waswenn.0202 (German) had no videos before 005.

@@ -13,7 +13,7 @@
 | 2026-12-27 12:00 | 011 | The zoo just closed, you are still inside and the lion's cage is open (two friends from 008) | POSTED 2026-12-27 12:00 on FilmTok (English) and Waswenn.0202 (German), do not post again. Not on YouTube | videos/011_zoo_closed.mp4 and videos/011_zoo_closed_de.mp4 |
 | 2026-12-27 17:00 | 012 | The cruise ship is leaving and you are not on it (two friends from 008, harbour, chase) | POSTED 2026-12-27 17:00 on FilmTok and YouTube (English) and Waswenn.0202 (German), do not post again | videos/012_missed_ship.mp4 and videos/012_missed_ship_de.mp4 |
 | 2026-12-27 20:00 | 013 | The ghost train stopped, the park is closed, and there is one monster too many (two friends from 008) | IN WORK since 17:35, NEVER POSTED: nothing was pushed after the claim, so the 20:00 slot of 27 Dec was missed. Topic is free for a later slot | videos/013_ghost_train.mp4 and videos/013_ghost_train_de.mp4 |
-| 2026-12-28 12:00 | 014 | The ice on the lake is cracking and your friend is jumping on it (two friends, frozen lake, real rescue tips) | IN WORK since 10:25 | videos/014_thin_ice.mp4 and videos/014_thin_ice_de.mp4 |
+| 2026-12-28 12:00 | 014 | The ice on the lake is cracking and your friend is jumping on it (two friends, frozen lake, real rescue tips) | FINISHED, waits for 12:00, not posted yet | videos/014_thin_ice.mp4 and videos/014_thin_ice_de.mp4 |
 
 ## Texts for 002
 TikTok caption: You have 30 seconds without gravity 🌍 Your coffee leaves first. Then you, the cars and the whole pool. And then gravity comes back 😳 What are you grabbing first? 👇 (AI voice) #whatif #pov #gravity #simulation #3danimation #space #science #fyp
@@ -88,3 +88,10 @@ YouTube description: The whole deck is filming and your friend won't drop the fl
 AI label ON everywhere.
 Facts checked 27 Dec: eight passengers missed their ship on São Tomé in March 2024, travelled through seven countries and got back on in Dakar, Senegal, about six days later (NBC News, People, Business Insider). No ship or company named. Cruise ships usually do 21 to 23 knots, about 24 to 26 mph, 40 km/h (Cruise Critic). Paddling a float with your hands at about 2 mph (3 km/h) is our own guess. Dolphin, flamingo and the wrong ship are jokes.
 Topic check: web search only. One YouTube short asks nearly the same question ("What If Your Cruise Ship Leaves Without You?"), its views could not be read. Real clips of late passengers running to the ship ("pier runners") are well known on TikTok. Our title and story are different.
+
+## Texts for 014
+TikTok caption: Your friend brought a campfire onto a frozen lake, so guess who's going swimming 🧊 If the ice really cracks, lie flat and go back the way you came, because that ice already held you. Which friend of yours would keep jumping? 👇 (AI voice) #winter #whatif #frozenlake #3danimation #fyp
+German TikTok caption (Waswenn.0202): Wer ein Lagerfeuer auf einem zugefrorenen See macht, geht danach halt baden 🧊 Wenn das Eis wirklich knackt, leg dich flach hin und robb den Weg zurück, den du gekommen bist, denn da hat es dich schon getragen. Welcher Kumpel von dir würde noch weiterspringen? 👇 (KI-Stimme) #winter #waswärewenn #eis #3danimation #fürdich
+AI label ON everywhere. Not on YouTube (12:00 slot).
+Facts checked 28 Dec: lie flat and roll away, turn back the way you came, kick your feet (Minnesota DNR). 1-10-1 rule: about one minute to get the breathing under control, about ten minutes of useful movement, about one hour until hypothermia gets serious (CBC). Cracking ice: lie down, go back on the way you came, do not stand up (Apotheken Umschau). Seal, campfire, snowman and the island of snow at the end are jokes.
+Topic check: web search only, no animated short with this story found. View numbers of comparable clips could not be read, so point 4 of the idea test is open.

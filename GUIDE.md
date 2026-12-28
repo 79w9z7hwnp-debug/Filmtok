@@ -342,6 +342,13 @@ Change it only if a better idea comes up. Build it to look much better than 001:
 - "You do two" sounds like "you do too", say "about two". German "das" in capitals is read badly, keep it small in the voice text.
 - Render: about 20 minutes per language with two processes, then compose.sh.
 
+## Tenth new template: studio/014_thin_ice (frozen lake, cracks, holes, mirror ice, under water, seal, snowman)
+- Same way as 012: head.js + body.js = scene.js, index.html?v=de is the German picture (mirrored, pink evening, blue ice).
+- New and reusable: ice shader with a crack map that grows from a point (cA, cB, cR), up to three holes in the ice with a thick edge (hole()), a real mirror image (half size second render), snow island (sP), underwater look (uw, DEEP), splash(), steam(), chips(), seal(), snowman, campfire, warning sign as a picture, jumpPose() with squash.
+- lie() is the pose flat on the belly. Standing people have their face at about 2.2 m, so the camera must look at y 1.6 to 2.0, otherwise the heads are cut off.
+- Why this topic: 010 DE (winter, danger, two friends) is our best one, so 014 takes winter and danger again with a new place, and a real tip people can send to a friend.
+- Render: about 2 s per frame and process.
+
 ## Format
 - 1080x1920, 30 fps, 25 to 40 s, real 3D (three.js), the voice named above, music plus sound design.
 - One insane "what if" sentence in second person as the hook, danger within 3 s, then steady escalation.

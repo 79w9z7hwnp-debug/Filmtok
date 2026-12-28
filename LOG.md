@@ -14,6 +14,7 @@
 | 2026-12-27 12:00 | 011 | The zoo just closed and you are still inside | videos/011_zoo_closed.mp4 and videos/011_zoo_closed_de.mp4 | EN on FilmTok: Getting locked in the zoo after closing is bad enough, and then your friend starts running. DE on Waswenn.0202: Nach Feierabend im Zoo eingesperrt zu sein ist schon blöd genug, und dann rennt dein Kumpel auch noch los. (TikTok only) |
 | 2026-12-27 17:00 | 012 | The cruise ship is leaving and you are not on it | videos/012_missed_ship.mp4 and videos/012_missed_ship_de.mp4 | EN on FilmTok and YouTube: The whole deck is filming you, and your friend still refuses to drop the flamingo. DE on Waswenn.0202: Das ganze Deck filmt, wie du deinem Schiff hinterherrennst, und dein Kumpel lässt den Flamingo einfach nicht los. |
 | 2026-12-28 12:00 | 014 | The ice is cracking and your friend keeps jumping | videos/014_thin_ice.mp4 and videos/014_thin_ice_de.mp4 | EN on FilmTok: Your friend brought a campfire onto a frozen lake, so guess who's going swimming. DE on Waswenn.0202: Wer ein Lagerfeuer auf einem zugefrorenen See macht, geht danach halt baden. (TikTok only) |
+| 2026-12-28 17:00 | 013 | The ghost train stopped and there is one monster too many | videos/013_ghost_train.mp4 and videos/013_ghost_train_de.mp4 | EN on FilmTok and YouTube: In 1976 a film crew in a California funhouse grabbed a dummy that turned out to be a real mummy. DE on Waswenn.0202: 1976 hat ein Filmteam in Kalifornien in so einer Gruselbahn eine Puppe angefasst, die eine echte Mumie war. |
 
 Platforms:
 - 001: TikTok 2026-12-23, YouTube 2026-12-24 at about 02:00 (https://www.youtube.com/watch?v=jeReN47xjLU). This was a late extra upload of YESTERDAY's video, asked for by the channel owner. It is NOT the video of 2026-12-24: video 002 goes out on 2026-12-24 at 12:00 on TikTok only. On YouTube the 17:00 video (003) is the one for 2026-12-24.
@@ -29,7 +30,7 @@ Platforms:
 - 011: TikTok 2026-12-27 12:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7723936943750384916), German on Waswenn.0202 15 seconds later (https://www.tiktok.com/@waswenn.0202/video/7723937095202376993). Both with the AI label. Not on YouTube. The German picture was rendered separately.
 - 012: 2026-12-27 17:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7724014287714405639), German on Waswenn.0202 14 seconds later (https://www.tiktok.com/@waswenn.0202/video/7724014432778489127), YouTube (https://www.youtube.com/watch?v=auDeqZi6H6Q). TikTok with the AI label. The German picture was rendered separately.
 - 014: TikTok 2026-12-28 12:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7724308014412451093), German on Waswenn.0202 14 seconds later (https://www.tiktok.com/@waswenn.0202/video/7724308139113286945). Both with the AI label. Not on YouTube. The German picture was rendered separately.
-- 013: never posted. The 20:00 slot of 2026-12-27 was missed, nothing after the claim in QUEUE.md reached the repo.
+- 013: 2026-12-28 17:00, English on FilmTok (https://www.tiktok.com/@filmtok19/video/7724385355272588551), German on Waswenn.0202 15 seconds later (https://www.tiktok.com/@waswenn.0202/video/7724385529432657191), YouTube (https://www.youtube.com/watch?v=2iYa3WBdvdU). TikTok with the AI label. The German picture was rendered separately. It was first planned for 2026-12-27 20:00, that slot was missed.
 
 # Numbers
 | Checked | No. | Views | Avg watch | Full watch | Likes | Shares | Note |
@@ -118,5 +119,7 @@ Platforms:
 | 2026-12-28 12:17 | 007, 008, 009, 010, 011, 012 DE | 1,038, 869, 830, 1,636, 972, 919 | 14.8, 12.4, 11.2, 13.6, 9.7, 11.1 s | 17, 36, 14, 31, 20, 15% | 38, 31, 23, 51, 6, 7 | 0, 0, 1, 7, 0, 1 | 010 DE stays the best |
 | 2026-12-28 12:17 | 014 / 014 DE | 14 / 60 | none / 7.4 s | none / 14% | 0 / 0 | 0 | 17 minutes online |
 | 2026-12-28 12:17 | YouTube 001, 003, 006 | 1,419, 761, 4 | 69, 61, 17% watched | not read | 11, 5, 1 | not read | 008 and 012 not in this report yet |
+| 2026-12-28 17:08 | 014 / 014 DE | 347 / 467 | 7.8 / 13.0 s of 30 s | 14 / 26% | 2 / 12 | 0 / 0 | 5 hours online. German watch time is good, reach is smaller than 010 DE |
+| 2026-12-28 17:15 | 013 / 013 DE | 0 (17:08) / 23 | none yet | none | 0 / 0 | 0 | Minutes online. German is distributed |
 
 Waswenn.0202 (German) had no videos before 005.

@@ -13,7 +13,7 @@
 | 2026-12-27 12:00 | 011 | The zoo just closed, you are still inside and the lion's cage is open (two friends from 008) | POSTED 2026-12-27 12:00 on FilmTok (English) and Waswenn.0202 (German), do not post again. Not on YouTube | videos/011_zoo_closed.mp4 and videos/011_zoo_closed_de.mp4 |
 | 2026-12-27 17:00 | 012 | The cruise ship is leaving and you are not on it (two friends from 008, harbour, chase) | POSTED 2026-12-27 17:00 on FilmTok and YouTube (English) and Waswenn.0202 (German), do not post again | videos/012_missed_ship.mp4 and videos/012_missed_ship_de.mp4 |
 | 2026-12-27 20:00 | 013 | The ghost train stopped, the park is closed, and there is one monster too many (two friends from 008) | IN WORK since 17:35, NEVER POSTED: nothing was pushed after the claim, so the 20:00 slot of 27 Dec was missed. Topic is free for a later slot | videos/013_ghost_train.mp4 and videos/013_ghost_train_de.mp4 |
-| 2026-12-28 17:00 | 013 | The ghost train stopped, the park is closed, and there is one monster too many (two friends from 008) | IN WORK since 12:20 for the 17:00 slot, YouTube too | videos/013_ghost_train.mp4 and videos/013_ghost_train_de.mp4 |
+| 2026-12-28 17:00 | 013 | The ghost train stopped, the park is closed, and there is one monster too many (two friends from 008) | READY, checked, waits for 17:00 (FilmTok and YouTube English, Waswenn.0202 German) | videos/013_ghost_train.mp4 and videos/013_ghost_train_de.mp4 |
 | 2026-12-28 12:00 | 014 | The ice on the lake is cracking and your friend is jumping on it (two friends, frozen lake, real rescue tips) | POSTED 2026-12-28 12:00 on FilmTok (English) and Waswenn.0202 (German), do not post again. Not on YouTube | videos/014_thin_ice.mp4 and videos/014_thin_ice_de.mp4 |
 
 ## Texts for 002
@@ -96,3 +96,12 @@ German TikTok caption (Waswenn.0202): Wer ein Lagerfeuer auf einem zugefrorenen 
 AI label ON everywhere. Not on YouTube (12:00 slot).
 Facts checked 28 Dec: lie flat and roll away, turn back the way you came, kick your feet (Minnesota DNR). 1-10-1 rule: about one minute to get the breathing under control, about ten minutes of useful movement, about one hour until hypothermia gets serious (CBC). Cracking ice: lie down, go back on the way you came, do not stand up (Apotheken Umschau). Seal, campfire, snowman and the island of snow at the end are jokes.
 Topic check: web search only, no animated short with this story found. View numbers of comparable clips could not be read, so point 4 of the idea test is open.
+
+## Texts for 013
+TikTok caption: In 1976 a film crew in a California funhouse grabbed a dummy that turned out to be a real mummy, so maybe don't tickle the dolls when your ghost train stops 👻 Would you stay in your seat or climb out? 👇 (AI voice) #ghosttrain #whatif #pov #3danimation #fyp
+German TikTok caption (Waswenn.0202): 1976 hat ein Filmteam in Kalifornien in so einer Gruselbahn eine Puppe angefasst, die eine echte Mumie war, also kitzel lieber keine Vampire, wenn dein Wagen stehen bleibt 👻 Sitzen bleiben oder aussteigen, was machst du? 👇 (KI-Stimme) #geisterbahn #waswärewenn #pov #3danimation #fürdich
+YouTube title: The Ghost Train Stopped. You're Still Inside. 👻
+YouTube description: Skeleton, vampire, witch. And who's that? AI voice, animated. #shorts #whatif #ghosttrain
+AI label ON everywhere.
+Facts checked 28 Dec: in December 1976 a TV crew was setting up in the ride "Laff in the Dark" (cars in the dark, skeletons and ghouls) at an amusement park in Long Beach, California. A crew member grabbed what he took for a mannequin and it was a real mummified man (Slate/Atlas Obscura, History.com, Snopes: true). The film names nobody and leaves the details out. Three pictures at the entrance (skeleton, vampire, witch), the friendly mummy, the push and the souvenir photo are jokes.
+Topic check: web search only, no animated short with this story found. Real clips of people stuck in dark rides are common. View numbers of comparable clips could not be read, so point 4 of the idea test is open.

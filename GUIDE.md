@@ -349,6 +349,16 @@ Change it only if a better idea comes up. Build it to look much better than 001:
 - Why this topic: 010 DE (winter, danger, two friends) is our best one, so 014 takes winter and danger again with a new place, and a real tip people can send to a friend.
 - Render: about 2 s per frame and process.
 
+## Eleventh new template: studio/013_ghost_train (ghost train tunnel, cart, mummy, vampire, witch, skeleton, facade at night, two friends)
+- Same way as 014: head.js + body.js = scene.js, index.html?v=de is the German picture (mirrored, violet night, green rim light).
+- New and reusable: 66 m tunnel with painted glowing walls, arches with bulbs, pumpkins, graves, cobwebs, floor fog; cart with a face; skel() on a rope, vamp() with his head on a spring, wit() with kettle, mum() with lids that open and blink; facade with ghost, chasing bulbs and swing doors, Ferris wheel, film crew of 1976, souvenir photo that is a real second render (photo()).
+- The mummy is likeable and could come back as a third friend.
+- ar2(q, inner, outer) sets arms by the neighbour, so nobody hits the other one's face. sw(a, b) swaps left and right arm for the mirrored picture. body() now stands straight by default, sitL is for sitting.
+- Light on faces: strong coloured point lights close to people turn skin orange or green. Keep them under about 5 near faces. A torch (SpotLight) needs only 6 to 13.
+- voice_de.py now makes up to ten tries per line and keeps the first one a speech recogniser understands. This saves a lot of rewording.
+- Objects hanging in the way of the camera (bats, webs) are hidden by distance.
+- Render: about 15 minutes per language with two processes, all of it in about 75 minutes of work.
+
 ## Format
 - 1080x1920, 30 fps, 25 to 40 s, real 3D (three.js), the voice named above, music plus sound design.
 - One insane "what if" sentence in second person as the hook, danger within 3 s, then steady escalation.

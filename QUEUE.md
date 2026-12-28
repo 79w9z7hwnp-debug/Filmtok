@@ -14,6 +14,7 @@
 | 2026-12-27 17:00 | 012 | The cruise ship is leaving and you are not on it (two friends from 008, harbour, chase) | POSTED 2026-12-27 17:00 on FilmTok and YouTube (English) and Waswenn.0202 (German), do not post again | videos/012_missed_ship.mp4 and videos/012_missed_ship_de.mp4 |
 | 2026-12-27 20:00 | 013 | The ghost train stopped, the park is closed, and there is one monster too many (two friends from 008) | IN WORK since 17:35, NEVER POSTED: nothing was pushed after the claim, so the 20:00 slot of 27 Dec was missed. Topic is free for a later slot | videos/013_ghost_train.mp4 and videos/013_ghost_train_de.mp4 |
 | 2026-12-28 17:00 | 013 | The ghost train stopped, the park is closed, and there is one monster too many (two friends from 008) | READY, checked, waits for 17:00 (FilmTok and YouTube English, Waswenn.0202 German) | videos/013_ghost_train.mp4 and videos/013_ghost_train_de.mp4 |
+| 2026-12-28 20:00 | 015 | The New Year's rocket did not go off and your friend walks back to it (two friends, snowy village at night, real safety tip) | IN WORK since 17:20 | videos/015_dud_rocket.mp4 and videos/015_dud_rocket_de.mp4 |
 | 2026-12-28 12:00 | 014 | The ice on the lake is cracking and your friend is jumping on it (two friends, frozen lake, real rescue tips) | POSTED 2026-12-28 12:00 on FilmTok (English) and Waswenn.0202 (German), do not post again. Not on YouTube | videos/014_thin_ice.mp4 and videos/014_thin_ice_de.mp4 |
 
 ## Texts for 002
